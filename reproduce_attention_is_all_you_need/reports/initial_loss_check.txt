@@ -1,0 +1,21 @@
+# Phase 7: Initial-loss verification
+
+Leading word: baseline.
+
+Configuration:
+- Model: TinyGPT at random initialization (`torch.manual_seed(7)`)
+- Vocabulary size: 50,262 (GPT-2's 50,257 base tokens plus five translation special tokens)
+- Batch: first 32 rows of `data/processed/multi30k_train_10k.gpt2_option_b.jsonl`
+- Sequence length: 128
+- Supervised shifted target tokens: 886
+
+Result:
+- Expected cross-entropy for uniform predictions: `log(50,262) = 10.825005`
+- Measured target-only shifted cross-entropy: `10.852767`
+- Absolute difference: `0.027762`
+
+Conclusion: PASS. The initial loss is near `log(vocab_size)`, which confirms
+that the loss uses vocabulary-sized logits and averages only non-`-100` labels
+after the causal one-token shift. The expected loss is approximately 10.83
+(not 8--10) because this project uses the 50k-token GPT-2 vocabulary rather
+than an 8k-token vocabulary.

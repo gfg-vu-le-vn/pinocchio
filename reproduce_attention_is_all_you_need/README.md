@@ -28,6 +28,8 @@ Ich liebe dich. <eos>
 
 # Detailed Plan: Tiny GPT-like English → German Translator
 
+
+
 ## 0. Success Definition
 
 Your goal is **not** SOTA BLEU.
@@ -53,7 +55,11 @@ Even if quality is rough, the full system must work.
 
 ---
 
+
+
 # Phase 1 — Become One With the Data
+
+
 
 ## Goal
 
@@ -74,16 +80,20 @@ Look at 200–500 examples.
 
 Check:
 
-| Check | Question |
-|---|---|
-| Empty text | Are any English/German sentences blank? |
+
+| Check             | Question                                            |
+| ----------------- | --------------------------------------------------- |
+| Empty text        | Are any English/German sentences blank?             |
 | Language mismatch | Is English really English and German really German? |
-| Length | Are some sentences extremely long? |
-| Duplicates | Are many examples repeated? |
-| Encoding | Any broken characters? |
-| Alignment | Does German actually translate the English? |
-| Noise | HTML, weird symbols, bad punctuation? |
-| Case | Should you lowercase or preserve case? |
+| Length            | Are some sentences extremely long?                  |
+| Duplicates        | Are many examples repeated?                         |
+| Encoding          | Any broken characters?                              |
+| Alignment         | Does German actually translate the English?         |
+| Noise             | HTML, weird symbols, bad punctuation?               |
+| Case              | Should you lowercase or preserve case?              |
+
+
+
 
 ## Data report to produce
 
@@ -100,6 +110,8 @@ Max source length: ...
 Max target length: ...
 Decision: use max sequence length = 128
 ```
+
+
 
 ## First data filter
 
@@ -118,6 +130,8 @@ keep if:
 Do **not** over-clean yet.
 
 ---
+
+
 
 # Phase 2 — Choose Training Format
 
@@ -174,23 +188,29 @@ I recommend **Option B**.
 
 ---
 
+
+
 # Phase 3 — Tokenizer
 
 For the first version, do not build your own tokenizer.
 
-Use an existing tokenizer first:
+Use the **GPT-2 tokenizer first**.
 
-- GPT-2 tokenizer, or
-- SentencePiece unigram/BPE trained on your English-German data
+This repo currently follows the GPT-2 tokenizer path:
 
-For learning, I recommend:
+- load `GPT2TokenizerFast`
+- add translation special tokens
+- build Option B decoder-only examples
+- mask labels before `<sep>` with `-100`
+- optionally pad tokenized examples to `block_size`
 
-> **Train a tiny SentencePiece tokenizer on your dataset.**
+SentencePiece can come later as a tokenizer experiment. Do not switch tokenizers
+until the full GPT-2-tokenizer training loop can overfit tiny data.
 
-Vocabulary size:
+GPT-2 base vocabulary size is about:
 
 ```text
-vocab_size = 8,000 or 16,000
+vocab_size = 50,257 before added special tokens
 ```
 
 Special tokens:
@@ -203,15 +223,34 @@ Special tokens:
 <translate_en_de>
 ```
 
+
+
 ## Tokenizer checks
 
 Before model training, verify:
 
 ```python
+from reproduce_attention_is_all_you_need.src.training_format import (
+    build_translation_text,
+    load_gpt2_translation_tokenizer,
+    tokenize_option_b_example,
+)
+
 text = "<translate_en_de> I love you. <sep> Ich liebe dich. <eos>"
-ids = tokenizer.encode(text)
+tokenizer = load_gpt2_translation_tokenizer(local_files_only=True)
+ids = tokenizer.encode(text, add_special_tokens=False)
 decoded = tokenizer.decode(ids)
 print(decoded)
+
+example = build_translation_text("I love you.", "Ich liebe dich.")
+item = tokenize_option_b_example(
+    example,
+    tokenizer,
+    block_size=128,
+    pad_token_id=tokenizer.pad_token_id,
+)
+print(item.prompt_length, item.target_length)
+print(item.labels[: item.prompt_length])
 ```
 
 Check:
@@ -220,8 +259,23 @@ Check:
 - German characters work: `ä`, `ö`, `ü`, `ß`
 - Encode/decode round trip is acceptable
 - Sequence lengths are reasonable
+- Labels before `<sep>` are `-100`
+- Padding labels are `-100`
+- The model embedding table is resized after adding tokenizer tokens:
+
+```python
+model.resize_token_embeddings(len(tokenizer))
+```
+
+Current processed GPT-2-tokenized artifact:
+
+```text
+data/processed/multi30k_train_10k.gpt2_option_b.jsonl
+```
 
 ---
+
+
 
 # Phase 4 — Build Dataset and Batch
 
@@ -234,6 +288,8 @@ Each item should return:
   "attention_mask": tensor([...])
 }
 ```
+
+
 
 ## Example
 
@@ -277,6 +333,8 @@ If this is wrong, stop.
 
 ---
 
+
+
 # Phase 5 — Dumb Baselines
 
 Before Transformer training, create simple baselines.
@@ -293,6 +351,8 @@ Expected:
 
 - Very bad translation
 - Helps confirm evaluation works
+
+
 
 ## Baseline 2 — Copy source
 
@@ -313,6 +373,8 @@ Expected:
 - Should fail German-language checks
 - Useful because GPT-like models may copy source early
 
+
+
 ## Baseline 3 — Dictionary/lookup over tiny set
 
 For 20 examples, memorize exact translations.
@@ -325,6 +387,8 @@ Expected:
 These baselines tell you whether your evaluation harness is meaningful.
 
 ---
+
+
 
 # Phase 6 — Tiny Model Architecture
 
@@ -349,6 +413,14 @@ Approximate goal:
 1M–5M parameters
 ```
 
+Implemented in `src/model.py` as `TinyGPT` and `TinyGPTConfig`. The model
+accepts the `input_ids`, `labels`, and `attention_mask` produced in Phase 4;
+it applies the causal shift internally and ignores `-100` labels. Token and
+LM-head weights are tied. With GPT-2's roughly 50k-token vocabulary, this
+exact 128-dimensional configuration has about 6.8M parameters, because the
+vocabulary embedding alone is large; a smaller vocabulary is needed to stay
+within the 1M–5M target.
+
 Use:
 
 - Token embedding
@@ -358,6 +430,8 @@ Use:
 - LayerNorm
 - Residual connections
 - LM head
+
+
 
 ## Do not add yet
 
@@ -374,6 +448,8 @@ At first, avoid:
 First version should be boring and debuggable.
 
 ---
+
+
 
 # Phase 7 — Verify Loss at Initialization
 
@@ -403,10 +479,18 @@ If your initial loss is wildly different, inspect:
 Expected:
 
 ```text
-Initial loss: around 8–10
+Initial loss: around `log(vocab_size)`.  With the GPT-2 tokenizer used in
+this project, the base 50,257 tokens plus five added translation tokens give
+`vocab_size = 50,262`, so the expected initial loss is about `10.83`.
 ```
 
+The check recorded in `reports/initial_loss_check.txt` uses a 32-example
+tokenized training batch and verifies the shifted, target-only loss rather
+than an unmasked token average.
+
 ---
+
+
 
 # Phase 8 — Overfit 2 Examples
 
@@ -432,6 +516,8 @@ dropout = 0.0
 max_steps = 1000–5000
 ```
 
+
+
 ## Success gate
 
 The model should generate:
@@ -452,16 +538,20 @@ If it cannot overfit 2 examples, do **not** continue.
 
 Likely bugs:
 
-| Symptom | Likely problem |
-|---|---|
-| Loss does not decrease | Learning rate, labels, optimizer, model wiring |
-| Generates English source | Loss mask or data format issue |
-| Generates nothing | EOS/padding/decoding issue |
-| Repeats forever | Missing EOS, bad stopping rule |
-| Loss low but output wrong | Label shift or generation bug |
-| Good train loss, garbage output | Inference prompt mismatch |
+
+| Symptom                         | Likely problem                                 |
+| ------------------------------- | ---------------------------------------------- |
+| Loss does not decrease          | Learning rate, labels, optimizer, model wiring |
+| Generates English source        | Loss mask or data format issue                 |
+| Generates nothing               | EOS/padding/decoding issue                     |
+| Repeats forever                 | Missing EOS, bad stopping rule                 |
+| Loss low but output wrong       | Label shift or generation bug                  |
+| Good train loss, garbage output | Inference prompt mismatch                      |
+
 
 ---
+
+
 
 # Phase 9 — Overfit 100 Examples
 
@@ -505,6 +595,8 @@ Track prediction dynamics.
 
 ---
 
+
+
 # Phase 10 — Train Small Real Run
 
 Now use 5,000–50,000 pairs.
@@ -538,6 +630,8 @@ Keep a fixed validation set.
 
 ---
 
+
+
 # Phase 11 — Evaluation Harness
 
 Do not rely only on loss.
@@ -548,16 +642,20 @@ Create automatic checks.
 
 For each generated output:
 
-| Check | Meaning |
-|---|---|
-| Non-empty | Did it generate anything? |
-| Stops with EOS | Does decoding terminate? |
-| No special-token leakage | No `<sep>`, `<pad>`, etc. in final answer |
-| Not source copy | Output should not equal English input |
-| German character/token signal | Some German-looking output |
-| Length sanity | Output not 0 tokens or 5x source length |
-| Repetition | No endless repeated words |
-| Exact match on tiny set | For overfit experiments only |
+
+| Check                         | Meaning                                   |
+| ----------------------------- | ----------------------------------------- |
+| Non-empty                     | Did it generate anything?                 |
+| Stops with EOS                | Does decoding terminate?                  |
+| No special-token leakage      | No `<sep>`, `<pad>`, etc. in final answer |
+| Not source copy               | Output should not equal English input     |
+| German character/token signal | Some German-looking output                |
+| Length sanity                 | Output not 0 tokens or 5x source length   |
+| Repetition                    | No endless repeated words                 |
+| Exact match on tiny set       | For overfit experiments only              |
+
+
+
 
 ## Human review set
 
@@ -588,6 +686,8 @@ SPECIAL_TOKEN_LEAK
 
 ---
 
+
+
 # Phase 12 — Debugging Checklist
 
 When training fails, debug in this order.
@@ -602,6 +702,8 @@ Is target correct?
 Is German after <sep>?
 Are labels ignored before <sep>?
 ```
+
+
 
 ## 2. Loss
 
@@ -623,6 +725,8 @@ Debug:
 Position t can only attend to positions <= t
 ```
 
+
+
 ## 4. Label shift
 
 Make sure the model predicts the next token, not the current token.
@@ -640,6 +744,8 @@ Correct causal LM behavior:
 input:  A B C
 target: B C D
 ```
+
+
 
 ## 5. Generation prompt
 
@@ -661,6 +767,8 @@ Do not include fake target during inference.
 
 ---
 
+
+
 # Phase 13 — Regularize Only After Overfitting Works
 
 Only regularize after the model can overfit.
@@ -679,6 +787,8 @@ Do **not** tune too early.
 
 ---
 
+
+
 # Phase 14 — Scaling Plan
 
 Scale one thing at a time.
@@ -692,6 +802,8 @@ Scale one thing at a time.
 Goal: overfit
 ```
 
+
+
 ## Run B — Small memorization
 
 ```text
@@ -700,6 +812,8 @@ Goal: overfit
 256 dim
 Goal: memorize
 ```
+
+
 
 ## Run C — Small real training
 
@@ -710,6 +824,8 @@ Goal: memorize
 Goal: useful rough translations
 ```
 
+
+
 ## Run D — Better real training
 
 ```text
@@ -718,6 +834,8 @@ Goal: useful rough translations
 384 dim
 Goal: cleaner translations
 ```
+
+
 
 ## Run E — Larger experiment
 
@@ -739,6 +857,8 @@ Change only one major variable per run:
 Never change all at once.
 
 ---
+
+
 
 # Recommended Project Structure
 
@@ -769,6 +889,8 @@ tiny-gpt-translate/
 
 ---
 
+
+
 # Minimal Training Checklist
 
 Before first real training run, every item must pass:
@@ -793,7 +915,11 @@ Before first real training run, every item must pass:
 
 ---
 
+
+
 # Your First 7-Day Execution Plan
+
+
 
 ## Day 1 — Data inspection
 
@@ -810,19 +936,24 @@ clean_valid.jsonl
 data_report.md
 ```
 
+
+
 ## Day 2 — Tokenizer
 
-- Train SentencePiece tokenizer
-- Add special tokens
+- Use GPT-2 tokenizer first
+- Add `<pad>`, `<bos>`, `<eos>`, `<sep>`, `<translate_en_de>`
 - Test encode/decode
 - Measure sequence lengths
+- Write GPT-2 Option B tokenized JSONL
 
 Output:
 
 ```text
-tokenizer.model
+multi30k_train_10k.gpt2_option_b.jsonl
 tokenizer_report.md
 ```
+
+
 
 ## Day 3 — Dataset and batching
 
@@ -838,6 +969,8 @@ dataset.py
 batch_debug.txt
 ```
 
+
+
 ## Day 4 — Tiny GPT model
 
 - Implement decoder-only Transformer
@@ -852,6 +985,8 @@ model.py
 initial_loss_check.txt
 ```
 
+
+
 ## Day 5 — Overfit 2 examples
 
 - Train on 2 examples
@@ -864,6 +999,8 @@ Output:
 overfit_2_report.md
 checkpoint_overfit_2.pt
 ```
+
+
 
 ## Day 6 — Overfit 100 examples
 
@@ -878,6 +1015,8 @@ Output:
 overfit_100_report.md
 samples_overfit_100.txt
 ```
+
+
 
 ## Day 7 — Small real run
 
@@ -896,6 +1035,8 @@ checkpoint_small_run.pt
 
 ---
 
+
+
 # The Key Rule
 
 For every stage, use this gate:
@@ -907,7 +1048,12 @@ Debug first.
 
 Your immediate next action should be:
 
-> Build the **2-example overfit pipeline** for `<translate_en_de> English <sep> German <eos>`.
+> Build **Phase 4 — Dataset and Batch** for the existing GPT-2 Option B JSONL.
+
+That means implementing the dataset/collate path, printing one decoded batch,
+and verifying `input_ids`, `labels`, and `attention_mask` before any model code.
+
+After that, build the **2-example overfit pipeline** for
+`<translate_en_de> English <sep> German <eos>`.
 
 That is the fastest path from “I read the paper” to “I actually understand Transformer training.”
-

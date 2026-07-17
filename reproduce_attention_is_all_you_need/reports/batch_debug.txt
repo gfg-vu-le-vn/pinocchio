@@ -1,0 +1,28 @@
+# Phase 4 Batch Debug
+
+Data:
+reproduce_attention_is_all_you_need/data/processed/multi30k_train_10k.gpt2_option_b.jsonl
+
+Tokenizer:
+GPT-2 tokenizer with added translation special tokens.
+
+Batch:
+- batch_size: 2
+- input_ids shape: (2, 128)
+- labels shape: (2, 128)
+- attention_mask shape: (2, 128)
+
+Validation:
+- validate_translation_batch: PASS
+- labels before target are -100
+- target labels match input_ids
+- padding labels are -100
+- padding attention_mask values are 0
+
+Decoded example:
+example[0] prompt_length=14 target_length=31
+  EN: Two young, White males are outside near many bushes.
+  DE: Zwei junge weiße Männer sind im Freien in der Nähe vieler Büsche.
+  input decoded: <translate_en_de> Two young, White males are outside near many bushes. <sep> Zwei junge weiße Männer sind im Freien in der Nähe vieler Büsche. <eos>
+  target decoded:  Zwei junge weiße Männer sind im Freien in der Nähe vieler Büsche. <eos>
+  ignored labels: 97
