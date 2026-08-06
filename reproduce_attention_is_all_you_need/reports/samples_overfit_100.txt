@@ -1,0 +1,499 @@
+[1] EN: I love you.
+    expected: Ich liebe dich. <eos>
+    generated: Ich liebe dich. <eos>
+    exact: True
+
+[2] EN: Where is the train station?
+    expected: Wo ist der Bahnhof? <eos>
+    generated: Wo ist der Bahnhof? <eos>
+    exact: True
+
+[3] EN: This is my house.
+    expected: Das ist mein Haus. <eos>
+    generated: Das ist mein Haus. <eos>
+    exact: True
+
+[4] EN: Thank you very much.
+    expected: Vielen Dank. <eos>
+    generated: Vielen Dank. <eos>
+    exact: True
+
+[5] EN: Two young, White males are outside near many bushes.
+    expected: Zwei junge weiße Männer sind im Freien in der Nähe vieler Büsche. <eos>
+    generated: Zwei junge weiße Männer sind im Freien in der Nähe vieler Büsche. <eos>
+    exact: True
+
+[6] EN: Several men in hard hats are operating a giant pulley system.
+    expected: Mehrere Männer mit Schutzhelmen bedienen ein Antriebsradsystem. <eos>
+    generated: Mehrere Männer mit Schutzhelmen bedienen ein Antriebsradsystem. <eos>
+    exact: True
+
+[7] EN: A little girl climbing into a wooden playhouse.
+    expected: Ein kleines Mädchen klettert in ein Spielhaus aus Holz. <eos>
+    generated: Ein kleines Mädchen klettert in ein Spielhaus aus Holz. <eos>
+    exact: True
+
+[8] EN: A man in a blue shirt is standing on a ladder cleaning a window.
+    expected: Ein Mann in einem blauen Hemd steht auf einer Leiter und putzt ein Fenster. <eos>
+    generated: Ein Mann in einem blauen Hemd steht auf einer Leiter und putzt ein Fenster. <eos>
+    exact: True
+
+[9] EN: Two men are at the stove preparing food.
+    expected: Zwei Männer stehen am Herd und bereiten Essen zu. <eos>
+    generated: Zwei Männer stehen am Herd und bereiten Essen zu. <eos>
+    exact: True
+
+[10] EN: A man in green holds a guitar while the other man observes his shirt.
+    expected: Ein Mann in grün hält eine Gitarre, während der andere Mann sein Hemd ansieht. <eos>
+    generated: Ein Mann in grün hält eine Gitarre, während der andere Mann sein Hemd ansieht. <eos>
+    exact: True
+
+[11] EN: A man is smiling at a stuffed lion
+    expected: Ein Mann lächelt einen ausgestopften Löwen an. <eos>
+    generated: Ein Mann lächelt einen ausgestopften Löwen an. <eos>
+    exact: True
+
+[12] EN: A trendy girl talking on her cellphone while gliding slowly down the street.
+    expected: Ein schickes Mädchen spricht mit dem Handy während sie langsam die Straße entlangschwebt. <eos>
+    generated: Ein schickes Mädchen spricht mit dem Handy während sie langsam die Straße entlangschwebt. <eos>
+    exact: True
+
+[13] EN: A woman with a large purse is walking by a gate.
+    expected: Eine Frau mit einer großen Geldbörse geht an einem Tor vorbei. <eos>
+    generated: Eine Frau mit einer großen Geldbörse geht an einem Tor vorbei. <eos>
+    exact: True
+
+[14] EN: Boys dancing on poles in the middle of the night.
+    expected: Jungen tanzen mitten in der Nacht auf Pfosten. <eos>
+    generated: Jungen tanzen mitten in der Nacht auf Pfosten. <eos>
+    exact: True
+
+[15] EN: A ballet class of five girls jumping in sequence.
+    expected: Eine Ballettklasse mit fünf Mädchen, die nacheinander springen. <eos>
+    generated: Eine Ballettklasse mit fünf Mädchen, die nacheinander springen. <eos>
+    exact: True
+
+[16] EN: Four guys three wearing hats one not are jumping at the top of a staircase.
+    expected: Vier Typen, von denen drei Hüte tragen und einer nicht, springen oben in einem Treppenhaus. <eos>
+    generated: Vier Typen, von denen drei Hüte tragen und einer nicht, springen oben in einem Treppenhaus. <eos>
+    exact: True
+
+[17] EN: A black dog and a spotted dog are fighting
+    expected: Ein schwarzer Hund und ein gefleckter Hund kämpfen. <eos>
+    generated: Ein schwarzer Hund und ein gefleckter Hund kämpfen. <eos>
+    exact: True
+
+[18] EN: A man in a neon green and orange uniform is driving on a green tractor.
+    expected: Ein Mann in einer neongrünen und orangefarbenen Uniform fährt auf einem grünen Traktor. <eos>
+    generated: Ein Mann in einer neongrünen und orangefarbenen Uniform fährt auf einem grünen Traktor. <eos>
+    exact: True
+
+[19] EN: Several women wait outside in a city.
+    expected: Mehrere Frauen warten in einer Stadt im Freien. <eos>
+    generated: Mehrere Frauen warten in einer Stadt im Freien. <eos>
+    exact: True
+
+[20] EN: A lady in a black top with glasses is sprinkling powdered sugar on a bundt cake.
+    expected: Eine Frau mit schwarzem Oberteil und Brille streut Puderzucker auf einem Gugelhupf. <eos>
+    generated: Eine Frau mit schwarzem Oberteil und Brille streut Puderzucker auf einem Gugelhupf. <eos>
+    exact: True
+
+[21] EN: A little girl is sitting in front of a large painted rainbow.
+    expected: Ein kleines Mädchen sitzt vor einem großen gemalten Regenbogen. <eos>
+    generated: Ein kleines Mädchen sitzt vor einem großen gemalten Regenbogen. <eos>
+    exact: True
+
+[22] EN: A man lays on the bench to which a white dog is also tied.
+    expected: Ein Mann liegt auf der Bank, an die auch ein weißer Hund angebunden ist. <eos>
+    generated: Ein Mann liegt auf der Bank, an die auch ein weißer Hund angebunden ist. <eos>
+    exact: True
+
+[23] EN: Five people are sitting in a circle with instruments.
+    expected: Fünf Personen sitzen mit Instrumenten im Kreis. <eos>
+    generated: Fünf Personen sitzen mit Instrumenten im Kreis. <eos>
+    exact: True
+
+[24] EN: A bunch of elderly women play their clarinets together as they read off sheet music.
+    expected: Eine Gruppe älterer Frauen spielt zusammen Klarinette von Notenblättern. <eos>
+    generated: Eine Gruppe älterer Frauen spielt zusammen Klarinette von Notenblättern. <eos>
+    exact: True
+
+[25] EN: A large structure has broken and is laying in a roadway.
+    expected: Ein großes Bauwerk ist kaputt gegangen und liegt auf einer Fahrbahn. <eos>
+    generated: Ein großes Bauwerk ist kaputt gegangen und liegt auf einer Fahrbahn. <eos>
+    exact: True
+
+[26] EN: A large crowd of people stand outside in front of the entrance to a Metro station.
+    expected: Eine große Menschenmenge steht außen vor dem Eingang einer Metrostation. <eos>
+    generated: Eine große Menschenmenge steht außen vor dem Eingang einer Metrostation. <eos>
+    exact: True
+
+[27] EN: A man getting a tattoo on his back.
+    expected: Ein Mann, der ein Tattoo auf seinem Rücken erhält. <eos>
+    generated: Ein Mann, der ein Tattoo auf seinem Rücken erhält. <eos>
+    exact: True
+
+[28] EN: Two children sit on a small seesaw in the sand.
+    expected: Zwei Kinder sitzen auf einer kleinen Wippe im Sand. <eos>
+    generated: Zwei Kinder sitzen auf einer kleinen Wippe im Sand. <eos>
+    exact: True
+
+[29] EN: A man wearing a reflective vest and a hard hat holds a flag in the road
+    expected: Ein Mann, der eine reflektierende Weste und einen Schutzhelm trägt, hält eine Flagge in die Straße. <eos>
+    generated: Ein Mann, der eine reflektierende Weste und einen Schutzhelm trägt, hält eine Flagge in die Straße. <eos>
+    exact: True
+
+[30] EN: A person dressed in a blue coat is standing in on a busy sidewalk, studying painting of a street scene.
+    expected: Eine Person in einem blauen Mantel steht auf einem belebten Gehweg und betrachtet ein Gemälde einer Straßenszene. <eos>
+    generated: Eine Person in einem blauen Mantel steht auf einem belebten Gehweg und betrachtet ein Gemälde einer Straßenszene. <eos>
+    exact: True
+
+[31] EN: A man in green pants walking down the road.
+    expected: Ein Mann in grünen Hosen läuft die Straße entlang. <eos>
+    generated: Ein Mann in grünen Hosen läuft die Straße entlang. <eos>
+    exact: True
+
+[32] EN: The small child climbs on a red ropes on a playground.
+    expected: Das kleine Kind klettert an roten Seilen auf einem Spielplatz. <eos>
+    generated: Das kleine Kind klettert an roten Seilen auf einem Spielplatz. <eos>
+    exact: True
+
+[33] EN: You know i am looking like Justin Bieber.
+    expected: Du weißt, dass ich aussehe wie Justin Bieber. <eos>
+    generated: Du weißt, dass ich aussehe wie Justin Bieber. <eos>
+    exact: True
+
+[34] EN: A young man in a black and yellow jacket is gazing at something and smiling.
+    expected: Ein junger Mann in einer schwarz-gelben Jacke blickt etwas an und lächelt. <eos>
+    generated: Ein junger Mann in einer schwarz-gelben Jacke blickt etwas an und lächelt. <eos>
+    exact: True
+
+[35] EN: A man standing at a urinal with a coffee cup.
+    expected: Ein Mann, der mit einer Tasse Kaffee an einem Urinal steht. <eos>
+    generated: Ein Mann, der mit einer Tasse Kaffee an einem Urinal steht. <eos>
+    exact: True
+
+[36] EN: Five people walking with a multicolored sky in the background.
+    expected: Fünf gehende Personen mit einem mehrfarbigen Himmel im Hintergrund. <eos>
+    generated: Fünf gehende Personen mit einem mehrfarbigen Himmel im Hintergrund. <eos>
+    exact: True
+
+[37] EN: A old man having a beer alone.
+    expected: Ein alter Mann, der allein ein Bier trinkt. <eos>
+    generated: Ein alter Mann, der allein ein Bier trinkt. <eos>
+    exact: True
+
+[38] EN: A trained police dog sits next to his handler in front of the police van.
+    expected: Ein geschulter Polizeihund sitzt neben dem Hundeführer vor dem Polizeitransporter. <eos>
+    generated: Ein geschulter Polizeihund sitzt neben dem Hundeführer vor dem Polizeitransporter. <eos>
+    exact: True
+
+[39] EN: A person riding a bike on a snowy road.
+    expected: Eine Person fährt auf einer verschneiten Straße Fahrrad. <eos>
+    generated: Eine Person fährt auf einer verschneiten Straße Fahrrad. <eos>
+    exact: True
+
+[40] EN: Five men, uniformly dressed in white shirts, tie and black slacks converse at the back of an open van.
+    expected: Fünf Männer, die alle weiße Hemden, Krawatten und schwarze Freizeithosen tragen, unterhalten sich hinter einem Lieferwagen. <eos>
+    generated: Fünf Männer, die alle weiße Hemden, Krawatten und schwarze Freizeithosen tragen, unterhalten sich hinter einem Lieferwagen. <eos>
+    exact: True
+
+[41] EN: A man with a backwards hat works on machinery.
+    expected: Ein Mann mit einem nach hinten gerichteten Hut arbeitet an Maschinen. <eos>
+    generated: Ein Mann mit einem nach hinten gerichteten Hut arbeitet an Maschinen. <eos>
+    exact: True
+
+[42] EN: A black woman and a white man working in a factory setting packing jars with candles into boxes.
+    expected: Eine schwarze Frau und ein weißer Mann arbeiten in einer Fabrikumgebung und packen Gläser mit Kerzen in Kartons. <eos>
+    generated: Eine schwarze Frau und ein weißer Mann arbeiten in einer Fabrikumgebung und packen Gläser mit Kerzen in Kartons. <eos>
+    exact: True
+
+[43] EN: Asian man sweeping the walkway.
+    expected: Ein asiatischer Mann kehrt den Gehweg. <eos>
+    generated: Ein asiatischer Mann kehrt den Gehweg. <eos>
+    exact: True
+
+[44] EN: A man leans into a car to talk to the driver, as a man on a bicycle looks on.
+    expected: Ein Mann lehnt sich in ein Auto, um mit dem Fahrer zu reden, während ein Mann auf einem Fahrrad zusieht. <eos>
+    generated: Ein Mann lehnt sich in ein Auto, um mit dem Fahrer zu reden, während ein Mann auf einem Fahrrad zusieht. <eos>
+    exact: True
+
+[45] EN: Two young toddlers outside on the grass.
+    expected: Zwei Kleinkinder im Freien auf dem Gras. <eos>
+    generated: Zwei Kleinkinder im Freien auf dem Gras. <eos>
+    exact: True
+
+[46] EN: People are watching a person in a weird vehicle in a plaza.
+    expected: Leute sehen einer Person in einem seltsamen Fahrzeug auf einem Platz zu. <eos>
+    generated: Leute sehen einer Person in einem seltsamen Fahrzeug auf einem Platz zu. <eos>
+    exact: True
+
+[47] EN: A man walks by a silver vehicle.
+    expected: Ein Mann geht an einem silbernen Fahrzeug vorbei. <eos>
+    generated: Ein Mann geht an einem silbernen Fahrzeug vorbei. <eos>
+    exact: True
+
+[48] EN: A beautiful bride walking on a sidewalk with her new husband.
+    expected: Eine schöne Braut geht auf einem Gehweg mit ihrem neuen Ehemann. <eos>
+    generated: Eine schöne Braut geht auf einem Gehweg mit ihrem neuen Ehemann. <eos>
+    exact: True
+
+[49] EN: A little boy playing GameCube at a McDonald's.
+    expected: Ein kleiner Junge spielt bei McDonald's GameCube. <eos>
+    generated: Ein kleiner Junge spielt bei McDonald's GameCube. <eos>
+    exact: True
+
+[50] EN: A white dog shakes on the edge of a beach with an orange ball.
+    expected: Ein weißer Hund schüttelt sich am Rande eines Strands mit einem orangefarbenen Ball. <eos>
+    generated: Ein weißer Hund schüttelt sich am Rande eines Strands mit einem orangefarbenen Ball. <eos>
+    exact: True
+
+[51] EN: A group of people having a barbecue at a park.
+    expected: Eine Gruppe von Personen, die im Park grillen. <eos>
+    generated: Eine Gruppe von Personen, die im Park grillen. <eos>
+    exact: True
+
+[52] EN: A man in sunglasses puts his arm around a woman in a black and white blouse.
+    expected: Ein Mann mit Sonnenbrille legt seinen Arm um eine Frau in einer schwarz-weißen Bluse. <eos>
+    generated: Ein Mann mit Sonnenbrille legt seinen Arm um eine Frau in einer schwarz-weißen Bluse. <eos>
+    exact: True
+
+[53] EN: A man with a balloon hat and people eating outdoors at picnic tables.
+    expected: Ein Mann mit einem Luftballonhut und Leute, die im Freien an Picknicktischen essen. <eos>
+    generated: Ein Mann mit einem Luftballonhut und Leute, die im Freien an Picknicktischen essen. <eos>
+    exact: True
+
+[54] EN: A boy jump kicking over three kids kicking wood during a tae kwon do competition.
+    expected: Ein Junge, der während eines Taekwondo-Wettbewerbs einen Sprungtritt über drei Kinder macht und dabei auf Holz tritt. <eos>
+    generated: Ein Junge, der während eines Taekwondo-Wettbewerbs einen Sprungtritt über drei Kinder macht und dabei auf Holz tritt. <eos>
+    exact: True
+
+[55] EN: A boy in a red jacket pouring water on a man in a white shirt
+    expected: Ein Junge in einer roten Jacke, der Wasser auf einen Mann in einem weißen Hemd gießt. <eos>
+    generated: Ein Junge in einer roten Jacke, der Wasser auf einen Mann in einem weißen Hemd gießt. <eos>
+    exact: True
+
+[56] EN: A man with a red jacket is shielding himself from the sun trying to read a piece of paper.
+    expected: Ein Mann mit einer roten Jacke, der sich vor der Sonne schützt und versucht, ein Stück Papier zu lesen. <eos>
+    generated: Ein Mann mit einer roten Jacke, der sich vor der Sonne schützt und versucht, ein Stück Papier zu lesen. <eos>
+    exact: True
+
+[57] EN: Men walking down a street with children.
+    expected: Männer, die eine Straße mit Kindern entlang laufen. <eos>
+    generated: Männer, die eine Straße mit Kindern entlang laufen. <eos>
+    exact: True
+
+[58] EN: A little boy is standing on the street while a man in overalls is working on a stone wall.
+    expected: Ein kleiner Junge, der auf der Straße steht, während ein Mann in einem Overall an einer Steinwand arbeitet. <eos>
+    generated: Ein kleiner Junge, der auf der Straße steht, während ein Mann in einem Overall an einer Steinwand arbeitet. <eos>
+    exact: True
+
+[59] EN: A black dog leaps over a log.
+    expected: Ein schwarzer Hund springt über einen Baumstamm. <eos>
+    generated: Ein schwarzer Hund springt über einen Baumstamm. <eos>
+    exact: True
+
+[60] EN: A man in a suit is running past two other gentleman, also dressed in a suit.
+    expected: Ein Mann in einem Anzug rennt an zwei anderen Herren vorbei, die auch einen Anzug tragen. <eos>
+    generated: Ein Mann in einem Anzug rennt an zwei anderen Herren vorbei, die auch einen Anzug tragen. <eos>
+    exact: True
+
+[61] EN: Man in a red shirt riding his bicycle around water.
+    expected: Ein Mann in einem roten Hemd, der mit dem Fahrrad um Wasser herum fährt. <eos>
+    generated: Ein Mann in einem roten Hemd, der mit dem Fahrrad um Wasser herum fährt. <eos>
+    exact: True
+
+[62] EN: A barefooted man wearing olive green shorts grilling hotdogs on a small propane grill while holding a blue plastic cup.
+    expected: Ein Mann, der barfuß ist, olivgrüne kurze Hosen trägt, auf einem kleinen Propangasgrill Hotdogs grillt und gleichzeitig eine blaue Kunststofftasse hält. <eos>
+    generated: Ein Mann, der barfuß ist, olivgrüne kurze Hosen trägt, auf einem kleinen Propangasgrill Hotdogs grillt und gleichzeitig eine blaue Kunststofftasse hält. <eos>
+    exact: True
+
+[63] EN: A dog is running in the snow
+    expected: Ein Hund rennt im Schnee. <eos>
+    generated: Ein Hund rennt im Schnee. <eos>
+    exact: True
+
+[64] EN: A crowd is standing and waiting for the green light.
+    expected: Eine Menschenmenge steht und wartet, bis die Ampel grün wird. <eos>
+    generated: Eine Menschenmenge steht und wartet, bis die Ampel grün wird. <eos>
+    exact: True
+
+[65] EN: Man on skis looking at artwork for sale in the snow
+    expected: Mann auf Skiern, das zu verkaufende Kunstwerke im Schnee betrachtet. <eos>
+    generated: Mann auf Skiern, das zu verkaufende Kunstwerke im Schnee betrachtet. <eos>
+    exact: True
+
+[66] EN: Seven climbers are ascending a rock face whilst another man stands holding the rope.
+    expected: Sieben Kletterer klettern eine Felswand hoch, während ein anderer Mann dasteht und das Seil hält. <eos>
+    generated: Sieben Kletterer klettern eine Felswand hoch, während ein anderer Mann dasteht und das Seil hält. <eos>
+    exact: True
+
+[67] EN: The young gymnast's supple body soars above the balance beam.
+    expected: Der gelenkige Körper des jungen Turners schwebt über dem Schwebebalken. <eos>
+    generated: Der gelenkige Körper des jungen Turners schwebt über dem Schwebebalken. <eos>
+    exact: True
+
+[68] EN: A young boy is pushing a toy ATV around a rubber pool
+    expected: Ein Junge schiebt ein Spielzeug-Geländefahrzeug um einen Gummi-Pool. <eos>
+    generated: Ein Junge schiebt ein Spielzeug-Geländefahrzeug um einen Gummi-Pool. <eos>
+    exact: True
+
+[69] EN: Woman in red windbreaker looking though a rooftop binoculars at the city below.
+    expected: Eine Frau in einer roten Windjacke, die über ein auf einem Dach installiertes Fernrohr auf die darunterliegende Stadt blickt. <eos>
+    generated: Eine Frau in einer roten Windjacke, die über ein auf einem Dach installiertes Fernrohr auf die darunterliegende Stadt blickt. <eos>
+    exact: True
+
+[70] EN: A man is standing in front of a small red object that looks like a plane.
+    expected: Ein Mann steht vor einem kleinen roten Objekt, das wie ein Flugzeug aussieht. <eos>
+    generated: Ein Mann steht vor einem kleinen roten Objekt, das wie ein Flugzeug aussieht. <eos>
+    exact: True
+
+[71] EN: A dog is playing with a hose.
+    expected: Ein Hund spielt mit einem Schlauch. <eos>
+    generated: Ein Hund spielt mit einem Schlauch. <eos>
+    exact: True
+
+[72] EN: A man and a little girl happily posing in front of their cart in a supermarket.
+    expected: Ein Mann und ein kleines Mädchen posieren glücklich vor ihrem Einkaufswagen im Supermarkt. <eos>
+    generated: Ein Mann und ein kleines Mädchen posieren glücklich vor ihrem Einkaufswagen im Supermarkt. <eos>
+    exact: True
+
+[73] EN: A white dog is about to catch a yellow dog toy.
+    expected: Ein weißer Hund ist kurz davor, ein gelbes Hundespielzeug zu fangen. <eos>
+    generated: Ein weißer Hund ist kurz davor, ein gelbes Hundespielzeug zu fangen. <eos>
+    exact: True
+
+[74] EN: Guy in green shirt with hand covering part of his face in restaurant booth.
+    expected: Ein Kerl in einem grünen Hemd, dessen Hand einen Teil seines Gesichts bedeckt, in einer Nische im Restaurant. <eos>
+    generated: Ein Kerl in einem grünen Hemd, dessen Hand einen Teil seines Gesichts bedeckt, in einer Nische im Restaurant. <eos>
+    exact: True
+
+[75] EN: A black and white dog jumps up towards a yellow toy.
+    expected: Ein schwarz-weißer Hund spring zu einem gelben Spielzeug hoch. <eos>
+    generated: Ein schwarz-weißer Hund spring zu einem gelben Spielzeug hoch. <eos>
+    exact: True
+
+[76] EN: Two hikers resting by a patch of snow.
+    expected: Zwei Wanderer machen bei einem Stückchen Schnee Pause. <eos>
+    generated: Zwei Wanderer machen bei einem Stückchen Schnee Pause. <eos>
+    exact: True
+
+[77] EN: A man showing off his new wooden creation.
+    expected: Ein Mann führt seine neue hölzerne Kreation vor. <eos>
+    generated: Ein Mann führt seine neue hölzerne Kreation vor. <eos>
+    exact: True
+
+[78] EN: A elderly father and his grown son are preparing for a camping trip in the wild.
+    expected: Ein älterer Vater und sein erwachsener Sohn bereiten sich auf einen Camping-Ausflug in der Wildnis vor. <eos>
+    generated: Ein älterer Vater und sein erwachsener Sohn bereiten sich auf einen Camping-Ausflug in der Wildnis vor. <eos>
+    exact: True
+
+[79] EN: A bearded traveler in a red shirt sitting in a car and reading a map.
+    expected: Ein Reisender mit Bart in einem roten Hemd, der in einem Auto sitzt und eine Karte liest. <eos>
+    generated: Ein Reisender mit Bart in einem roten Hemd, der in einem Auto sitzt und eine Karte liest. <eos>
+    exact: True
+
+[80] EN: A young boy waves his hand at the duck in the water surrounded by a green park.
+    expected: Ein Junge winkt einer Ente im Wasser zu, umgeben von einer Grünanlage. <eos>
+    generated: Ein Junge winkt einer Ente im Wasser zu, umgeben von einer Grünanlage. <eos>
+    exact: True
+
+[81] EN: A couple sit on the grass with a baby and stroller.
+    expected: Ein Paar sitzt mit Baby und Sportwagen im Gras. <eos>
+    generated: Ein Paar sitzt mit Baby und Sportwagen im Gras. <eos>
+    exact: True
+
+[82] EN: Some men standing in front of a building next to a parked car.
+    expected: Ein paar Männer stehen vor einem Gebäude neben einem parkenden Auto. <eos>
+    generated: Ein paar Männer stehen vor einem Gebäude neben einem parkenden Auto. <eos>
+    exact: True
+
+[83] EN: The black dog runs through the water.
+    expected: Der schwarze Hund rennt durch das Wasser. <eos>
+    generated: Der schwarze Hund rennt durch das Wasser. <eos>
+    exact: True
+
+[84] EN: A man is drilling through the frozen ice of a pond.
+    expected: Ein Mann bohrt durch das gefrorene Eis eines Teichs. <eos>
+    generated: Ein Mann bohrt durch das gefrorene Eis eines Teichs. <eos>
+    exact: True
+
+[85] EN: Two large tan dogs play along a sandy beach.
+    expected: Zwei große lohfarbene Hunde spielen an einem sandigen Strand. <eos>
+    generated: Zwei große lohfarbene Hunde spielen an einem sandigen Strand. <eos>
+    exact: True
+
+[86] EN: A person in blue and red ice climbing with two picks.
+    expected: Eine Person in blau und rot, die mit zwei Pickeln eisklettert. <eos>
+    generated: Eine Person in blau und rot, die mit zwei Pickeln eisklettert. <eos>
+    exact: True
+
+[87] EN: Three people walking on a path in a meadow.
+    expected: Drei Personen, die auf einem Pfad in einer Wiese gehen. <eos>
+    generated: Drei Personen, die auf einem Pfad in einer Wiese gehen. <eos>
+    exact: True
+
+[88] EN: A man in black attire shovels snow into the street, disregarding all public safety.
+    expected: Ein Mann in Schwarz schaufelt Schnee auf die Straße und ignoriert dabei die öffentliche Sicherheit. <eos>
+    generated: Ein Mann in Schwarz schaufelt Schnee auf die Straße und ignoriert dabei die öffentliche Sicherheit. <eos>
+    exact: True
+
+[89] EN: A couple stands behind their wedding cake.
+    expected: Ein Paar steht hinter seiner Hochzeitstorte. <eos>
+    generated: Ein Paar steht hinter seiner Hochzeitstorte. <eos>
+    exact: True
+
+[90] EN: A wet black dog is carrying a green toy through the grass.
+    expected: Ein nasser schwarzer Hund trägt ein grünes Spielzeug durch das Gras. <eos>
+    generated: Ein nasser schwarzer Hund trägt ein grünes Spielzeug durch das Gras. <eos>
+    exact: True
+
+[91] EN: Villagers selling their crops at the market.
+    expected: Dorfbewohner verkaufen ihre Ernte auf dem Markt. <eos>
+    generated: Dorfbewohner verkaufen ihre Ernte auf dem Markt. <eos>
+    exact: True
+
+[92] EN: In a crowded concert a man in white is approaching the main singer who is wearing a yellow shirt.
+    expected: In einem vollen Konzert nähert sich ein Mann dem Hauptsänger, der ein gelbes Hemd trägt. <eos>
+    generated: In einem vollen Konzert nähert sich ein Mann dem Hauptsänger, der ein gelbes Hemd trägt. <eos>
+    exact: True
+
+[93] EN: A boy jumps on his skateboard while a crowd watches
+    expected: Ein Junge springt auf seinem Skateboard, und eine Menschenmenge sieht zu. <eos>
+    generated: Ein Junge springt auf seinem Skateboard, und eine Menschenmenge sieht zu. <eos>
+    exact: True
+
+[94] EN: A man and a baby are in a yellow kayak on water.
+    expected: Ein Mann und ein Baby befinden sich in einem gelben Kajak auf dem Wasser. <eos>
+    generated: Ein Mann und ein Baby befinden sich in einem gelben Kajak auf dem Wasser. <eos>
+    exact: True
+
+[95] EN: Two people are sitting on a bench, and one women is standing by them.
+    expected: Zwei Personen sitzen auf einer Bank, und eine Frau steht neben ihnen. <eos>
+    generated: Zwei Personen sitzen auf einer Bank, und eine Frau steht neben ihnen. <eos>
+    exact: True
+
+[96] EN: A construction site on a street with three men working.
+    expected: Eine Baustelle auf einer Straße mit drei arbeitenden Männern. <eos>
+    generated: Eine Baustelle auf einer Straße mit drei arbeitenden Männern. <eos>
+    exact: True
+
+[97] EN: Two men sitting on a bench talking, with a billboard advertisement for glasses in the background.
+    expected: Zwei Männer sitzen auf einer Bank und reden, im Hintergrund eine Reklamefläche mit Werbung für Brillen. <eos>
+    generated: Zwei Männer sitzen auf einer Bank und reden, im Hintergrund eine Reklamefläche mit Werbung für Brillen. <eos>
+    exact: True
+
+[98] EN: A group of youths march down the street waving flags showing the color spectrum.
+    expected: Eine Gruppe Jugendlicher geht die Straße entlang und schwenkt Fahnen, die das Farbspektrum zeigen. <eos>
+    generated: Eine Gruppe Jugendlicher geht die Straße entlang und schwenkt Fahnen, die das Farbspektrum zeigen. <eos>
+    exact: True
+
+[99] EN: Three old men are watching another man prepare fish.
+    expected: Drei alte Männer sehen einem anderen Mann zu, wie er Fisch zubereitet. <eos>
+    generated: Drei alte Männer sehen einem anderen Mann zu, wie er Fisch zubereitet. <eos>
+    exact: True
+
+[100] EN: A woman in a white tank top with a green flowing skirt, on stage singing a song.
+    expected: Eine Frau einem einem weißen Pullunder mit einem grünen, wallenden Rock ein Lied singend auf der Bühne. <eos>
+    generated: Eine Frau einem einem weißen Pullunder mit einem grünen, wallenden Rock ein Lied singend auf der Bühne. <eos>
+    exact: True

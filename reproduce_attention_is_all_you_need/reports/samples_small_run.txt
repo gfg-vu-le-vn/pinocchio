@@ -1,0 +1,119 @@
+[1] EN: A woman wearing a veil is sitting in front of a blanket.
+    reference: Eine Frau mit einem Schleier sitzt vor einer Decke. <eos>
+    generated: Eine Frau mit einer beleucht vor einem Telefon. <eos>
+
+[2] EN: A male in a black shirt, and black pants, working on the engine of an old, green antique automobile, with a yellow gas canister sitting on the grass.
+    reference: Ein Mann in einem schwarzen Hemd und schwarzen Hosen, der auf dem Motor eines alten, grünen, antiken Autos arbeitet, während ein gelber Benzinkanister im Gras steht. <eos>
+    generated: Eine männliche Person in einem schwarzen Hemden, die an einem alten Wiesigen Gegel und einem alten Wettenschwand arbeitet, mit einer Wiese. <eos>
+
+[3] EN: An older man with a "slow" sign smiles at the camera.
+    reference: Ein älterer Mann mit einem „slow“-Schild lächelt in die Kamera. <eos>
+    generated: Ein älterer Mann mit einem „Obama“-Kolken in der Kamera lächelt. <eos>
+
+[4] EN: A smiling young woman in an orange jacket and jeans, walking down a hiking trail.
+    reference: Eine lächelnde junge Frau in orangefarbener Jacke und Jeans geht einen Wanderweg entlang. <eos>
+    generated: Eine lächelnde Frau in orangefarbener Jacke und Jeans geht auf einen orangefarbenen Pfad entlang. <eos>
+
+[5] EN: A group of people walking down a trail in the woods.
+    reference: Eine Gruppe geht einen Pfad im Wald hinunter. <eos>
+    generated: Eine Gruppe geht in einem Weg in der Luft über den Wald. <eos>
+
+[6] EN: Two young girls, one blond and the other brunette, jump on a green couch in a bright, sun drenched room.
+    reference: Zwei kleine Mädchen, eins blond und eins brünett, springen auf einer grünen Couch in einem hellen, sonnendurchfluteten Zimmer. <eos>
+    generated: Zwei kleine Männer, ein grünen Jungen, und ein grünen Couch auf einem grünen Sofa spielen. <eos>
+
+[7] EN: An old man with a mustache is sitting down holding a gun and smiling.
+    reference: Ein sitzender alter Mann mit Schnauzbart hält ein Gewehr und lächelt. <eos>
+    generated: Ein alter Mann mit Schnurrbart sitzt mit einer Schusswaffe und lächelt eine Schusswaffe. <eos>
+
+[8] EN: A young man playing an electric guitar while sitting on the sidewalk.
+    reference: Ein junger Mann sitzt auf dem Gehsteig und spielt E-Gitarre. <eos>
+    generated: Ein junger Mann spielt auf dem Bürgersteig und spielt auf dem Bürgersteig.
+
+[9] EN: A man wearing glasses and a blue jacket is smiling while men behind him are cooking on a grill.
+    reference: Ein Mann mit Brille und blauer Jacke lächelt, während Männer hinter ihm auf einem Grill kochen. <eos>
+    generated: Ein Mann mit Brille und lächelt ein lächelt, während ein Mädchen zusieht. <eos>
+
+[10] EN: A little girl sits in a highchair, looking unhappy.
+    reference: Ein kleines Mädchen sitzt in einem Hochstuhl und schaut unglücklich drein. <eos>
+    generated: Ein kleines Mädchen sitzt in einem Hochstuhl und schaut aus. <eos>
+
+[11] EN: There is a construction site with a backhoe and a man with a shovel.
+    reference: Eine Baustelle mit einem Bagger und einem Mann mit einer Schaufel ist zu sehen. <eos>
+    generated: Eine Baustelle steht mit einem Bauen und ein Mann auf ein Mann mit einem Mann und einer Schaufel.
+
+[12] EN: An Asian man lies on a tiled floor with two children, using old clothes for pillows.
+    reference: Ein asiatischer Mann liegt mit zwei Kindern auf einem Fliesenboden und verwendet alte Kleidung als Kissen. <eos>
+    generated: Ein asiatischer Mann liegt auf einem gekleidetenenen und zwei Kinder, die auf einem alten Lieder. <eos>
+
+[13] EN: A woman with short blond-hair rises from a chair as another woman in a burgundy shirt laughs.
+    reference: Eine Frau mit kurzen blonden Haaren steht von einem Stuhl auf, während eine andere Frau in einem burgunderroten Oberteil lacht. <eos>
+    generated: Eine Frau mit kurzem Haar, die einen anderen Frau mit einem anderen Frau mit kurzen Bikini schaut. <eos>
+
+[14] EN: A group of people are eating in a restaurant with a mural of a lady shopping behind them.
+    reference: Eine Gruppe von Menschen isst in einem Restaurant, hinter ihnen ist ein Wandbild von einer Dame beim Einkaufen. <eos>
+    generated: Eine Gruppe, die ein Einkaufenster mit einem Restaurant vor einem Einkaufswagen. <eos>
+
+[15] EN: A person on a motorcycle popping a wheelie in a parkinglot.
+    reference: Ein Mensch auf einem Motorrad fährt auf einem Parkplatz nur auf dem Hinterrad. <eos>
+    generated: Eine Person auf einem Motorrad lächelndlicher von einem Parkplatz einen Parkplatz. <eos>
+
+[16] EN: A child is jumping into the water next to a pile of seaweed.
+    reference: Ein Kind springt neben einem Haufen Seetang ins Wasser. <eos>
+    generated: Ein Kind springt neben einem Haufen ins Wasser. <eos>
+
+[17] EN: People skate in an urban outdoor ice skating rink
+    reference: Menschen fahren Schlittschuh auf einer Outdoor-Eislaufbahn in einer Stadt. <eos>
+    generated: Leute in einer städtischen Umgebung auf einer städtischen Wettbahn. <eos>
+
+[18] EN: A man demonstrating how a computer system works.
+    reference: Ein Mann zeigt, wie ein Computersystem funktioniert. <eos>
+    generated: Ein Mann kommt bei einem Computerbildschirm. <eos>
+
+[19] EN: Two old men with hats are standing in between cars with their accordions.
+    reference: Zwei alte Männer mit Hüten stehen mit Akkordeons zwischen Autos. <eos>
+    generated: Zwei alte Männer mit Hüten und mehreren zwischen Baum mit ihre anderen. <eos>
+
+[20] EN: A brindle-coated dog is growling at a jumping brown dog with purple collar inside a park enclosure.
+    reference: In einem Park knurrt ein gestromerter Hund einen springenden braunen Hund mit violettem Halsband an. <eos>
+    generated: Ein gefroamerikanischer Hund mit einem braunen Hund, der in einem braunen Hund mit einem großen Hund mit einem roten
+
+[21] EN: Two men fighting while playing frisbee.
+    reference: Zwei Männer, die Frisbee spielen und miteinander kämpfen. <eos>
+    generated: Zwei Männer kämpfen spielen, während eine Frisbee. <eos>
+
+[22] EN: A man in a black outfit poses in front of the eiffel tower.
+    reference: Ein Mann mit schwarzem Outfit posiert vor dem Eiffelturm. <eos>
+    generated: Ein Mann in schwarzem Outfit posiert vor dem anderen Mann. <eos>
+
+[23] EN: Two men beating on drums and one man blowing a horn sitting outside.
+    reference: Zwei Männer schlagen Trommeln und ein Mann bläst ein Horn; sie sitzen im Freien. <eos>
+    generated: Zwei Männer sitzen und ein Mann, ein Mann sitzen draußen im Freien und einander. <eos>
+
+[24] EN: A little girl is sitting in the grass balancing a rock on her arm.
+    reference: Ein kleines Mädchen sitzt im Gras und balanciert einen Stein auf dem Arm. <eos>
+    generated: Ein kleines Mädchen sitzt auf dem Gras und fährt einen Felsen. <eos>
+
+[25] EN: A girl with a pink striped shirt is walking up a set of stone stairs.
+    reference: Ein Mädchen mit einem rosafarbenen gestreiften Hemd geht eine Steintreppe hinauf. <eos>
+    generated: Ein Mädchen mit einem pinkfarbenen Hemd geht eine Treppe hoch. <eos>
+
+[26] EN: A female is working in a laboratory with science equipment.
+    reference: Eine weibliche Person arbeitet in einem Labor mit Forschungsausrüstung. <eos>
+    generated: Eine weibliche Person arbeitet mit einem Labor. <eos>
+
+[27] EN: A blond lady in a pink shirt is singing in front of a brick wall.
+    reference: Eine blonde Dame in pinkfarbenem Hemd singt vor einer Ziegelmauer. <eos>
+    generated: Eine blonde Dame in pinkfarbenem Hemd singt vor einer Ziegelmauer. <eos>
+
+[28] EN: Child in orange jacket and a helmet playing in the snow.
+    reference: Ein Kind mit einer orangefarbenen Jacke und einem Helm spielt im Schnee. <eos>
+    generated: Kind in orangefarbener Jacke und Helm spielt im Schnee. <eos>
+
+[29] EN: Urban Tree worker pruning a tree while suspended by a harness.
+    reference: Städtische Baumarbeiter sind in Geschirren aufgehängt und stutzen einen Baum. <eos>
+    generated: Ein Arbeiter, der einen Baumverkommt, während eine verwirrachsstet, während ein
+
+[30] EN: A man dressed as a cook enjoys a meal and bottle of wine in an empty restaurant.
+    reference: Ein als Koch gekleideter Mann in einem leeren Restaurant genießt eine Mahlzeit und eine Flasche Wein. <eos>
+    generated: Ein Mann und Küche sich an einem leeren Gegelkommenstand und bereitet ein Essen. <eos>

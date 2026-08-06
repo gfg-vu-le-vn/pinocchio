@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSrc"
+  short_description: "Fetch dependency source into repo-local opensrc"
+  default_prompt: "Use $opensrc to fetch and inspect dependency source code."
