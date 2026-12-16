@@ -1,0 +1,63 @@
+START phase_08_8/cola
+DONE phase_08_8/cola
+START phase_08_8/sst2
+DONE phase_08_8/sst2
+START phase_08_8/rte
+DONE phase_08_8/rte
+START phase_08_8/qnli
+DONE phase_08_8/qnli
+START phase_08_8/mnli
+DONE phase_08_8/mnli
+START phase_08_8/mrpc
+DONE phase_08_8/mrpc
+START phase_08_8/qqp
+Traceback (most recent call last):
+  File "/home/vule/projects/pinocchio/reproduce_gpt1/src/run_loop4_finetune.py", line 59, in <module>
+    main()
+  File "/home/vule/projects/pinocchio/reproduce_gpt1/src/run_loop4_finetune.py", line 53, in main
+    run_group("phase_08_8", None, summary)
+  File "/home/vule/projects/pinocchio/reproduce_gpt1/src/run_loop4_finetune.py", line 38, in run_group
+    raise RuntimeError(f"{name}/{task} failed; see {log_path}")
+RuntimeError: phase_08_8/qqp failed; see /home/vule/projects/pinocchio/reproduce_gpt1/reports/loop_4/finetune/phase_08_8_qqp.log
+SKIP completed phase_08_8/cola
+SKIP completed phase_08_8/sst2
+SKIP completed phase_08_8/rte
+SKIP completed phase_08_8/qnli
+SKIP completed phase_08_8/mnli
+SKIP completed phase_08_8/mrpc
+START phase_08_8/qqp
+Traceback (most recent call last):
+  File "/home/vule/projects/pinocchio/reproduce_gpt1/src/run_loop4_finetune.py", line 72, in <module>
+    main()
+  File "/home/vule/projects/pinocchio/reproduce_gpt1/src/run_loop4_finetune.py", line 66, in main
+    run_group("phase_08_8", None, summary)
+  File "/home/vule/projects/pinocchio/reproduce_gpt1/src/run_loop4_finetune.py", line 51, in run_group
+    raise RuntimeError(f"{name}/{task} failed; see {log_path}")
+RuntimeError: phase_08_8/qqp failed; see /home/vule/projects/pinocchio/reproduce_gpt1/reports/loop_4/finetune/phase_08_8_qqp.log
+SKIP completed phase_08_8/cola
+SKIP completed phase_08_8/sst2
+SKIP completed phase_08_8/rte
+SKIP completed phase_08_8/qnli
+SKIP completed phase_08_8/mnli
+SKIP completed phase_08_8/mrpc
+START phase_08_8/qqp
+DONE phase_08_8/qqp
+START phase_08_8/stsb
+DONE phase_08_8/stsb
+START phase_08_9/cola
+DONE phase_08_9/cola
+START phase_08_9/sst2
+DONE phase_08_9/sst2
+START phase_08_9/rte
+DONE phase_08_9/rte
+START phase_08_9/qnli
+DONE phase_08_9/qnli
+START phase_08_9/mnli
+DONE phase_08_9/mnli
+START phase_08_9/mrpc
+DONE phase_08_9/mrpc
+START phase_08_9/qqp
+DONE phase_08_9/qqp
+START phase_08_9/stsb
+DONE phase_08_9/stsb
+ALL_DONE

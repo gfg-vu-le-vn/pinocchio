@@ -1,0 +1,6 @@
+  mnli/train: dropped 59/392561 examples over max_length=256
+epoch=0 step=12266/36798 l2=0.6989 l1=4.8401 valid_accuracy=0.6158
+epoch=1 step=24532/36798 l2=0.7787 l1=4.7942 valid_accuracy=0.6686
+epoch=2 step=36798/36798 l2=0.6963 l1=4.7504 valid_accuracy=0.6812
+  valid_accuracy_official=0.6829 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.681239388794567, 'metric_name': 'accuracy', 'epochs_run': 3, 'valid_metric_official': 0.6829342842587875}

@@ -1,0 +1,36 @@
+{
+  "task": "LAMBADA-test",
+  "checkpoint": "checkpoints/llama_2L_dn100_best.pt",
+  "checkpoint_sha256": "d03fa04ac896a37fd8cc400202ca71617cff8289a3d68e199865958c55e262c2",
+  "tokenizer_sha256": "855ec41a9d90094ebb1189ee8082e915505cf2dfe0691a4f39da9c020f9476b2",
+  "prompt_format": "full passage, target = final whitespace-delimited word, leading space preserved",
+  "decoding": {
+    "method": "teacher-forced greedy match",
+    "temperature": 0.0,
+    "stopword_filter": "first predicted token masked against a local stop-word list",
+    "stopword_list_size": 109,
+    "note": "the paper does not publish its stop-word list; ours is a recorded deviation"
+  },
+  "n_evaluated": 5153,
+  "n_excluded": 0,
+  "exclusion_reasons": {},
+  "metric_implementation": "accuracy = all target tokens are argmax; strict additionally requires the next argmax to begin a new word; perplexity = exp(-sum logp / total target tokens)",
+  "metrics": {
+    "accuracy_unrestricted": 0.1661,
+    "accuracy_strict": 0.1512,
+    "accuracy_stopword_filtered": 0.2199,
+    "target_perplexity": 110.2294,
+    "n": 5153,
+    "target_tokens_total": 6542,
+    "multi_token_targets": 1140,
+    "errors_predicted_stopword": 1923,
+    "errors_predicted_punct": 241,
+    "errors_predicted_in_context": 1691,
+    "paper_reference": {
+      "perplexity_1542M": 8.63,
+      "accuracy_raw": 0.5266,
+      "accuracy_stopword_filtered": 0.6324
+    }
+  },
+  "generated_utc": "2026-09-27T03:33:43+00:00"
+}

@@ -1,0 +1,53 @@
+/home/vule/miniconda3/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+{
+  "selection_metric": "bookcorpus_validation_perplexity",
+  "packing": {
+    "block_size": 512,
+    "packed_stride": 513,
+    "train_chunks": 1412020,
+    "used_train_tokens": 724366260,
+    "unused_train_boundary_tokens": 87,
+    "validation_chunks": 477,
+    "used_validation_tokens": 244701,
+    "unused_validation_tokens": 270,
+    "inherited_trailing_tokens": 42,
+    "total_unpacked_tokens": 399
+  },
+  "validation_tokens": {
+    "bookcorpus_validation": 244971,
+    "external_wikitext_validation": 245030
+  },
+  "checkpoints": {
+    "best": {
+      "path": "checkpoints/loop5_real_bookcorpus_best.pt",
+      "step": 21750,
+      "model_config": {
+        "vocab_size": 50261,
+        "block_size": 512,
+        "n_layer": 12,
+        "n_head": 12,
+        "n_embd": 768,
+        "dropout": 0.1,
+        "bias": false
+      },
+      "bookcorpus_validation_perplexity": 9.337007548110263,
+      "external_wikitext_validation_perplexity": 1994.299024170016
+    },
+    "final": {
+      "path": "checkpoints/loop5_real_bookcorpus_final.pt",
+      "step": 22063,
+      "model_config": {
+        "vocab_size": 50261,
+        "block_size": 512,
+        "n_layer": 12,
+        "n_head": 12,
+        "n_embd": 768,
+        "dropout": 0.1,
+        "bias": false
+      },
+      "bookcorpus_validation_perplexity": 9.33721203567825,
+      "external_wikitext_validation_perplexity": 1993.129653527983
+    }
+  }
+}

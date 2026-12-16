@@ -1,0 +1,6 @@
+  qqp/train: dropped 17/363465 examples over max_length=256
+epoch=0 step=11358/34074 l2=0.2385 l1=2.4297 valid_f1=0.7077
+epoch=1 step=22716/34074 l2=0.1017 l1=2.9708 valid_f1=0.7392
+epoch=2 step=34074/34074 l2=0.1087 l1=2.9103 valid_f1=0.7416
+  valid_f1_official=0.8595 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.7415730337078652, 'metric_name': 'f1', 'epochs_run': 3, 'valid_metric_official': 0.859504132231405}

@@ -1,0 +1,41 @@
+{
+  "task": "CBT-CN-valid",
+  "checkpoint": "checkpoints/loop5_full_best.pt",
+  "checkpoint_sha256": "1e8d8c900229b9d26558783bbde8cd663b6c406802f21053b2aa97b277115b07",
+  "tokenizer_sha256": "855ec41a9d90094ebb1189ee8082e915505cf2dfe0691a4f39da9c020f9476b2",
+  "prompt_format": "20 context sentences + query prefix | scored: candidate + query suffix",
+  "decoding": {
+    "method": "candidate scoring, no sampling",
+    "normalization": "total",
+    "detokenized_variant": true
+  },
+  "n_evaluated": 500,
+  "n_excluded": 0,
+  "exclusion_reasons": {},
+  "metric_implementation": "accuracy = argmax_c logP(c + rest_of_sentence | context) == answer; Wilson 95% interval",
+  "metrics": {
+    "CN_valid_raw": {
+      "accuracy": 0.672,
+      "correct": 336,
+      "n": 500,
+      "ci95": [
+        0.6297,
+        0.7117
+      ],
+      "random_baseline": 0.1,
+      "beats_random": true
+    },
+    "CN_valid_detok": {
+      "accuracy": 0.758,
+      "correct": 379,
+      "n": 500,
+      "ci95": [
+        0.7186,
+        0.7935
+      ],
+      "random_baseline": 0.1,
+      "beats_random": true
+    }
+  },
+  "generated_utc": "2026-09-24T08:56:59+00:00"
+}

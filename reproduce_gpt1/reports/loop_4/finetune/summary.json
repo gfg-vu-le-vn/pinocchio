@@ -1,0 +1,86 @@
+{
+  "phase_08_8": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_cola.log",
+      "seed": 0
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_sst2.log",
+      "seed": 0
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_rte.log",
+      "seed": 0
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_qnli.log",
+      "seed": 0
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_mnli.log",
+      "seed": 0
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_mrpc.log",
+      "seed": 0
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_qqp.log",
+      "seed": 0
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_stsb.log",
+      "seed": 0
+    }
+  },
+  "phase_08_9": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_cola.log",
+      "seed": 0
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_sst2.log",
+      "seed": 0
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_rte.log",
+      "seed": 0
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_qnli.log",
+      "seed": 0
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_mnli.log",
+      "seed": 0
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_mrpc.log",
+      "seed": 0
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_qqp.log",
+      "seed": 0
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_9_stsb.log",
+      "seed": 0
+    }
+  }
+}

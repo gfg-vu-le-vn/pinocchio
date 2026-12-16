@@ -1,0 +1,32 @@
+{
+  "input": "data/raw/openwebtext/documents.jsonl",
+  "output": "data/repaired/openwebtext_full.jsonl",
+  "generated_utc": "2026-09-22T03:51:11+00:00",
+  "workers": 22,
+  "documents_in": 8013769,
+  "documents_out": 7986661,
+  "documents_removed": 27108,
+  "removed_by_reason": {
+    "below_english_stopword_floor": 26852,
+    "no_words": 177,
+    "too_short_after_repair": 15,
+    "exact_duplicate_after_repair": 64
+  },
+  "repairs_applied": {
+    "documents_changed": 1840724,
+    "boilerplate_lines_removed": 715374,
+    "documents_with_boilerplate": 357955,
+    "encoding_repaired": 69400,
+    "markup_stripped": 58983
+  },
+  "chars_in": 39406916610,
+  "chars_out": 40038648723,
+  "thresholds": {
+    "min_chars": 200,
+    "min_english_stopword_ratio": 0.1,
+    "max_boilerplate_line_chars": 120,
+    "fuzzy_dedup": "not applied -- Phase 1 measured max 8-gram overlap 0.2583, so any threshold in the usual 0.5-0.8 range removes nothing"
+  },
+  "sha256_in": "streamed (see manifest)",
+  "sha256_out": "skipped (>2GB)"
+}

@@ -1,0 +1,31 @@
+{
+  "cache_sha256": "07134c5351423848ff6a708cdf4b085e895f63ace9af37f32e19c764529ac9a1",
+  "packing": {
+    "block_size": 512,
+    "packed_stride": 513,
+    "train_chunks": 1412020,
+    "used_train_tokens": 724366260,
+    "unused_train_boundary_tokens": 87,
+    "validation_chunks": 477,
+    "used_validation_tokens": 244701,
+    "unused_validation_tokens": 270,
+    "inherited_trailing_tokens": 42,
+    "total_unpacked_tokens": 399
+  },
+  "model_parameters": 123947520,
+  "model_config": {
+    "vocab_size": 50261,
+    "block_size": 512,
+    "n_layer": 12,
+    "n_head": 12,
+    "n_embd": 768,
+    "dropout": 0.0,
+    "bias": false
+  },
+  "initial_loss": 10.974987030029297,
+  "expected_initial_loss": 10.824984707437652,
+  "final_overfit_loss": 0.0008208913495764136,
+  "checkpoint": "checkpoints/loop5_real_bookcorpus_gate_roundtrip.pt",
+  "roundtrip_max_abs_logit_diff": 0.0,
+  "passed": true
+}

@@ -230,18 +230,26 @@ def write_tokenized_examples(
     tokenizer: EncoderTokenizer,
     block_size: int = 128,
     pad_token_id: int | None = None,
+    skip_overlength: bool = False,
 ) -> int:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     count = 0
+    skipped_overlength = 0
 
     with output_path.open("w", encoding="utf-8", newline="") as output_file:
         for example in examples:
-            item = tokenize_option_b_example(
-                example=example,
-                tokenizer=tokenizer,
-                block_size=block_size,
-                pad_token_id=pad_token_id,
-            )
+            try:
+                item = tokenize_option_b_example(
+                    example=example,
+                    tokenizer=tokenizer,
+                    block_size=block_size,
+                    pad_token_id=pad_token_id,
+                )
+            except ValueError as error:
+                if not skip_overlength or not str(error).startswith("sequence length "):
+                    raise
+                skipped_overlength += 1
+                continue
             count += 1
             output_file.write(
                 json.dumps(
@@ -261,6 +269,8 @@ def write_tokenized_examples(
                 + "\n"
             )
 
+    if skipped_overlength:
+        print(f"skipped_overlength={skipped_overlength}")
     return count
 
 
@@ -273,6 +283,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--tokenizer-name", default="gpt2", help="GPT-2 tokenizer name or local path.")
     parser.add_argument("--block-size", type=int, default=128)
     parser.add_argument("--pad-to-block-size", action="store_true")
+    parser.add_argument(
+        "--skip-overlength",
+        action="store_true",
+        help="Skip examples that exceed block-size after tokenizer segmentation.",
+    )
     parser.add_argument("--local-files-only", action="store_true")
     return parser.parse_args()
 
@@ -294,6 +309,7 @@ def main() -> None:
             tokenizer=tokenizer,
             block_size=args.block_size,
             pad_token_id=pad_token_id,
+            skip_overlength=args.skip_overlength,
         )
         print(f"tokenizer={args.tokenizer_name}")
         print(f"vocab_size={len(tokenizer)}")

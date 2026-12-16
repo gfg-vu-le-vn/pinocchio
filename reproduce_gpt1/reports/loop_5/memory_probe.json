@@ -1,0 +1,13 @@
+{
+  "device": "NVIDIA GeForce RTX 2080 Ti",
+  "model_parameters": 123947520,
+  "block_size": 512,
+  "effective_batch_size": 64,
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 8,
+  "probe_loss": 10.977372169494629,
+  "peak_allocated_bytes": 8219556864,
+  "peak_reserved_bytes": 8229224448,
+  "total_device_bytes": 11343298560,
+  "passed": true
+}

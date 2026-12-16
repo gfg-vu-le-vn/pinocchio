@@ -1,0 +1,106 @@
+{
+  "run": "smoke",
+  "generated_utc": "2026-09-21T10:17:14+00:00",
+  "config": {
+    "vocab_size": 50257,
+    "block_size": 128,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 256,
+    "dropout": 0.0,
+    "bias": true,
+    "tie_embeddings": true
+  },
+  "args": {
+    "data": "data/tokenized/owt_repaired",
+    "run": "smoke",
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 256,
+    "block_size": 128,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "max_tokens": 400000,
+    "lr": 0.0006,
+    "warmup_frac": 0.02,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "eval_every": 50,
+    "eval_windows": 200,
+    "seed": 1337,
+    "device": "cuda"
+  },
+  "parameters": 16058112,
+  "tokens_trained": 397312,
+  "optimizer_steps": 97,
+  "effective_batch_tokens": 4096,
+  "wall_seconds": 5.8,
+  "best_val_loss": 7.1427,
+  "best_val_ppl": 1264.9,
+  "fp16_overflows": 0,
+  "history": [
+    {
+      "step": 0,
+      "tokens": 4096,
+      "train_loss": 10.8563,
+      "val_loss": 10.5376,
+      "val_ppl": 37708.55,
+      "lr": 0.0006,
+      "grad_norm": 3.5242,
+      "tokens_per_sec": 9660,
+      "elapsed_s": 0.4,
+      "peak_gpu_gib": 2.55,
+      "fp16_overflows": 0
+    },
+    {
+      "step": 50,
+      "tokens": 208896,
+      "train_loss": 7.3211,
+      "val_loss": 7.3206,
+      "val_ppl": 1511.06,
+      "lr": 0.00032117,
+      "grad_norm": 0.4479,
+      "tokens_per_sec": 96963,
+      "elapsed_s": 2.2,
+      "peak_gpu_gib": 2.68,
+      "fp16_overflows": 0
+    },
+    {
+      "step": 96,
+      "tokens": 397312,
+      "train_loss": 7.3186,
+      "val_loss": 7.1427,
+      "val_ppl": 1264.9,
+      "lr": 6.014e-05,
+      "grad_norm": 0.4643,
+      "tokens_per_sec": 105472,
+      "elapsed_s": 3.8,
+      "peak_gpu_gib": 2.68,
+      "fp16_overflows": 0
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "The",
+      "greedy": "<|endoftext|>The\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "top_k_0.8": "<|endoftext|>The is of the the the a they have we be for the his a in the and a be to.\n\n\n\nThe is he have the an more to the the first an they but he\u2019.\n\n\n\n\n"
+    },
+    {
+      "prompt": "In 2016, researchers",
+      "greedy": "<|endoftext|>In 2016, researchers, the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "top_k_0.8": "<|endoftext|>In 2016, researchers of the the be a the it, and an have they of to the be the the a a the the our a and the an the the the \u201c\ufffds a be which a the you\ufffds the a are the a more"
+    },
+    {
+      "prompt": "The best way to",
+      "greedy": "<|endoftext|>The best way to the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "top_k_0.8": "<|endoftext|>The best way to a a.\n\n\n\n\n\n\n\n\nTheThe's \"\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    }
+  ],
+  "deviations_from_paper": [
+    "schedule: linear warmup + cosine decay to 10% (paper does not specify)",
+    "AdamW betas (0.9, 0.95), weight decay 0.1 on matrices only (paper does not specify)",
+    "gradient clipping 1.0 (paper does not specify)",
+    "fp16 autocast, not bf16: Turing emulates bf16 at 4.7x the cost",
+    "effective batch 4,096 tokens vs the paper's 524,288"
+  ]
+}

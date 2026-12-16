@@ -18,6 +18,7 @@ from reproduce_attention_is_all_you_need.src.train_small import (
     SmallRunConfig,
     cosine_learning_rate,
     deterministic_split,
+    with_model_preset,
 )
 from reproduce_attention_is_all_you_need.src.evaluate import (
     EvaluationChecks,
@@ -111,6 +112,20 @@ class PhaseTenTrainingTest(unittest.TestCase):
         self.assertAlmostEqual(cosine_learning_rate(9, config), 1e-3)
         self.assertAlmostEqual(cosine_learning_rate(10, config), 1e-3)
         self.assertAlmostEqual(cosine_learning_rate(100, config), 1e-4)
+
+    def test_medium_preset_matches_the_phase_fourteen_run_d_shape(self) -> None:
+        config = with_model_preset(SmallRunConfig(), "medium")
+        self.assertEqual((config.n_layer, config.n_head, config.n_embd), (6, 6, 384))
+
+    def test_large_preset_matches_the_phase_fourteen_run_e_shape(self) -> None:
+        config = with_model_preset(SmallRunConfig(), "large")
+        self.assertEqual((config.n_layer, config.n_head, config.n_embd), (8, 8, 512))
+
+    def test_elarge_and_xlarge_presets_double_large_width(self) -> None:
+        elarge = with_model_preset(SmallRunConfig(), "elarge")
+        xlarge = with_model_preset(SmallRunConfig(), "xlarge")
+        self.assertEqual((elarge.n_layer, elarge.n_head, elarge.n_embd), (8, 16, 1024))
+        self.assertEqual((xlarge.n_layer, xlarge.n_head, xlarge.n_embd), (12, 16, 1024))
 
 
 class PhaseElevenEvaluationTest(unittest.TestCase):

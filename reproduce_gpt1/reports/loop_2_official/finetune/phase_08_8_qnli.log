@@ -1,0 +1,8 @@
+  qnli/train: dropped 15/104717 examples over max_length=256
+  qnli/validation: dropped 1/5461 examples over max_length=256
+  qnli/validation.dedup: dropped 1/5449 examples over max_length=256
+epoch=0 step=3272/9816 l2=0.5991 l1=5.4394 valid_accuracy=0.6252
+epoch=1 step=6544/9816 l2=0.6614 l1=5.1176 valid_accuracy=0.6446
+epoch=2 step=9816/9816 l2=0.5831 l1=4.7123 valid_accuracy=0.6500
+  valid_accuracy_official=0.6498 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.6499632892804699, 'metric_name': 'accuracy', 'epochs_run': 3, 'valid_metric_official': 0.6498168498168498}

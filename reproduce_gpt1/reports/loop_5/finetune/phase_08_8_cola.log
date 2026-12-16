@@ -1,0 +1,5 @@
+epoch=0 step=267/801 l2=0.6801 l1=5.7570 valid_mcc=0.0000
+epoch=1 step=534/801 l2=0.5183 l1=5.1413 valid_mcc=0.0000
+epoch=2 step=801/801 l2=0.5108 l1=4.9257 valid_mcc=0.0000
+  valid_mcc_official=0.0000 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.0, 'metric_name': 'mcc', 'epochs_run': 3, 'valid_metric_official': 0.0}

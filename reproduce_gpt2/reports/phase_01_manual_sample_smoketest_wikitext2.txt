@@ -1,0 +1,1253 @@
+# Manual inspection sample: 250 documents, every 80th of 20000
+# source: /media/vule/data/pinocchio/gpt1_data/raw/pretrain/wikitext2_train.jsonl
+
+==============================================================================
+[0] doc index 0
+==============================================================================
+ = Valkyria Chronicles III = 
+
+==============================================================================
+[1] doc index 80
+==============================================================================
+ 752 packages of ordnance and ordnance stores received and mostly issued to troops in service . 
+
+==============================================================================
+[2] doc index 160
+==============================================================================
+ A Flower Fairy Alphabet ; Blackie , 1934 
+
+==============================================================================
+[3] doc index 240
+==============================================================================
+ With the losing continuing , more rumors began to surface . Unlike before , the rumors were about player moves rather than coaching changes . The majority of rumors were that the Blue Jackets would trade Rick Nash . While Howson stated that he had never brought up trading Nash in discussions , other teams had inquired about his availability . Nash stated that if Columbus felt it would make the franchise better than he would be willing to waive his no @-@ trade clause . Howson publicly stated that he had no intention of trading Nash . More rumors came to light when reports attributed to Réseau des sports stated that Carter was unhappy in Columbus and demanded a trade . Howson , Carter and his agent all denied that a trade request was ever made , and they were unsure where the reports were coming from . With the trade deadline approaching , speculation picked up on the Blue Jackets trading Carter . Reports were that Columbus was trying to trade Carter and that he was " 100 percent available . " 
+
+==============================================================================
+[4] doc index 320
+==============================================================================
+ = = History = = 
+
+==============================================================================
+[5] doc index 400
+==============================================================================
+ = = Awards = = 
+
+==============================================================================
+[6] doc index 480
+==============================================================================
+ Temples , where the state rituals were carried out , were filled with images of the gods . The most important temple image was the cult statue in the inner sanctuary . These statues were usually less than life @-@ size , and made of the same precious materials that were said to form the gods ' bodies . Many temples had several sanctuaries , each with a cult statue representing one of the gods in a group such as a family triad . The city 's primary god was envisioned as its lord , employing many of the residents as servants in the divine household that the temple represented . The gods residing in the temples of Egypt collectively represented the entire pantheon . But many deities — including some important gods as well as those that were minor or hostile — were never given temples of their own , although some were represented in the temples of other gods . 
+
+==============================================================================
+[7] doc index 560
+==============================================================================
+ There are an estimated 27 @,@ 000 civil aircraft registered in the UK , 96 per cent of which are engaged in GA activities . In 2005 the GA fleet comprised 9 @,@ 000 fixed @-@ wing aircraft , 4 @,@ 100 microlights , 1 @,@ 300 helicopters , 1 @,@ 800 airships / balloons , 2 @,@ 500 gliders and some 7 @,@ 000 hang gliders . Estimates put the number of foreign @-@ registered GA aircraft based in the UK at 900 . 
+
+==============================================================================
+[8] doc index 640
+==============================================================================
+ In January 1844 , North Carolina Representative James Iver McKay , the chairman of the Committee on Ways and Means , solicited the views of Director Patterson on the gold dollar . Patterson had more of Gobrecht 's pattern dollar struck to show to committee members , again advising against a coin that if issued would be only about a half inch ( 13 mm ) in diameter . He told Treasury Secretary John C. Spencer that the only gold coins of that size in commerce , the Spanish and Colombian half @-@ escudos , were unpopular and had not been struck for more than twenty years . This seemed to satisfy the committee as nothing more was done for the time , and when a gold dollar was proposed again in 1846 , McKay 's committee recommended against it . 
+
+==============================================================================
+[9] doc index 720
+==============================================================================
+ = = Military developments leading up to the treaty = = 
+
+==============================================================================
+[10] doc index 800
+==============================================================================
+ A common comment on the novel is the graphic nature of the many acts of torture and murder which are depicted in the novel . Vargas lets the reader see the realities of an oppressive regime with a degree of detail not often used by his compatriots in Latin American literature , as Michael Wood suggests in the London Review of Books : " Vargas Llosa ... tells us far more about the details of day @-@ to @-@ day intrigue , and the sordid , sadistic minutiae of torture and murder . " Walter Kirn of the New York Times suggests that the " grisly scenes of dungeon interrogations and torture sessions " cast other aspects of the novel in a pale light , draining them of their significance and impact . Similarly , Kirn implies that the " narrative machinery " mentioned by Wood as being somewhat unwieldy also produces a largely superfluous storyline . The plot line centered on Urania Cabral is described by Sturrock as being an emotional centre that focuses the novel , and Wood agrees that her confrontations with past demons hold the readers attention . In contrast , Kirn 's review states that Urania 's segments are " talky and atmospheric ... [ and ] seem to be on loan from another sort of book . " 
+
+==============================================================================
+[11] doc index 880
+==============================================================================
+ In September 2011 , Fey was ranked at the top of Forbes magazine 's list of the highest @-@ paid TV actresses . 
+
+==============================================================================
+[12] doc index 960
+==============================================================================
+ The Archaeological Survey of India ( ASI ) , Aurangabad Circle , on the basis of the above legislation and rules , maintain and manage the monuments . The physical measures undertaken for conservation cover include stabilisation of the rock face , construction of supports to the cave structures where pillars have collapsed , and consolidation of cave floors and construction of a parapet wall surrounding the site . In addition , visitor facilities at the site have been upgraded ( such as toilet facilities , railing construction , pathways , and a flight of steps from the jetty to the caves ) . An on @-@ site museum has been established and a conservation plan has been put in place . Overall , conservation of the property is stated to be good . The site receives approximately 25 @,@ 000 visitors per month . Public information brochures are also available at the venue of the monuments . During the World Heritage Day on 18 April and World Heritage Week between 19 and 25 November there are special events held at the caves . Another popular event organised is an annual traditional dance festival that attracts many visitors . 
+
+==============================================================================
+[13] doc index 1040
+==============================================================================
+ During the 1941 collapse of the Kingdom of Yugoslavia under the Axis invasion in the April War , the Independent State of Croatia was created . It was ruled by the extreme nationalist Ustaša regime . The Ustaša quickly started with the systematic persecution of the Jews , modeled after the Nazi Germany approach , and at times even more brutal . Racial laws were introduced , Jewish property was confiscated , and the Jews were subjected to mass arrests and deportations to death camps in Croatia and abroad . 
+
+==============================================================================
+[14] doc index 1120
+==============================================================================
+ Jordan 's second season was cut short by a broken foot in the third game of the season , which caused him to miss 64 games . Despite Jordan 's injury and a 30 – 52 record ( at the time it was fifth worst record of any team to qualify for the playoffs in NBA history ) , the Bulls made the playoffs . Jordan recovered in time to participate in the playoffs and performed well upon his return . Against a 1985 – 86 Boston Celtics team that is often considered one of the greatest in NBA history , Jordan set the still @-@ unbroken record for points in a playoff game with 63 in Game 2 . The Celtics , however , managed to sweep the series . 
+
+==============================================================================
+[15] doc index 1200
+==============================================================================
+ The occupiers looted and destroyed much of Poland 's cultural and historical heritage , while persecuting and murdering members of the Polish cultural elite . Most Polish schools were closed , and those that remained open saw their curricula altered significantly . 
+
+==============================================================================
+[16] doc index 1280
+==============================================================================
+ Exact number of planned submarines remains unclear , according to media reports about three to six submarines are planned to be built . The first boat of the class , INS Arihant is expected to be commissioned by 2016 . The first four vessels are expected to be commissioned by 2023 . In December 2014 , the work on a second nuclear reactor began and the second boat , INS Aridhaman is being prepared for sea trials . The next three ships in the class , after the lead ship , will be larger and have 8 missile launch tubes to carry up to 8 K4 and a more powerful pressurized water reactor than INS Arihant . A larger follow on class to the arihant class is also planned , these new boats will be capable of carrying 12 to 16 ballistic missiles . 
+
+==============================================================================
+[17] doc index 1360
+==============================================================================
+ = = Damage and dilapidation = = 
+
+==============================================================================
+[18] doc index 1440
+==============================================================================
+ In Canada , where the original recording of " West End Girls " had already been a minor hit in 1985 , the re @-@ recorded version was issued as a single in early 1986 . The re @-@ recorded song entered the chart in March 1986 , peaking at number one for one week on 17 May 1986 . In the United States , West End Girls debuted on the Billboard Hot 100 at number 71 , reaching the number one position on 10 May 1986 , and remained on the chart for 20 weeks . The song also peaked at number one on Billboard 's Hot Dance Music / Club Play chart for two weeks . 
+
+==============================================================================
+[19] doc index 1520
+==============================================================================
+ The storm brought heavy rainfall and high winds to New York State and New York City on December 23 and 24 . Gusts of 60 to 80 miles per hour ( 97 to 129 km / h ) downed hundreds of trees and many power lines on Long Island . Several homes , in addition to many cars , sustained damage . Roughly 112 @,@ 000 Long Island Lighting Company customers experienced power outages at some point during the storm . As the cyclone progressed northward into New York State , high winds occurred in the Hudson Valley region . Throughout Columbia , Ulster and Rensselaer Counties , trees , tree limbs , and power lines were downed by the winds . At Stephentown , a gust of 58 miles per hour ( 93 km / h ) was reported . Ulster County suffered substantial impacts , with large trees being uprooted and striking homes . Across eastern New York State , 25 @,@ 000 households lost power as a result of the nor 'easter . On the North Fork of Long Island , in Southold , a seaside home partially collapsed into the water . 
+
+==============================================================================
+[20] doc index 1600
+==============================================================================
+ The theatrical trailer and release date were unveiled by the original script @-@ writers Salim Khan and Javed Akhtar . The two original leads , Bachchan and Dharmendra , were also involved in promoting the re @-@ release . The film was released in 1 @,@ 000 screens in India , and additional screens overseas . It earned approximately ₹ 100 million ( US $ 1 @.@ 5 million ) during its re @-@ release , not enough to recover its conversion cost . 
+
+==============================================================================
+[21] doc index 1680
+==============================================================================
+ Serious security gaps at Suvarnabhumi Airport became known to the public beginning in early 2007 . The International Air Transport Association ( IATA ) found that there were many spots in the passenger terminal where checked passengers can meet people who have not passed through security checks and could receive unchecked objects and then carry them on board aircraft . The IATA also suggested that AoT deploy its own security staff instead of contracting out the job to the Loxley @-@ ICTS consortium . AoT threatened the consortium with contract termination , but didn 't follow through with its threat , even though the consortium failed to live up to its contract . Six months later , AoT stated that it still couldn 't make up its mind on how it should improve airport security . AoT said it was open to all possible options , and has taken no action to upgrade the problem . 
+
+==============================================================================
+[22] doc index 1760
+==============================================================================
+ = = Recording = = 
+
+==============================================================================
+[23] doc index 1840
+==============================================================================
+ League positions are sourced by Statto , while the remaining information is referenced individually . 
+
+==============================================================================
+[24] doc index 1920
+==============================================================================
+ 3 + 3 H 
+
+==============================================================================
+[25] doc index 2000
+==============================================================================
+ Few biological or medical applications exist for antimony . Treatments principally containing antimony are known as antimonials and are used as emetics . Antimony compounds are used as antiprotozoan drugs . Potassium antimonyl tartrate , or tartar emetic , was once used as an anti @-@ schistosomal drug from 1919 on . It was subsequently replaced by praziquantel . Antimony and its compounds are used in several veterinary preparations like anthiomaline or lithium antimony thiomalate , which is used as a skin conditioner in ruminants . Antimony has a nourishing or conditioning effect on keratinized tissues , at least in animals . 
+
+==============================================================================
+[26] doc index 2080
+==============================================================================
+ From 1954 onward , Wheeler began to devote an increasing amount of his time to encouraging greater public interest in archaeology , and it was in that year that he obtained an agent . Oxford University Press also published two of his books in 1954 . The first was a book on archaeological methodologies , Archaeology from the Earth , which was translated into various languages . The second was Rome Beyond the Imperial Frontier , discussing evidence for Roman activity at sites like Arikamedu and Segontium . In 1955 Wheeler released his episodic autobiography , Still Digging , which had sold over 70 @,@ 000 copies by the end of the year . In 1959 , Wheeler wrote Early India and Pakistan , which was published as part as Daniel 's " Ancient Peoples and Places " series for Thames and Hudson ; as with many earlier books , he was criticised for rushing to conclusions . 
+
+==============================================================================
+[27] doc index 2160
+==============================================================================
+ = Paul Thomas Anderson = 
+
+==============================================================================
+[28] doc index 2240
+==============================================================================
+ Nathan spent all of 2003 with the Giants in the bullpen after marrying Lisa Lemoncelli , his girlfriend of five years , in November 2002 . This was a breakout year for Nathan , starting the season with 23 scoreless innings en route to a 12 – 4 record in his first full year as a reliever . His 78 appearances put him high on the list of most @-@ used pitchers for the season as one of the best setup men in the NL , allowing no runs in 15 appearances from July 18 to August 20 . His 12 wins in relief led the majors . The Giants won the National League West by 151 ⁄ 2 games and drew the Florida Marlins , the National League 's wild card winner , in the NLDS . Nathan was hit hard in that series , blowing his only save opportunity . His team fared no better , winning Game 1 behind Jason Schmidt 's complete game shutout before dropping the next three . 
+
+==============================================================================
+[29] doc index 2320
+==============================================================================
+ In 1989 , the church , its 1912 rectory , and the rectory 's garage were listed in the National Register of Historic Places , as the work of noted Nebraska architect Jacob M. Nachtigall . A pupil of Thomas Rogers Kimball , Nachtigall designed a number of Catholic churches and other buildings in the state , several of which are also listed in the National Register . 
+
+==============================================================================
+[30] doc index 2400
+==============================================================================
+ Nicole 's best friend during her initial storylines was Aden Jefferies ( Todd Lasance ) . After Brendan Austin ( Kain O 'Keeffe ) caused Roman to go blind , he took his anger out on Nicole and Aden . Subsequently they became " each other 's support network " and Lasance said it was not long afterward that they " slipped between the sheets " . One of the conditions of Aden 's tenancy was to never sleep with Nicole , this made the pair feel guilty that they had deceived Roman . Lasance felt the storyline was controversial as he had a strong fan base for his relationship with Belle Taylor ( Jessica Tovey ) - which meant he knew it would " cause a stir " and divide the audience . In January 2010 , Nicole and Aden " get up close and personal " and they decided to spend Aden 's remaining time in the Bay together . They shared a kiss and James told TV Week that there are " a lot of complications " for them . She said that no one knew what was going to happen with Liam Murphy ( Axle Whitehead ) and that Nicole felt guilty for betraying Belle because she was her friend . James explained that Nicole 's pairing with Aden was " a bit more serious and in @-@ depth than her usual relationships . " James opined that Aden was the " nicer guy " for Nicole , but Liam may have had " the edge she 's after . " Nicole and Aden then embarked on a relationship . James thought that Nicole and Aden 's relationship was great and said " They started out having a kind of brother @-@ sister relationship , and that developed into something more . " Nicole declared her love for Aden , however he did not reciprocate . Lasance described the moment whilst interviewed by TV Week stating : " They 've always had an awesome connection and Nicole gets into a bit of a comfortable state and blurts out that she loves Aden . " Aden appreciated her love for him , however cannot say it back until he felt the same way . It is this that made their relationship " awkward " , Nicole tried to withdraw her declaration and hide her hurt feelings . 
+
+==============================================================================
+[31] doc index 2480
+==============================================================================
+ = = = Monuments and sculptures = = = 
+
+==============================================================================
+[32] doc index 2560
+==============================================================================
+ AML has several subtypes ; treatment and prognosis vary among subtypes . AML is cured in 35 – 40 % of people less than 60 years old and 5 – 15 % more than 60 years old . Older people who are not able to withstand intensive chemotherapy have an average survival of 5 – 10 months . 
+
+==============================================================================
+[33] doc index 2640
+==============================================================================
+ Leukemia is rarely associated with pregnancy , affecting only about 1 in 10 @,@ 000 pregnant women . How it is handled depends primarily on the type of leukemia . Acute leukemias normally require prompt , aggressive treatment , despite significant risks of pregnancy loss and birth defects , especially if chemotherapy is given during the developmentally sensitive first trimester . 
+
+==============================================================================
+[34] doc index 2720
+==============================================================================
+ The city of Galveston is situated on Galveston Island , a barrier island off the Texas Gulf coast near the mainland coast . Made up of mostly sand @-@ sized particles and smaller amounts of finer mud sediments and larger gravel @-@ sized sediments , the island is unstable , affected by water and weather , and can shift its boundaries through erosion . 
+
+==============================================================================
+[35] doc index 2800
+==============================================================================
+ Galveston is the seat and second @-@ largest city ( after League City , Texas ) of Galveston County in population . The Galveston County Justice Center , which houses all the county 's judicial functions as well as jail , is located on 59th street . The Galveston County Administrative Courthouse , the seat of civil and administrative functions , is located near the city 's downtown . Galveston is within the County Precinct 1 ; as of 2008 Patrick Doyle serves as the Commissioner of Precinct 1 . The Galveston County Sheriff 's Office operates its law enforcement headquarters and jail from the Justice Center . The Galveston County Department of Parks and Senior Services operates the Galveston Community Center . Galveston is located in District 23 of the Texas House of Representatives . As of 2008 , Craig Eiland represents the district . Most of Galveston is within District 17 of the Texas Senate ; as of 2008 Joan Huffman represents the district . A portion of Galveston is within District 11 of the Texas Senate ; as of 2008 Mike Jackson represents the district . Galveston is in Texas 's 14th congressional district and is represented by Republican Randy Weber as of 2012 . 
+
+==============================================================================
+[36] doc index 2880
+==============================================================================
+ There are over 100 parks in Sarnia , the largest being Canatara Park , which covers over 200 acres along the shore of Lake Huron . Canatara is an Ojibwe word that means Blue Water . The park was opened 24 May 1933 . Within the park is Lake Chipican , a haven for 280 different species of birds on their migration routes . The park also maintains a Children 's Animal Farm as part of Sarnia 's commitment to wildlife . The annual " Christmas on the Farm " weekend event held at the Farm in early December is a popular community event enjoyed by families . Canatara Park is one of the first parks in southern Ontario to feature an outdoor fitness equipment installation . 
+
+==============================================================================
+[37] doc index 2960
+==============================================================================
+ James O. Freedman , the former president of Dartmouth College , the University of Iowa , and the American Academy of Arts and Sciences , has defended Dershowitz : 
+
+==============================================================================
+[38] doc index 3040
+==============================================================================
+ " Prospects for Ending the Occupation " , Antipode , 35 ( 2003 ) 5 , pp. 839 – 45 
+
+==============================================================================
+[39] doc index 3120
+==============================================================================
+ The coming of Jesus is seen by the Catholic Church as the fulfillment of the destiny of the Jews , who were chosen , according to Peter Kreeft , to " show the true God to the world " . Jesus acknowledged the Commandments and instructed his followers to go further , requiring , in Kreeft 's words , " more , not less : a ' righteousness ( which ) exceeds that of the scribes and Pharisees ' " . Explaining Church teaching , Kreeft states , " The Commandments are to the moral order what the creation story in Genesis 1 is to the natural order . They are God 's order conquering chaos . They are not man 's ideas about God , but God 's ideas about man . " The Church teaches that Jesus freed people from keeping " the burdensome Jewish law ( Torah or Mosaic Law ) with its 613 distinct regulations [ but ] not from the obligation to keep the Ten Commandments " , because the Ten " were written ' with the finger of God ' , unlike [ those ] written by Moses " . This teaching was reaffirmed at the Council of Trent ( 1545 – 1563 ) and at the Second Vatican Council ( 1962 – 1965 ) . 
+
+==============================================================================
+[40] doc index 3200
+==============================================================================
+ = = = = Offenses against chastity = = = = 
+
+==============================================================================
+[41] doc index 3280
+==============================================================================
+ The network is second @-@ order passive , crossing over at 2 kHz . The frequency range is quoted from 60 Hz to 20 kHz , and rated power handling is 25 – 50 W. The early version of the speaker has press @-@ down type output terminals ; later models had screw terminals . 
+
+==============================================================================
+[42] doc index 3360
+==============================================================================
+ Del Toso made her debut with the Australia women 's national wheelchair basketball team , known as the Gliders , at the 2009 Osaka Cup in Japan . Since winning a silver medal in London , she has participated in the 2013 Osaka Cup in Japan , where the Gliders successfully defended the title they had won in 2008 , 2009 , 2010 and 2012 . 
+
+==============================================================================
+[43] doc index 3440
+==============================================================================
+ = = Background = = 
+
+==============================================================================
+[44] doc index 3520
+==============================================================================
+ = Zhou Tong ( archer ) = 
+
+==============================================================================
+[45] doc index 3600
+==============================================================================
+ The Romanian Army entered the Second Balkan War against Bulgaria , allowing Romania to annex Southern Dobruja ( also known as the Cadrilater ) . Although some 330 @,@ 000 troops were mobilised , the Romanians met little resistance in Bulgaria and as such this is not considered a major conflict in Romanian history . This was due to historical claims on land . This area no longer belongs to Romania . 
+
+==============================================================================
+[46] doc index 3680
+==============================================================================
+ = = Music video and live performances = = 
+
+==============================================================================
+[47] doc index 3760
+==============================================================================
+ Andrea Negroni ( July 18 , 1763 ) – Cardinal @-@ Deacon of SS . Vito e Modesto ; secretary of the Apostolic Briefs 
+
+==============================================================================
+[48] doc index 3840
+==============================================================================
+ World War Z is a follow @-@ up to Brooks ' " survival manual " The Zombie Survival Guide ( 2003 ) , but its tone is much more serious . It was inspired by The Good War : An Oral History of World War Two ( 1984 ) by Studs Terkel , and by the zombie films of George A. Romero . Brooks used World War Z to comment on government ineptitude and American isolationism , while also examining survivalism and uncertainty . The novel was a commercial hit and was praised by most critics . 
+
+==============================================================================
+[49] doc index 3920
+==============================================================================
+ One of the most popular arguments against wider sentence spacing is that it was created for monospaced fonts of the typewriter , and is no longer needed with modern proportional fonts . However , proportional fonts existed together with wide sentence spacing for centuries before the typewriter , and remained for decades after its invention . When the typewriter was first introduced , typists were most commonly taught to use three spaces between sentences . This gradually shifted to two spaces , while the print industry remained unchanged in its wide em @-@ spaced sentences . Some sources now state it is acceptable for monospaced fonts to be single spaced today , although other references continue to specify double spacing for monospaced fonts . The double space typewriter convention has been taught in schools in typing classes , and that remains the practice in many cases . Some voice concerns that students will later be forced to relearn how to type . 
+
+==============================================================================
+[50] doc index 4000
+==============================================================================
+ = = White wins = = 
+
+==============================================================================
+[51] doc index 4080
+==============================================================================
+ In 1953 , they made their first attempts using one of the large reactors at the Hanford nuclear site in what is now known as the Cowan – Reines neutrino experiment . Their detector now included 300 litres ( 66 imp gal ; 79 US gal ) of scintillating fluid and 90 photomultiplier tubes , but the effort was frustrated by background noise from cosmic rays . With encouragement from John A. Wheeler , they tried again in 1955 , this time using one of the newer , larger 700 MW reactors at the Savannah River Site that emitted a high neutrino flux of 1 @.@ 2 x 1012 / cm2 sec . They also had a convenient , well @-@ shielded location 11 metres ( 36 ft ) from the reactor and 12 metres ( 39 ft ) underground . On June 14 , 1956 , they were able to send Pauli a telegram announcing that the neutrino had been found . When Bethe was informed that he had been proven wrong , he said , " Well , you shouldn ’ t believe everything you read in the papers . " 
+
+==============================================================================
+[52] doc index 4160
+==============================================================================
+ = Rachel Green = 
+
+==============================================================================
+[53] doc index 4240
+==============================================================================
+ The current chapel was probably built to replace the one destroyed by an earthquake in 1170 . Only the east end of the original chapel , which housed the apse , and a small part of the south wall survive from the original chapel . The later chapel had a barrel vault and an uncomplicated apse ; its design would have been considered outmoded by contemporary standards in France , but bears similarities to that built around 1186 at Margat . It was divided into three roughly equal bays . A cornice runs round the chapel at the point where the vault ends and the wall begins . Oriented roughly east to west , it was 21 @.@ 5 metres ( 71 ft ) long and 8 @.@ 5 metres ( 28 ft ) wide with the main entrance from the west and a second smaller one in the north wall . When the castle was remodelled in the early 13th century , the entrance was moved to the south wall . The chapel was lit by windows above the cornice , one at the west end , one on either side of the east bay , and one on the south side of the central bay , and the apse at the east end had a large window . In 1935 a second chapel was discovered outside the castle 's main entrance , however it no longer survives . 
+
+==============================================================================
+[54] doc index 4320
+==============================================================================
+ = = = Characterisation = = = 
+
+==============================================================================
+[55] doc index 4400
+==============================================================================
+ = The Remix ( Lady Gaga album ) = 
+
+==============================================================================
+[56] doc index 4480
+==============================================================================
+ = = Development = = 
+
+==============================================================================
+[57] doc index 4560
+==============================================================================
+ Taking the bait , the following day Howe attacked again , but his attempt to split the French fleet in half was unsuccessful when his lead ship , HMS Caesar , failed to follow orders . Much damage was done to both fleets but the action was inconclusive , and the two forces again separated without having settled the issue . Howe had however gained an important advantage during the engagement by seizing the weather gage , enabling him to further attack Villaret at a time of his choosing . Three French ships were sent back to port with damage , but these losses were offset by reinforcements gained the following day with the arrival of Nielly 's detached squadron . Battle was postponed during the next two days because of thick fog , but when the haze lifted on 1 June 1794 , the battle lines were only 6 miles ( 10 km ) apart and Howe was prepared to force a decisive action . 
+
+==============================================================================
+[58] doc index 4640
+==============================================================================
+ Data from Gunston , Tupolev Aircraft since 1922 
+
+==============================================================================
+[59] doc index 4720
+==============================================================================
+ Lewis Hill , who was in CPS camp number 37 near Coleville , California , together with several other COs founded Pacifica Network and KPFA Radio in Berkeley , California , the world 's first listener @-@ sponsored radio station . Poets William Everson and William Stafford were both in CPS camps . Actor Francis ( Fritz ) William Weaver spent time in the Big Flats ( New York ) CPS Camp number 46 . 
+
+==============================================================================
+[60] doc index 4800
+==============================================================================
+ The North / South Ministerial Council is an institution through which ministers from the Government of Ireland and the Northern Ireland Executive agree all @-@ island policies . At least six of these policy areas must have an associated all @-@ island " implementation bodies " and at least six others must be implemented separately in each jurisdiction . The implementation bodies are : Waterways Ireland , the Food Safety Promotion Board , InterTradeIreland , the Special European Union Programmes Body , the North / South Language Body and the Foyle , Carlingford and Irish Lights Commission . 
+
+==============================================================================
+[61] doc index 4880
+==============================================================================
+ Less than 10 % of the population of the Republic of Ireland today speak Irish regularly outside of the education system and 38 % of those over 15 years are classified as " Irish speakers " . In Northern Ireland , English is the de facto official language , but official recognition is afforded to Irish , including specific protective measures under Part III of the European Charter for Regional or Minority Languages . A lesser status ( including recognition under Part II of the Charter ) is given to Ulster Scots dialects , which are spoken by roughly 2 % of Northern Ireland residents , and also spoken by some in the Republic of Ireland . Since the 1960s with the increase in immigration , many more languages have been introduced , particularly deriving from Asia and Eastern Europe . 
+
+==============================================================================
+[62] doc index 4960
+==============================================================================
+ The three destroyers and 16 small boats left Falmouth , Cornwall at 14 : 00 on 26 March 1942 . They formed into a convoy of three lanes , with the destroyers in the middle . On arrival at St Nazaire the portside MLs were to head for the Old Mole to disembark their Commandos , while the starboard lane would make for the old entrance to the basin to disembark theirs . Not having the range to reach St Nazaire unaided , the MTB and MGB were taken under tow by Campbeltown and Atherstone . 
+
+==============================================================================
+[63] doc index 5040
+==============================================================================
+ Major storylines in this run include " Critical Mass " , where Constantine is forced to use magic to purge his darker side into another human body , in order to avoid being damned to Hell as part of a trade to save the possessed son of a friend , thus creating the antagonistic character , Demon Constantine , with the assistance of Aleister Crowley . The landmark hundredth issue gave more detail on John Constantine 's father , and the abusive relationship that they had shared . However , it is unclear as to whether this is happening in reality , or in his mind as John convalesces in a coma . " Last Man Standing " reveals that his friend Rich is the current descendant of King Arthur , and Merlin 's attempt to discover God 's secret , an act which would destroy England , using John 's few remaining friends as bait . 
+
+==============================================================================
+[64] doc index 5120
+==============================================================================
+ It was announced on 2 May 2012 , that Woodhouse was the new manager of Northern Premier League Division One South club Sheffield . Woodhouse resigned in December 2012 after admitting having difficulty to managing a football team as well as being a professional boxer . 
+
+==============================================================================
+[65] doc index 5200
+==============================================================================
+ On 22 January the UN and United States formalised the coordination of relief efforts by signing an agreement giving the US responsibility for the ports , airports and roads , and making the UN and Haitian authorities responsible for law and order . The UN stated that it had resisted formalising the organization of the relief effort to allow as much leeway as possible for those wishing to assist in the relief effort , but with the new agreement " we 're leaving that emergency phase behind " . The UN also urged organizations to coordinate aid efforts through its mission in Haiti to allow for better scheduling of the arrival of supplies . On 23 January the Haitian government officially called off the search for survivors , and most search and rescue teams began to prepare to leave the country . However , as late as 8 February 2010 , survivors were still being discovered , as in the case of Evan Muncie , 28 , found in the rubble of a grocery store . 
+
+==============================================================================
+[66] doc index 5280
+==============================================================================
+ Journey to the Center of the Moon was later renamed Voyage : Inspired by Jules Verne . Benoît Hozjan explained the change , saying that Journey to the Center of the Moon " seems to be confusing and some people thought that it could be the sequel to Journey to the Center of the Earth , " another Verne @-@ inspired PC game , " so marketing decided to change it . " The name was changed on July 7 , 2005 , a few months after the game 's announcement . 
+
+==============================================================================
+[67] doc index 5360
+==============================================================================
+ The handover on the first day was so tight that builders moved out at midday , and the first service was run at 7 pm that evening . The late opening resulted in the reviewers for the Michelin Guide having only a two @-@ week window in which to re @-@ assess the restaurant for the 2008 guide . Bosi admitted later that the restaurant was not yet up to scratch in those two weeks and agreed with the decision of Michelin to downgrade Hibiscus to a single star in the 2008 Guide . The restaurant was also given a " rising star " as one with potential to go up to two stars in the future . During the run up to Christmas , the stress of serving 550 covers a week in a new location with a modified menu resulted in three sous chefs resigning . 
+
+==============================================================================
+[68] doc index 5440
+==============================================================================
+ SR 878 's western terminus is integrated into the Don Shula Expressway 's interchange with Kendall Drive ( SR 94 ) across the boundary of the Kendall and Sunset districts . Motorists entering the Don Shula Expressway northbound from Kendall Drive are given the option of continuing onto SR 874 via a flyover , or else merging into the traffic leaving SR 874 for the Snapper Creek Expressway , which then heads under the Kendall Drive – Don Shula Expressway flyover . The westbound lanes of SR 878 , however , pass over SR 874 's mainline , and are then given an exclusive carriageway beside the southbound lanes for 0 @.@ 46 miles ( 0 @.@ 74 km ) , before merging into SR 874 just north of the Kendall Drive overpass . Southbound motorists from the Don Shula Expressway wishing to exit to Kendall Drive merge into this carriageway before leaving for SR 94 with those vehicles originating from the Snapper Creek Expressway . There is no direct connection for southbound motorists on SR 874 to head east on SR 878 ; likewise , westbound motorists on SR 878 cannot head north along SR 874 directly . 
+
+==============================================================================
+[69] doc index 5520
+==============================================================================
+ = = = Critical response = = = 
+
+==============================================================================
+[70] doc index 5600
+==============================================================================
+ With the Indian Division committed , Montgomery decided to raise the stakes further by bringing the British 5th Infantry Division from the relatively tranquil XIII Corps front in the high mountains on the left wing of the 8th Army and insert them between the New Zealand and Indian Divisions . This would allow the Indian division to narrow and concentrate their attack and give Montgomery four divisions to continue the attack between Orsogna and the sea . By 12 December , the British 17th Infantry Brigade — the first of 5th Division 's brigades — was in place and under the New Zealand division 's command . Once 5th Division headquarters and its other brigades had arrived , these two left hand divisions were to be organised under the command of XIII Corps , commanded by Lieutenant @-@ General Miles Dempsey . 
+
+==============================================================================
+[71] doc index 5680
+==============================================================================
+ = = Military career = = 
+
+==============================================================================
+[72] doc index 5760
+==============================================================================
+ Developed in the 2000s at an investment of US $ 2 million after IDF commitments for 1 @,@ 200 units , some AIL jobs were believed to be in jeopardy following a mid @-@ 2005 announcement that the IDF would purchase 100 US sold Land Rover Defender @-@ based MDT David . The announcement provoked threats of protests from AIL 's management and labourers , who had recently faced the blow of local Humvee assembly ceasing due to budget considerations . The MDT David was chosen over the armoured version of the Storm because the heavy Storm was said to suffer from handling and reliability problems , safety hazards and limited mission operability . However the IDF said that the purchase of the David was to fill a temporary gap in production until the Storm II 's testing was completed , and has since begun filling its commitment . 
+
+==============================================================================
+[73] doc index 5840
+==============================================================================
+ That I might drink , and leave the world unseen , 
+
+==============================================================================
+[74] doc index 5920
+==============================================================================
+ Although the poem was defended by a few critics , E. C. Pettet returned to the argument that the poem lacked a structure and emphasized the word " forlorn " as evidence of his view . In his 1957 work , Pettet did praise the poem as he declared , " The Ode to a Nightingale has a special interest in that most of us would probably regard it as the most richly representative of all Keats ’ s poems . Two reasons for this quality are immediately apparent : there is its matchless evocation of that late spring and early summer season [ … ] and there is its exceptional degree of ' distillation ' , of concentrated recollection " . David Perkins felt the need to defend the use of the word " forlorn " and claimed that it described the feeling from the impossibility of not being able to live in the world of the imagination . When praising the poem in 1959 , Perkins claimed , " Although the " Ode to a Nightingale " ranges more widely than the " Ode on a Grecian Urn , " the poem can also be regarded as the exploration or testing out of a symbol , and , compared with the urn as a symbol , the nightingale would seem to have both limitations and advantages . " Walter Jackson Bate also made a similar defense of the word " forlorn " by claiming that the world described by describing the impossibility of reaching that land . When describing the poem compared to the rest of English poetry , Bate argued in 1963 , " Ode to a Nightingale " is among " the greatest lyrics in English " and the only one written with such speed : " We are free to doubt whether any poem in English of comparable length and quality has been composed so quickly . " In 1968 , Robert Gittins stated , " It may not be wrong to regard [ Ode on Indolence and Ode on Melancholy ] as Keats 's earlier essays in this [ ode ] form , and the great Nightingale and Grecian Urn as his more finished and later works . " 
+
+==============================================================================
+[75] doc index 6000
+==============================================================================
+ By July 28 , the division was still embroiled in this fight and the 766th bypassed it and moved toward Chinbo on the left flank of the city . However the 766th had suffered significant setbacks at Yongdok , with substantial losses due to American and British naval artillery fire . Once it arrived in the area , it met heavier resistance from South Korean police and militia operating in armored vehicles . With air support , they offered the heaviest resistance the unit had faced thus far . With the support of only one of the 5th Division 's regiments , the 766th was unable to sustain its advance , and had to pull back by the 29th . Movement from the ROK Capital Division prevented the 766th Regiment from infiltrating further into the mountains . ROK cavalry and civilian police then began isolated counteroffensives against the 766th . These forces included special counter @-@ guerrilla units targeting the 766th and countering its tactics . South Korean troops halted the advance of the North Koreans again around the end of the month thanks to increased reinforcements and support closer to the Pusan Perimeter logistics network . 
+
+==============================================================================
+[76] doc index 6080
+==============================================================================
+ Bird One closes in on the American space capsule , and US forces prepare to launch a nuclear attack on the USSR . Meanwhile , the Japanese ninjas approach the base 's entrance , but are detected and fired upon . Bond manages to open the hatch , letting in the ninjas . During the ensuing battle , Bond fights his way to the control room and activates Bird One 's self @-@ destruct before it reaches the American craft . The Americans stand down their forces . 
+
+==============================================================================
+[77] doc index 6160
+==============================================================================
+ As the Bosnian War ended in 1995 and the Siege of Sarajevo in 1996 , the stability of the region began to improve . Realizing this , U2 began to plan a concert for Sarajevo that would take place on their 1997 PopMart Tour . Although they were the first major musical artist to perform in the city following the war , China Drum had played a concert in July 1996 . Music journalist Andrew Mueller described China Drum 's experience in a single van as a " logistical and administrative nightmare " . Muhamed Sacirbey , the Bosnian Ambassador to the United Nations , helped U2 make arrangements , playing an informal role as promoter and organizer . McGuinness said , " We thought it was going to be quite difficult . But it 's been quite straightforward . People have just wanted to help . We 've blagged a lot of equipment , forklifts and so on , from the military , and the local crew have been incredibly supportive . " 
+
+==============================================================================
+[78] doc index 6240
+==============================================================================
+ The chief characteristic of proteins that also allows their diverse set of functions is their ability to bind other molecules specifically and tightly . The region of the protein responsible for binding another molecule is known as the binding site and is often a depression or " pocket " on the molecular surface . This binding ability is mediated by the tertiary structure of the protein , which defines the binding site pocket , and by the chemical properties of the surrounding amino acids ' side chains . Protein binding can be extraordinarily tight and specific ; for example , the ribonuclease inhibitor protein binds to human angiogenin with a sub @-@ femtomolar dissociation constant ( < 10 − 15 M ) but does not bind at all to its amphibian homolog onconase ( > 1 M ) . Extremely minor chemical changes such as the addition of a single methyl group to a binding partner can sometimes suffice to nearly eliminate binding ; for example , the aminoacyl tRNA synthetase specific to the amino acid valine discriminates against the very similar side chain of the amino acid isoleucine . 
+
+==============================================================================
+[79] doc index 6320
+==============================================================================
+ LiSA lists Avril Lavigne , Oasis , Green Day , Paramore , Ke $ ha , and Rihanna as among her musical influences , as well as her time in Chucky . LiSA wrote the lyrics for some of her songs in her Landspace and Launcher albums , as well as the lyrics for the singles " Bright Flight / L. Miranic " , " Shirushi " , and " Rally Go Round " ; " Rally Go Round " was co @-@ written with songwriter Shin Furuya . 
+
+==============================================================================
+[80] doc index 6400
+==============================================================================
+ = = = First @-@ team squad = = = 
+
+==============================================================================
+[81] doc index 6480
+==============================================================================
+ = You 're Gonna Love Tomorrow = 
+
+==============================================================================
+[82] doc index 6560
+==============================================================================
+ Everywhere Innis went his methods were the same : he interviewed people connected with the production of staple products and listened to their stories . 
+
+==============================================================================
+[83] doc index 6640
+==============================================================================
+ Metallic cadmium can be found is the Vilyuy River basin in Siberia . 
+
+==============================================================================
+[84] doc index 6720
+==============================================================================
+ On Hill 217 the Fusiliers had maintained the pressure on the Chinese throughout the day , however they were still unable to capture the feature . Regardless , the efforts of the Fusiliers in conjunction with A Company 's diversionary attack and the rapid advance of D Company with tank and artillery support had carried the day . A Company continued to attack against heavy opposition and indirect fire , slowly pushing the Chinese defenders back . Later , a platoon was detached to assist C Company consolidate the defence of Maryang San following its capture , while the remaining two platoons were withdrawn rearwards , again under heavy artillery fire . Indeed , although it had played a supporting role in the attack , the efforts of A Company had been vital , suffering 20 casualties while killing at least 25 Chinese and capturing two . Now with Maryang San captured the Australians began digging @-@ in , modifying the south @-@ facing linear Chinese trench system into an all @-@ round defensive position with mutually supporting weapons pits . Fully expecting a Chinese counter @-@ attack that evening , Hasset moved the Assault Pioneer Platoon to bolster the hasty defences . Meanwhile , the Chinese still occupied three key ridgeline positions — the ' Sierra ' feature , the ' Hinge ' and the summit of Hill 317 itself — which they continued to furiously defend . These would be the scene of considerable fighting in the days to come as the Australians attempted to clear them . 
+
+==============================================================================
+[85] doc index 6800
+==============================================================================
+ The Food Album has received mixed reviews from most critics ; many felt that while the album was amusing it was not an essential release . Allmusic reviewer Johnny Loftus awarded the album three out of five stars and wrote that , " The Food Album is an enjoyable bag of treats . Just don 't eat too much , or you 'll probably get sick . " Likewise , The Rolling Stone Album Guide awarded the album three out of five stars . Anthony Violanti of The Buffalo News gave the album a moderately positive review and wrote that , " [ t ] here are two kinds of people in the world : those who love Weird Al Yankovic and those who can 't stand him . Count me among the Weird One 's biggest fans , and that 's why I flipped out when listening to The Food Album . " He concluded that the album was " like reading Mad magazine " ; he gave the record three stars out of five . Tim Grobaty of the Press @-@ Telegram , on the other hand , wrote negatively of the album , stating " Yankovic 's songs are the kinds of things that are sort of funny in concept , less funny when you actually hear them once , and increasingly irritating with each subsequent listen [ and ] his food songs are among his worst . " 
+
+==============================================================================
+[86] doc index 6880
+==============================================================================
+ = = = Origins = = = 
+
+==============================================================================
+[87] doc index 6960
+==============================================================================
+ = = = Miami defense = = = 
+
+==============================================================================
+[88] doc index 7040
+==============================================================================
+ According to the Nielsen ratings system , " Rosemary 's Baby " was viewed by an average of 6 @.@ 5 million American viewers . The episode achieved a 3 @.@ 1 / 8 in key 18 – 49 demographic . The 3 @.@ 1 rating refers to 3 @.@ 1 % of all 18- to 49 @-@ year @-@ olds in the U.S. , and the 8 share refers to 8 % of all 18- to 49 @-@ year @-@ olds watching television at the time of the broadcast . In the U.S. , " Rosemary 's Baby " was up by 19 % in the rating demographic compared to the previous episode , " The Collection , " receiving its highest result since the second season premiere episode , " SeinfeldVision , " on October 4 , 2007 . 
+
+==============================================================================
+[89] doc index 7120
+==============================================================================
+ = = = Parodies = = = 
+
+==============================================================================
+[90] doc index 7200
+==============================================================================
+ Because Tech committed a 15 @-@ yard unsportsmanlike conduct penalty following the touchdown , NC State was able to acquire good field position during the kickoff return , starting their drive at their 44 @-@ yard line . On the second play of the drive , Erik Kramer completed an 18 @-@ yard pass to Nasrallah Worthen , driving State into the Tech side of the field . After a short play , Kramer again completed a long pass , this time to Bobby Crumpler for 24 yards . Now inside the Tech red zone , Kramer was tackled for a big loss , losing some of the yardage that he had gained with the previous play . NC State was unable to pick up another first down and sent in Mike Cofer to attempt a 33 @-@ yard kick , which was successfully completed . The field goal regained NC State a 24 – 22 lead . 
+
+==============================================================================
+[91] doc index 7280
+==============================================================================
+ Amid the confiscation of the Dudley family 's possessions in July 1553 , Mary had allowed Jane Dudley to retain her wardrobe and plate , carpets , and other household stuffs , as well as the use of the Duke 's house in Chelsea , London . There , she died on either 15 or 22 January 1555 , and was buried on 1 February at Chelsea Old Church . In her will she tried to provide for her sons financially and thanked the Queen , as well as the many Spanish nobles she had lobbied . The Duchess of Alba was to receive her green parrot ; to Don Diego de Acevedo she gave " the new bed of green velvet with all the furniture to it ; beseeching him even as he hath in my lifetime showed himself like a father and a brother to my sons , so shall [ I ] require him no less to do now their mother is gone " . She also remembered " my lord , my dear husband " , and stipulated : " in no wise let me be opened after I am dead . ... I have not lived to be very bold before women , much more I should be loth to come into the hands of any living man , be he Physician or Surgeon . " She avoided to be specific on religion , but stressed that " who ever doth trust to this transitory world , as I did , may happen to have an overthrow , as I had ; therefore to the worms will I go as I have before written . " 
+
+==============================================================================
+[92] doc index 7360
+==============================================================================
+ The tawny nurse shark is widely distributed in the Indo @-@ Pacific region . In the Indian Ocean , it is found from KwaZulu @-@ Natal , South Africa northward to the Red Sea , Persian Gulf and India , including Madagascar , Mauritius , the Chagos Archipelago , the Seychelles , and the Maldives . In the western Pacific , it occurs from southern Japan and the coast of China to the Philippines , Southeast Asia , and Indonesia , to as far south as the northern coast of Australia . In the central Pacific , it has been reported from off New Caledonia , Samoa , Palau , the Marshall Islands , and Tahiti . Fossil teeth belonging to this species have been found in the Pirabas Formation of northern Brazil , dating back to the Lower Miocene ( 23 – 16 Ma ) . The presence of these fossils indicates that the range of the tawny nurse shark once extended to the tropical Atlantic Ocean , prior to the formation of the Isthmus of Panama . 
+
+==============================================================================
+[93] doc index 7440
+==============================================================================
+ = = = Galileo ( 1995 – 2003 ) = = = 
+
+==============================================================================
+[94] doc index 7520
+==============================================================================
+ From this point Fort Glanville 's significance declined rapidly . Fort Largs was equipped in 1889 with two 6 inch breech @-@ loading disappearing guns which outranged Glanville 's armament . The decline was also linked to changes in Port Adelaide 's maritime facilities and the consequent northward movement of anchored and berthed vessels . During the 1880s the Port River was deepened enabling large ships to sail up and berth , rather than the former practice of anchoring off @-@ shore . 
+
+==============================================================================
+[95] doc index 7600
+==============================================================================
+ M @-@ 6 starts at exit 64 on I @-@ 196 in Ottawa County near Hudsonville . The freeway runs southeast from the interchange through the rural Georgetown and Jamestown townships toward the county line . Through this area , MDOT traffic surveys measured a traffic count of 27 @,@ 117 vehicles on average per day , the lowest along the freeway , in 2010 . At Kenowa Avenue , the South Beltline crosses into Byron Township in Kent County . The freeway corridor is bounded on each side by farmland , scattered subdivisions , and small pockets of woodland . Near the Wilson Avenue interchange , M @-@ 6 curves to the northeast around the edge of the Ironwood Golf Course and heads for the interchange with Byron Center Avenue . On either side of the freeway at Byron Center Avenue , there are two hospitals , Metro Health and St. Mary 's Southwest , the former located on the very southern edge of the city of Wyoming . Continuing east , the beltline curves to the southeast and into the cloverleaf interchange complex at US 131 . This " mammoth " interchange stretches over a half mile ( 0 @.@ 8 km ) in one direction and over a mile ( 1 @.@ 6 km ) in the other , encompassing 27 bridges and 18 retaining walls . This makes it the largest freeway interchange in Western Michigan . There are four overpasses which carry M @-@ 6 over the US 131 freeway : two for the main carriageways in each direction and two for the collector @-@ distributor lanes on each side . The auxiliary lanes funnel the traffic using the interchange off the main carriageways to eliminate conflicts between merging streams of traffic . In the eastbound direction , the collector @-@ distributor lane also has access to a ramp for traffic bound for 68th Street , which runs parallel to , and south of , the M @-@ 6 freeway . No such access to 68th Street is provided for westbound M @-@ 6 traffic , although 68th Street traffic can access each direction of M @-@ 6 or US 131 . 
+
+==============================================================================
+[96] doc index 7680
+==============================================================================
+ Yamaceratops - ( Mongolia ) 
+
+==============================================================================
+[97] doc index 7760
+==============================================================================
+ = = = = Xu / Makovicky / Chinnery Phylogeny = = = = 
+
+==============================================================================
+[98] doc index 7840
+==============================================================================
+ Stop ! ! Hibari @-@ kun ! ( ストップ ! ! ひばりくん ! , Sutoppu ! ! Hibari @-@ kun ! ) is a Japanese manga series written and illustrated by Hisashi Eguchi . It was serialized in Weekly Shōnen Jump from October 1981 to November 1983 , and the chapters were published in four tankōbon volumes by Shueisha from November 1982 to January 1984 . The series was adapted into a 35 @-@ episode anime television series by Toei Animation that aired on Fuji Television from May 1983 to January 1984 . The story focuses on Kōsaku Sakamoto , a high school student who goes to live with yakuza boss Ibari Ōzora and his four children — Tsugumi , Tsubame , Hibari and Suzume — after the death of his mother . Kōsaku is shocked to learn that Hibari , who looks and behaves as a girl , was assigned male at birth . 
+
+==============================================================================
+[99] doc index 7920
+==============================================================================
+ = = = Other games = = = 
+
+==============================================================================
+[100] doc index 8000
+==============================================================================
+ The quality of Type 94 Nambu pistols decreased towards the end of World War II as the Japanese faced bombing raids from allied forces and material shortages increased . This drastic change in quality from late March 1945 , onwards with all quality standards appearing to disappear towards the end of June 1945 . The smooth wooden finished grip was replaced by a bakelite checkered pattern . Many pistols were not serialized and no pistols have been reported that bear July 1945 manufacture date . Only four unserialized and undated pistols are known to exist and include mismatch parts with no inspection marks , lanyard loops , and extractors . A small number of pistols made during the final production stages include earlier production dates and appear to have been salvaged from previously discarded pistols that had minor or cosmetic defects . 
+
+==============================================================================
+[101] doc index 8080
+==============================================================================
+ = = Early life = = 
+
+==============================================================================
+[102] doc index 8160
+==============================================================================
+ Due in part to the special effects , the costuming , the set re @-@ constructions and the residual payments to The Original Series cast , Behr later described " Trials and Tribble @-@ ations " as " probably the most expensive hour of episodic TV ever produced " . The only member of The Original Series cast who was spoken to directly by the producers was Leonard Nimoy , who was enthusiastic about the idea and was surprised that it had taken them so long to come up with the idea . The remaining cast members were each contacted through Paramount 's legal department . Dennis McCarthy wanted to re @-@ work the Jerry Fielding score previously used on " The Trouble with Tribbles " . He said that he intended to use the production equipment and orchestra available to bring the score up to the same scale previously seen on Deep Space Nine . However , the producers wanted a new score and so McCarthy explained that he composed it in a Fielding @-@ inspired mindset . The only piece that was directly re @-@ recorded by McCarthy was the Alexander Courage " Theme from Star Trek " , which involved a 45 piece orchestra . 
+
+==============================================================================
+[103] doc index 8240
+==============================================================================
+ = = Background , recording , and tour = = 
+
+==============================================================================
+[104] doc index 8320
+==============================================================================
+ = = Gameplay = = 
+
+==============================================================================
+[105] doc index 8400
+==============================================================================
+ " Friend Island " ( All @-@ Story Weekly , September 7 , 1918 ; reprinted in Under the Moons of Mars , edited by Sam Moskowitz , 1970 ) 
+
+==============================================================================
+[106] doc index 8480
+==============================================================================
+ On his Chelsea debut away at Manchester United , McNichol found himself playing at right back after ten minutes when Sid Tickridge sustained an injury . Once restored to the forward line , his goals helped Chelsea avoid relegation to the Second Division at the end of his first season . A " dramatic last @-@ minute goal ... enabled Chelsea to snatch a lucky victory at West Bromwich " with three games left , and he scored the third goal of Chelsea 's 3 – 1 defeat of Manchester City in their last fixture of the season which confirmed their escape from the relegation positions . 
+
+==============================================================================
+[107] doc index 8560
+==============================================================================
+ = = = Extrabiblical = = = 
+
+==============================================================================
+[108] doc index 8640
+==============================================================================
+ = = History = = 
+
+==============================================================================
+[109] doc index 8720
+==============================================================================
+ = Played , W = 
+
+==============================================================================
+[110] doc index 8800
+==============================================================================
+ = = Background and early life = = 
+
+==============================================================================
+[111] doc index 8880
+==============================================================================
+ For years Oldham 's economy was heavily dependent on manufacturing industry , especially textiles and mechanical engineering . Since the deindustrialisation of Oldham in the mid @-@ 20th century , these industries have been replaced by home shopping , publishing , healthcare and food processing sectors , though factory @-@ generated employment retains a significant presence . Many of the modern sectors are low @-@ skill and low @-@ wage . 
+
+==============================================================================
+[112] doc index 8960
+==============================================================================
+ Both sides had injury concerns before the match . Liverpool had doubts over a number of players . Kenny Dalglish had not trained for several weeks , while Alan Kennedy had been sidelined for six weeks with a broken wrist . Real had concerns over striker Laurie Cunningham who had been sidelined since November . 
+
+==============================================================================
+[113] doc index 9040
+==============================================================================
+ = Tropical Storm Domoina = 
+
+==============================================================================
+[114] doc index 9120
+==============================================================================
+ " Sliver " ( live - Del Mar - 28 @.@ 12 @.@ 1991 ) – 2 : 06 
+
+==============================================================================
+[115] doc index 9200
+==============================================================================
+ As of 16th July 2016 
+
+==============================================================================
+[116] doc index 9280
+==============================================================================
+ UK CD 2 
+
+==============================================================================
+[117] doc index 9360
+==============================================================================
+ By the end of 1841 , Meyerbeer had completed the first draft of Le prophète , but refused to stage it because the then director of the opera , Leon Pillet , wished to cast his mistress , Rosine Stoltz , in the part of Fidès , the hero 's mother . ( Berlioz characterised Stoltz as ' la Directrice du Directeur ' ) . Meyerbeer insisted on Pauline Viardot for the role . Meyerbeer lodged the score with a Parisian lawyer , and refused to countenance any production until his wishes were met . It was not until 1849 when the Opéra was willing to agree his conditions . Meyerbeer was unique in his time in having the wealth and influence to impose his will as a composer in this way . 
+
+==============================================================================
+[118] doc index 9440
+==============================================================================
+ = = Ride experience = = 
+
+==============================================================================
+[119] doc index 9520
+==============================================================================
+ In general , Odaenathus ' actions were connected to his and Palmyra 's interests only ; his support of Gallienus and his Roman titles did not hide the Palmyrene base of his power and the local origin of his armies , as with his decision not to wait for the emperor to help in 260 . Odaenathus ' status seems to have been , as Watson put it , " something between powerful subject , independent vassal king and rival emperor " . 
+
+==============================================================================
+[120] doc index 9600
+==============================================================================
+ Rob Howard ( born 1954 or 1955 ) is a Canadian politician who was elected to the 39th Parliament of British Columbia as the Member of the Legislative Assembly of British Columbia from the riding of Richmond Centre . A member of the BC Liberal Party , he replaced retiring BC Liberal Olga Ilich in that riding , by winning the riding in the 2009 provincial election . While his party formed a majority government , Howard was not included in Gordon Campbell 's cabinet but was appointed to several committees , including the Select Standing Committee on Public Accounts in the first two sessions , and Select Standing Committee on Finance and Government Services in the third and fourth session . Howard introduced one piece of legislation , the Trustee Board of the Church of God , Richmond Municipality , B.C. ( Corporate Restoration ) Act , 2009 ( Pr 402 ) , to retroactively restore that organization 's corporate status . 
+
+==============================================================================
+[121] doc index 9680
+==============================================================================
+ Inside , little remains , but the ruins still have most of the original roof trusses ( one , at the west end of the church , is a replacement ) . There are some slate memorial tablets on the walls , dating from the middle of the 19th century , and a plain 12th @-@ century circular font . The 1937 survey noted a bell dating from 1717 and some portions of 17th @-@ century panelled seating near the pulpit ; these were not recorded when the church was given listed status in 1970 . 
+
+==============================================================================
+[122] doc index 9760
+==============================================================================
+ The Chapel of Our Lady of Guadalupe ( Spanish : Capilla de Nuestra Señora de Guadalupe ) was built in 1660 . It was the first baptistery of the cathedral and for a long time was the site for the Brotherhood of the Most Holy Sacrament , which had many powerful benefactors . It is decorated in a 19th century neo @-@ classic style by the architect Antonio Gonzalez Vazquez , director of the Academy of San Carlos . The main altarpiece is dedicated to the Virgin of Guadalupe and the sides altars are dedicated to John the Baptist and San Luis Gonzaga respectively . 
+
+==============================================================================
+[123] doc index 9840
+==============================================================================
+ = = = Wider recognition = = = 
+
+==============================================================================
+[124] doc index 9920
+==============================================================================
+ Gerard was appointed Lord Chancellor of England in 1085 , and was present at William I 's deathbed in 1087 . He continued as Chancellor to William Rufus until 1092 ; what precipitated his loss of office is unclear . He retained the king 's trust , for Rufus employed him in 1095 along with William Warelwast on a diplomatic mission to Pope Urban II regarding Archbishop Anselm receiving the pallium , the sign of an archbishop 's authority . Rufus offered to recognise Urban as pope rather than the Antipope Clement III in return for Anselm 's deposition and the delivery of Anselm 's pallium into Rufus ' custody , to dispose of as he saw fit . The mission departed for Rome in February 1095 and returned by Whitsun with a papal legate , Walter the Cardinal Bishop of Albano , who had Anselm 's pallium . The legate secured Rufus ' recognition of Urban , but subsequently refused to consider Anselm 's deposition . Rufus resigned himself to Anselm 's position as archbishop , and at the king 's court at Windsor he consented to Anselm being given the pallium . 
+
+==============================================================================
+[125] doc index 10000
+==============================================================================
+ = = = = Inshore Squadron = = = = 
+
+==============================================================================
+[126] doc index 10080
+==============================================================================
+ = = = British forces = = = 
+
+==============================================================================
+[127] doc index 10160
+==============================================================================
+ In 1691 William and Mary issued a charter establishing the Province of Massachusetts Bay , and appointed Phips its first governor . Bradstreet was offered a position on Phips ' council when the new governor arrived in 1692 , but declined . Bradstreet died at his home in Salem on 27 March 1697 at the age of 93 ; due to his advanced age he was called the " Nestor of New England " by Cotton Mather . 
+
+==============================================================================
+[128] doc index 10240
+==============================================================================
+ Dylan toured Australia and Europe in April and May 1966 . Each show was split in two . Dylan performed solo during the first half , accompanying himself on acoustic guitar and harmonica . In the second , backed by the Hawks , he played electrically amplified music . This contrast provoked many fans , who jeered and slow handclapped . The tour culminated in a raucous confrontation between Dylan and his audience at the Manchester Free Trade Hall in England on May 17 , 1966 . A recording of this concert was released in 1998 : The Bootleg Series Vol . 4 : Bob Dylan Live 1966 . At the climax of the evening , a member of the audience , angered by Dylan 's electric backing , shouted : " Judas ! " to which Dylan responded , " I don 't believe you ... You 're a liar ! " Dylan turned to his band and said , " Play it fucking loud ! " as they launched into the final song of the night — " Like a Rolling Stone " . 
+
+==============================================================================
+[129] doc index 10320
+==============================================================================
+ In 2013 and 2014 , auction house sales demonstrated the high cultural value attached to Dylan 's mid @-@ 1960s work , and the record prices that collectors were willing to pay for artefacts from this period . In December 2013 , the Fender Stratocaster which Dylan had played at the 1965 Newport Folk Festival fetched $ 965 @,@ 000 , the second highest price paid for a guitar . In June 2014 , Dylan 's hand @-@ written lyrics of " Like a Rolling Stone " , his 1965 hit single , fetched $ 2 million dollars at auction , a record for a popular music manuscript . 
+
+==============================================================================
+[130] doc index 10400
+==============================================================================
+ The Sultanate of Mogadishu later developed with the immigration of Emozeidi Arabs , a community whose earliest presence dates back to the 9th or 10th century . This evolved into the Muzaffar dynasty , a joint Somali @-@ Arab federation of rulers , and Mogadishu became closely linked with the powerful Somali Ajuran Sultanate . Following his visit to the city , the 12th century Syrian historian Yaqut al @-@ Hamawi wrote that it was inhabited by dark @-@ skinned Berbers , the ancestors of the modern Somalis . 
+
+==============================================================================
+[131] doc index 10480
+==============================================================================
+ The Somali National University ( SNU ) was established in the 1950s , during the trusteeship period . In 1973 , its programmes and facilities were expanded . The SNU developed over the next 20 years into an expansive institution of higher learning , with 13 departments , 700 staff and over 15 @,@ 000 students . On 14 November 2013 , the Cabinet unanimously approved a federal government plan to reopen the Somali National University , which had been closed down in the early 1990s . The refurbishing initiative cost US $ 3 @.@ 6 million , and was completed in August 2014 . 
+
+==============================================================================
+[132] doc index 10560
+==============================================================================
+ Three singles were released from the album . The lead single , " Through the Rain " was released on September 24 , 2002 . It received mixed reviews from critics , some of whom said it was too similar to her earlier ballads , such as " Hero " and " Outside " , while others praised Carey 's vocals in the song . It was one of Carey 's poorest @-@ selling US singles , reaching number 81 on the US Billboard Hot 100 chart . However , it topped the Hot Dance Club Play charts and reached the top twenty of the Adult Contemporary chart . Outside the US , the single performed moderately , peaking within the top ten in Canada , Switzerland , Sweden , Italy and the UK , and within the top 20 in Ireland , Australia , Norway and Denmark . The music video of " Through the Rain " , directed by Daver Meyers , is based on the courtship and eloping of Carey 's parents . Scenes of Carey singing in a street when rain starts to fall are juxtaposed with the story of a mixed @-@ race couple who run away from their families , who oppose their relationship . 
+
+==============================================================================
+[133] doc index 10640
+==============================================================================
+ In 1771 , using the combined 1761 and 1769 transit data , the French astronomer Jérôme Lalande calculated the astronomical unit to have a value of 153 million kilometers ( ± 1 million km ) . The precision was less than had been hoped for because of the black drop effect , but still a considerable improvement on Horrocks ' calculations . 
+
+==============================================================================
+[134] doc index 10720
+==============================================================================
+ During the filming of the episode , however , no dialog was recorded . The final version of the episode shown in North America did not show Richie revive . The European version showed Richie reviving , but no dialog was present . This scene was later re @-@ recorded in Paris in 1994 during the filming of the season finale " Counterfeit Part Two " , this time including the dialog . However , this footage was not seen in the final version ; the footage was eventually used in the season four episode " Leader of the Pack " . 
+
+==============================================================================
+[135] doc index 10800
+==============================================================================
+ Karamokho Alfa came to be thought of as a saint . A story is told of a miracle that occurred more than a hundred years after his death . The chief of the Ouassoulounké , Kondé Buraima , opened Karamokho Alfa 's tomb and cut off the left hand of the body . Blood poured from the severed wrist , causing Kondé Buraima to flee in terror . 
+
+==============================================================================
+[136] doc index 10880
+==============================================================================
+ = = = 2007 : Holding off young rivals = = = 
+
+==============================================================================
+[137] doc index 10960
+==============================================================================
+ Federer has been regarded by many pundits , coaches , and past and present players as the greatest tennis player of all time . He dominated the game at his peak and has more Grand Slam tournament titles ( 17 ) than any other men 's singles player . He is also the first men 's singles player to have reached 10 consecutive Grand Slam tournament finals and a total of 27 Grand Slam finals . He spent the most amount of time in the Open Era at the top of the ATP Rankings ( 302 weeks ) . He also holds the record for the most titles ( 6 ) at the year @-@ end tournament , where only the year @-@ end 8 highest @-@ ranked players participate . Federer has been ranked among the top 8 players in the world continuously since 14 October 2002 
+
+==============================================================================
+[138] doc index 11040
+==============================================================================
+ A weak disturbance was first observed near Grand Cayman on August 23 , gaining tropical storm strength by 0600 UTC that day . Moving towards the north @-@ northwest , the storm passed over western Cuba on August 24 , without much change in intensity . Once in the Gulf of Mexico , the tropical storm marginally intensified , reaching peak intensity with maximum sustained wind speeds of 45 mph ( 75 km / h ) by 1200 UTC on August 26 . Nearing the Gulf Coast of the United States , the system curved towards the west . The storm maintained its intensity up until landfall in Louisiana near New Orleans on August 27 . Moving inland , it slowly weakened while crossing the Central United States , degenerating to tropical depression strength by August 29 and later dissipating over Missouri the following day . 
+
+==============================================================================
+[139] doc index 11120
+==============================================================================
+ Bradford were expected to struggle in their first season in the top flight for 77 years . Jewell signed David Wetherall , Dean Saunders and Neil Redfearn , all experienced top flight performers , but City were in the bottom four teams for most of the season . It was Bradford 's home form – they earned 26 of their 36 points at Valley Parade – that was key to City avoiding relegation , which was narrowly averted by two points after a shock 1 – 0 final day victory over Liverpool in 1999 – 2000 , sending Wimbledon down instead . When Jewell left only days after the season ended , McCall was appointed assistant manager to Chris Hutchings , and subsequently served as caretaker manager for two games when Hutchings was sacked after just 12 games of the 2000 – 01 league season . City were relegated with just 26 points . During a 6 – 1 defeat to West Yorkshire rivals Leeds United in the penultimate game , McCall and team @-@ mate Andy Myers fought on the pitch . 
+
+==============================================================================
+[140] doc index 11200
+==============================================================================
+ L. c. texianus ( Waterhouse ) – southeastern Utah and southwestern Colorado to Zacatecas 
+
+==============================================================================
+[141] doc index 11280
+==============================================================================
+ The light horse had gradually withdrawn back until , at about 11 : 00 , the main German and Ottoman attack was stopped by well directed fire from the Royal Horse Artillery batteries of the Anzac Mounted Division and by light horse rifle and machine gun fire , to which the 52nd ( Lowland ) Division contributed considerable firepower . The attackers appeared to have exhausted themselves , but they held their ground while Austrian and Ottoman artillery of various calibres , including 5 @.@ 9 " and 10 @.@ 5 cm guns , fired on the defenders and their camps , and German and Ottoman aircraft severely bombed the defenders . The three columns of the German , Austrian and Ottoman attacking force were brought to a standstill by the coordinated , concerted and determined defence of the 1st and 2nd Light Horse Brigades and the 52nd ( Lowland ) Division . 
+
+==============================================================================
+[142] doc index 11360
+==============================================================================
+ Murray lavished praise on the Anzac Mounted Division in cables to the Governors General of Australia and New Zealand and in his official despatch and in letters to Robertson , writing : 
+
+==============================================================================
+[143] doc index 11440
+==============================================================================
+ Boletinellaceae 
+
+==============================================================================
+[144] doc index 11520
+==============================================================================
+ = = = Irish @-@ Scots art = = = 
+
+==============================================================================
+[145] doc index 11600
+==============================================================================
+ In 1973 Geliot 's WNO staging of Britten 's Billy Budd with Allen in the title role was presented on a Swiss tour , and two years later it was given in Barcelona . The company returned to London with its participation in the Amoco Festival of Opera at the Dominion Theatre in 1979 , presenting The Makropoulos Case , The Magic Flute , Ernani , Madame Butterfly , and Tristan and Isolde to capacity audiences . 
+
+==============================================================================
+[146] doc index 11680
+==============================================================================
+ = = = Current squad = = = 
+
+==============================================================================
+[147] doc index 11760
+==============================================================================
+ Black Prince was laid down on 3 June 1903 at the Thames Ironworks and Shipbuilding Company 's shipyard at Blackwall , London . She was launched on 8 November 1904 and completed on 17 March 1906 . When completed , Black Prince served with the 2nd Squadron until 1907 , the 1st Cruiser Squadron from 1907 – 1908 , the 5th Cruiser Squadron ( as part of the Atlantic Fleet ) from 1908 – 1912 and the Third from 1912 – 1913 . 
+
+==============================================================================
+[148] doc index 11840
+==============================================================================
+ Following his election , O 'Malley 's first personnel decision was to retain the director of the city 's economic development agency . O 'Malley had his transition team , and had them compile policy drafts by mid @-@ December , so they would be ready to compete for state funds when the Maryland State Legislature reconvened on January 12 , 2000 . He participated in the Newly Elected Mayors Program at the John F. Kennedy School of Government in mid @-@ November . By the beginning of December , he named five deputy mayors and filled most of his cabinet . He finalized his cabinet on December 7 , during his last session as a city councillor . He was sworn in as mayor later that day at the War Memorial Plaza , near Baltimore City Hall . 
+
+==============================================================================
+[149] doc index 11920
+==============================================================================
+ Hurricane Felicia originated from a tropical wave that moved off the west coast of Africa into the Atlantic Ocean on July 23 , 2009 . A weak system , the wave was barely identifiable as it tracked westward . By July 26 , the wave entered the Caribbean Sea before crossing Central America and entering the eastern Pacific basin on July 29 . The system remained ill @-@ defined until August 1 , at which time convection began to increase and the wave showed signs of organization . The storm gradually became better organized as it tracked generally towards the west . By August 3 , the system became increasingly organized and around 11 : 00 am PDT ( 1800 UTC ) , the National Hurricane Center ( NHC ) designated the system as Tropical Depression Eight @-@ E. Convective banding features and poleward outflow were being enhanced by the nearby Tropical Storm Enrique . The main steering component of the depression was an upper @-@ level low located to the north , causing the depression to track generally west before turning northwest after the low weakened . 
+
+==============================================================================
+[150] doc index 12000
+==============================================================================
+ = Chasing Vermeer = 
+
+==============================================================================
+[151] doc index 12080
+==============================================================================
+ Yoko Shimomura ( 下村 陽子 , Shimomura Yōko , born October 19 , 1967 ) is a Japanese video game composer and pianist . Shimomura has worked in the video game industry ever since graduating from the Osaka College of Music in 1988 . From then until 1993 , she worked for Capcom , where she composed wholly or in part the scores for 16 games , including Final Fight and Street Fighter II : The World Warrior . 
+
+==============================================================================
+[152] doc index 12160
+==============================================================================
+ = = Increase in popularity in the 21st century = = 
+
+==============================================================================
+[153] doc index 12240
+==============================================================================
+ = = = 1884 : six @-@ year @-@ old season = = = 
+
+==============================================================================
+[154] doc index 12320
+==============================================================================
+ = = Coaching career = = 
+
+==============================================================================
+[155] doc index 12400
+==============================================================================
+ Whereas the xenon fluorides are well @-@ characterized , the other halides are not known , the only exception being the dichloride , XeCl2 . Xenon dichloride is reported to be an endothermic , colorless , crystalline compound that decomposes into the elements at 80 ° C , formed by the high @-@ frequency irradiation of a mixture of xenon , fluorine , and silicon or carbon tetrachloride . However , doubt has been raised as to whether XeCl 
+
+==============================================================================
+[156] doc index 12480
+==============================================================================
+ 4 , at − 100 ° C. 
+
+==============================================================================
+[157] doc index 12560
+==============================================================================
+ By early 1945 , a group of Army officers called the GOU for " Grupo de Oficiales Unidos " ( United Officers Group ) , nicknamed " The Colonels " , had gained considerable influence within the Argentine government . President Pedro Pablo Ramírez became wary of Juan Perón 's growing power within the government , but was unable to curb that power . On 24 February 1944 , Ramírez signed his own resignation paper , which Fraser and Navarro claim was drafted by Juan Perón himself . Edelmiro Julián Farrell , a friend of Juan Perón , became President . Juan Perón returned to his job as Labor Minister . Fraser and Navarro claim that , by this point , Perón was the most powerful man in the Argentine government . On 9 October 1945 Juan Perón was arrested by his opponents within the government who feared that due to the strong support of the descamisados , the workers and the poor of the nation , Perón 's popularity might eclipse that of the sitting president . 
+
+==============================================================================
+[158] doc index 12640
+==============================================================================
+ She was not a fascist — ignorant , perhaps , of what that ideology meant . And she was not greedy . Though she liked jewelry , furs and Dior dresses , she could own as many as she desired without the need to rob others .... In 1964 Jorge Luis Borges stated that ' the mother of that woman [ Evita ] ' was ' the madam of a whorehouse in Junín . ' He repeated the calumny so often that some still believe it or , more commonly , think Evita herself , whose lack of sex appeal is mentioned by all who knew her , apprenticed in that imaginary brothel . Around 1955 the pamphleteer Silvano Santander employed the same strategy to concoct letters in which Evita figures as an accomplice of the Nazis . It is true that ( Juan ) Perón facilitated the entrance of Nazi criminals to Argentina in 1947 and 1948 , thereby hoping to acquire advanced technology developed by the Germans during the war . But Evita played no part . 
+
+==============================================================================
+[159] doc index 12720
+==============================================================================
+ John landed at Acre on 13 September 1210 ; the following day , Patriarch of Jerusalem Albert of Vercelli married him to Queen Maria . John and Maria were crowned in Tyre on 3 October . The truce concluded by Amalric II , King of Jerusalem and the Ayyubid sultan Al @-@ Adil I had ended by John 's arrival . Although Al @-@ Adil was willing to renew it , Jerusalemite lords did not want to sign a new treaty without John 's consent . During John and Maria 's coronation , Al @-@ Adil 's son Al @-@ Mu 'azzam Isa pillaged the area around Acre but did not attack the city . After returning to Acre , John raided nearby Muslim settlements in retaliation . 
+
+==============================================================================
+[160] doc index 12800
+==============================================================================
+ = = = Fire ecology = = = 
+
+==============================================================================
+[161] doc index 12880
+==============================================================================
+ Kubica said that his poor start was due to wheelspin off the line , and the presence of oil on the track impeded the performance of his car , leading to Räikkönen 's pass : " But anyway I think it was a good result : third and fourth for the team and leading the Constructors ' Championship , so it was good weekend . " 
+
+==============================================================================
+[162] doc index 12960
+==============================================================================
+ The men who removed this rock were called " high scalers " . While suspended from the top of the canyon with ropes , the high @-@ scalers climbed down the canyon walls and removed the loose rock with jackhammers and dynamite . Falling objects were the most common cause of death on the dam site ; the high scalers ' work thus helped ensure worker safety . One high scaler was able to save life in a more direct manner : when a government inspector lost his grip on a safety line and began tumbling down a slope towards almost certain death , a high scaler was able to intercept him and pull him into the air . The construction site had , even then , become a magnet for tourists ; the high scalers were prime attractions and showed off for the watchers . The high scalers received considerable media attention , with one worker dubbed the " Human Pendulum " for swinging co @-@ workers ( and , at other times , cases of dynamite ) across the canyon . To protect themselves against falling objects , some high scalers took cloth hats and dipped them in tar , allowing them to harden . When workers wearing such headgear were struck hard enough to inflict broken jaws , they sustained no skull damage , Six Companies ordered thousands of what initially were called " hard boiled hats " ( later " hard hats " ) and strongly encouraged their use . 
+
+==============================================================================
+[163] doc index 13040
+==============================================================================
+ Soon after this , two sticks from 7 Independent Company were despatched to Marymount , led by a deputy intelligence officer who began sending them out on more regular night patrols . The following months were a disaster for the locally based Rhodesian forces ; first one stick fired on another , causing an injury , then a BSAP Land Rover hit a mine , killing two members of the French company . A further Frenchman died in an ambush by insurgents before another friendly fire incident on 19 April 1978 resulted in a fatality . On several occasions during this bush trip the area was " frozen " ; regular army units were confined to their camps while the Selous Scouts operated against the guerrillas . With morale amongst the Frenchmen plummeting , bringing their unit close to collapse , its officers at Rusambo frantically worked to keep it together . The company did not last much longer once back in Salisbury for R & R. Soon after three of its troopers were placed in detention at Llewellin Barracks , the unit was formally dissolved in May 1978 . The only personnel retained by the Army were the interpreters , who were returned to their former units . 
+
+==============================================================================
+[164] doc index 13120
+==============================================================================
+ After the success of Little Girl Blue , Simone signed a contract with Colpix Records and recorded a multitude of studio and live albums . Colpix relinquished all creative control to her , including the choice of material that would be recorded , in exchange for her signing the contract with them . After the release of her live album Nina Simone at Town Hall , Simone became a favorite performer in Greenwich Village . By this time , Simone performed pop music only to make money to continue her classical music studies and was indifferent about having a recording contract . She kept this attitude toward the record industry for most of her career . 
+
+==============================================================================
+[165] doc index 13200
+==============================================================================
+ Ingres ' portrait of Bertin was a critical and popular success , but the sitter was a private person . Although his family worried about caricature and disapproved , it became widely known and sealed the artist 's reputation . It was praised at the Paris Salon of 1833 , and has been influential to both academic painters such as Léon Bonnat and later modernists including Pablo Picasso and Félix Vallotton . Today art critics regard it as Ingres ' finest male portrait . It has been on permanent display at the Musée du Louvre since 1897 . 
+
+==============================================================================
+[166] doc index 13280
+==============================================================================
+ = = Design = = 
+
+==============================================================================
+[167] doc index 13360
+==============================================================================
+ = = = Casting = = = 
+
+==============================================================================
+[168] doc index 13440
+==============================================================================
+ Various segments of maps are scattered around the galleon , which will form a complete view of the game 's overworld once all the segments are picked up . Other scattered items in the game include keys for locked doors , gunpowder to fire cannons and pieces of jewellery , the latter having no additional use other than adding to the player 's score . 
+
+==============================================================================
+[169] doc index 13520
+==============================================================================
+ = = = Modern Croatia = = = 
+
+==============================================================================
+[170] doc index 13600
+==============================================================================
+ = Brandon Minor = 
+
+==============================================================================
+[171] doc index 13680
+==============================================================================
+ Following Olivier 's success in Shakespearean stage productions , he made his first foray into Shakespeare on film in 1936 , as Orlando in As You Like It , directed by Paul Czinner , " a charming if lightweight production " , according to Michael Brooke of the British Film Institute 's ( BFI 's ) Screenonline . The following year Olivier appeared alongside Vivien Leigh in the historical drama Fire Over England . He had first met Leigh briefly at the Savoy Grill and then again when she visited him during the run of Romeo and Juliet , probably early in 1936 , and the two had begun an affair sometime that year . Of the relationship , Olivier later said that " I couldn 't help myself with Vivien . No man could . I hated myself for cheating on Jill , but then I had cheated before , but this was something different . This wasn 't just out of lust . This was love that I really didn 't ask for but was drawn into . " While his relationship with Leigh continued he conducted an affair with the actress Ann Todd , and possibly had a homosexual fling with the actor Henry Ainley , according to the biographer Michael Munn . 
+
+==============================================================================
+[172] doc index 13760
+==============================================================================
+ " Freakum Dress " was conceived at Sony Music Studios , in New York City , when Beyoncé enlisted Harris to co @-@ produce for her album B 'Day ( 2006 ) . She and Harrison had previously collaborated on her 2003 single " Crazy in Love " . She arranged for Harrison , Sean Garrett and Rodney Jerkins to be given individual rooms at the studio . In this way , Beyoncé fostered " healthy competition " between the producers by going into each of their rooms and commenting on the " great beats " the others were creating . Roger Friedman of Fox News Channel noted that " Freakum Dress " and " Suga Mama " ( 2006 ) , Harrison 's other contribution to B 'Day " fall short of originality but mimic the Chi Lites [ sic ] percussion section [ of " Crazy in Love " ] yet again " , adding , " Harrison is like the Indiana Jones of soul , constantly pulling out forgotten gems of the past for sampling [ ... ] You can 't help but think : Thank God someone wrote music in the past that can be repurposed now . " Harrison wrote " Freakum dress to demonstrate how a sassy sartorial item that can help recharge to a relationship " , with Beyoncé and Makeba Riddick also contributing In an interview with USA Today , Beyoncé talked about the content " Freakum Dress " , stating that an outfit which reminds of the best moments in a couple 's life , is a necessity for every woman 's wardrobe . 
+
+==============================================================================
+[173] doc index 13840
+==============================================================================
+ The O 'Brien ships were also equipped with four twin 21 @-@ inch ( 533 mm ) torpedo tubes , for a total load of eight Mark 8 torpedoes . Although the General Board had called for two anti @-@ aircraft guns for the O 'Brien class , they were not originally outfitted with the weapons ; the later Sampson class was the first American destroyer class so armed . Likewise , there is no record of any of the O 'Brien ships being outfitted with mine @-@ laying apparatus . During World War I , most American destroyers were used in anti @-@ submarine warfare roles , and were equipped with depth charges and delivery systems , such as Y @-@ guns and depth charge racks . O 'Brien @-@ class ships were equipped with depth charges during the war , but no specific mentions of the types of depth charges used or delivery system are recorded in secondary sources . 
+
+==============================================================================
+[174] doc index 13920
+==============================================================================
+ Burns are caused by a variety of external sources classified as thermal ( heat @-@ related ) , chemical , electrical , and radiation . In the United States , the most common causes of burns are : fire or flame ( 44 % ) , scalds ( 33 % ) , hot objects ( 9 % ) , electricity ( 4 % ) , and chemicals ( 3 % ) . Most ( 69 % ) burn injuries occur at home or at work ( 9 % ) , and most are accidental , with 2 % due to assault by another , and 1 @-@ 2 % resulting from a suicide attempt . These sources can cause inhalation injury to the airway and / or lungs , occurring in about 6 % . 
+
+==============================================================================
+[175] doc index 14000
+==============================================================================
+ = = = Gallipoli = = = 
+
+==============================================================================
+[176] doc index 14080
+==============================================================================
+ Following Alice in Chains ' extensive 1993 world tour , Staley said the band " just wanted to go into the studio for a few days with our acoustic guitars and see what happened " . " We never really planned on the music we made at that time to be released . But the record label heard it and they really liked it . For us , it was just the experience of four guys getting together in the studio and making some music . " 
+
+==============================================================================
+[177] doc index 14160
+==============================================================================
+ Boise State 's first play after the post @-@ touchdown kickoff was intercepted by Pirates ' defender Travis Williams . Despite the turnover , East Carolina was unable to attain a first down , and went three @-@ and @-@ out before punting . On Boise 's second play of the new drive following the punt , the team earned its first first down of the game . The Broncos continued the drive by going 69 yards in eight plays , culminating in a touchdown . The series included five complete passes and two rushes . With the score , The Broncos had closed the gap to ten points : 24 – 14 East Carolina . 
+
+==============================================================================
+[178] doc index 14240
+==============================================================================
+ The Vaishnava movement in the Kannada @-@ speaking regions found momentum after the arrival of the philosopher Ramanujacharya ( 1017 – 1137 ) . Fleeing possible persecution from the Chola King ( who was a Shaiva ) , Ramanujacharya sought refuge initially in Tondanur and later moved to Melkote . But this event had no impact on Vaishnava literature in Hoysala lands at that time . However , the teachings of Madhvacharya ( 1238 – 1317 ) , propounder of the Dvaita philosophy , did have a direct impact on Vaishnava literature , in both the Sanskrit and Kannada languages . This body of writings is known as haridasa sahitya ( haridasa literature ) . 
+
+==============================================================================
+[179] doc index 14320
+==============================================================================
+ Principal photography began in August 2011 in Louisiana . On November 22 , 2011 , a crew member died in an accident at a New Orleans warehouse that was serving as a soundstage for the production . The incident happened while crew members were changing out a set . The battle on the Himalayas was shot in a New Orleans warehouse previously used to build NASA rockets , that had been fitted with a green screen wall at a very steep angle with a lot of rigging above to swing the stunt people through . 
+
+==============================================================================
+[180] doc index 14400
+==============================================================================
+ Southern South American cougar ( P. c. puma ) Molina , 1782 : 
+
+==============================================================================
+[181] doc index 14480
+==============================================================================
+ The entirety of modern @-@ day NY 164 was originally designated as NY 312 in the 1930 renumbering of state highways in New York . When the NY 312 designation was shifted south to its current location in the town of Southeast c . 1937 , its former routing in Patterson became part of an extended NY 216 , which connected with its current routing by way of modern NY 311 , NY 292 and NY 55 . NY 216 was truncated to its current length on January 1 , 1970 . The portion of its former alignment between NY 311 and NY 22 was then redesignated as NY 164 . 
+
+==============================================================================
+[182] doc index 14560
+==============================================================================
+ In 2006 , 2 @.@ 9 % of the Jews in the city were Haredi , compared to 7 @.@ 5 % on a national scale . However , the Haredi community in Haifa is growing fast due to a high fertility rate . 66 @.@ 6 % were secular , compared to a national average of 43 @.@ 7 % . A significant portion of the immigrants from the former Soviet Union either lack official religious @-@ ethnic classification or are Non @-@ Jews as they are from mixed @-@ marriage families of some Jewish origin . There is also a Scandinavian Seamen Protestant church , established by Norwegian Righteous Among the Nations pastor Per Faye @-@ Hansen . 
+
+==============================================================================
+[183] doc index 14640
+==============================================================================
+ = = Twin towns - sister cities = = 
+
+==============================================================================
+[184] doc index 14720
+==============================================================================
+ = = Career statistics = = 
+
+==============================================================================
+[185] doc index 14800
+==============================================================================
+ Tie @-@ ins to other video games and media have also been added to Dota 2 since release , including custom Half @-@ Life 2 , Bastion , Portal , Trine , The Stanley Parable , Rick and Morty , and Fallout 4 announcer packs , which replace the game 's default announcer with themed ones based on those series . To coincide with the Windows release of Final Fantasy Type @-@ 0 HD in August 2015 , a bundle containing a custom loading screen , a Moogle ward , and a Chocobo courier was added the same month . In April 2016 , Valve announced a cross @-@ promotional workshop contest for Sega 's Total War : Warhammer . 
+
+==============================================================================
+[186] doc index 14880
+==============================================================================
+ Sire Records decided to opt for a promotional device in the United States that would involve MTV viewers to make their own videos for " True Blue " . In the fall of 1986 , MTV asked its viewers to submit their own videos . The contest was known as " Madonna 's ' Make My Video ' Contest " . The winner was awarded a trip to MTV 's New York studio where Madonna presented a $ 25 @,@ 000 check live on MTV . Thousands of viewers submitted their recorded tapes which were mainly made using home @-@ made video equipment and featured themselves or relatives as the actors . MTV publicist Peter Danielson said that many of the submissions featured teenagers imitating Madonna . All the entries were shown in a continuous run on MTV as promised . The same song was played over and over for the whole day , but each time with a different video made by the finalists . Author Lisa A. Lewis said that this event emphasized the effect Madonna had on different kind of audiences due to the popularity and response to the contest . MTV selected ten finalists based mainly on a standard of popularity rather than slickness of production or concept creativity . 
+
+==============================================================================
+[187] doc index 14960
+==============================================================================
+ Jonathan Holmes , the presenter of the Australian watchdog program Media Watch , reported on two cases of media censorship of the protests . News.com.au pixelated a poster carried by a protester which was revealed , through a Today Tonight segment , to have displayed the word " CULT " . The Advertiser erased Tom Cruise 's name from a protest placard , rendering the placard 's message meaningless , without informing its readers . The Advertiser 's editor , Melvin Mansell , stated that the alteration had " slipped by " and that he was opposed to the publication of doctored photographs . 
+
+==============================================================================
+[188] doc index 15040
+==============================================================================
+ In 1880 only a quarter mile of Omaha 's estimated 118 miles ( 190 km ) of streets were paved . In 1883 Andrew Rosewater , brother of newspaper owner Edward Rosewater , became city engineer and began an ambitious project to modernize city streets . By 1886 the city had 44 miles ( 71 km ) of paved streets , including asphaltum , Colorado sandstone , Sioux Falls granite and wooden blocks . 
+
+==============================================================================
+[189] doc index 15120
+==============================================================================
+ In 2004 , R & B singer Brandy , together with producer Timbaland , sampled " Clocks " for her song " Should I Go " on her fourth studio album Afrodisiac . 
+
+==============================================================================
+[190] doc index 15200
+==============================================================================
+ = = Route description = = 
+
+==============================================================================
+[191] doc index 15280
+==============================================================================
+ The reforms of Djedkare Isesi played an important role in flourishing of the arts during the later Old Kingdom , as artisans and craftsmen could now find many wealthy patrons beyond the king . This created a surge in the number of commissions leading to a general improvement of the artistic works . This also provided the artisans with a new wealth , which they used to build their own large funerary complexes . 
+
+==============================================================================
+[192] doc index 15360
+==============================================================================
+ Berg is located in the borough of Nordre Aker , northeast of the residential area Ullevål Hageby , northwest of Voldsløkka , west of Tåsen , south of Nordberg and east of Sogn . The area Berg is named after an old farm from 1264 with the same name . The street John Colletts allé , starting from John Colletts plass in Ullevål Hageby , ends at Berg station . Kaj Munks vei , as part of the Norwegian National Road 150 , runs parallel with the line from Ullevål stadion via Berg to Tåsen , and continues thereafter towards Nydalen . There are many Swiss chalet and functionalist style houses in the residential area around the station . Berg Upper Secondary School is located 100 metres ( 330 ft ) from the station . 
+
+==============================================================================
+[193] doc index 15440
+==============================================================================
+ " Insecure " ( ふあん , Fuan ) : A girl has a dream about her boyfriend ending their relationship , and she is worried that it is a premonition . 
+
+==============================================================================
+[194] doc index 15520
+==============================================================================
+ = = = Georgia State = = = 
+
+==============================================================================
+[195] doc index 15600
+==============================================================================
+ = = Personal life and illness = = 
+
+==============================================================================
+[196] doc index 15680
+==============================================================================
+ Cinta Pertama ( First Love ; 1973 ) ( awarded Citra FFI 1974 , Surabaya ) 
+
+==============================================================================
+[197] doc index 15760
+==============================================================================
+ Hydnellum peckii 's cells ( the hyphae ) also present various characters useful for its characterization . The hyphae that form the cap are hyaline ( translucent ) , smooth , thin @-@ walled , and 3 – 4 µm thick . They collapse when dry , but may be readily revived with a weak ( 2 % ) solution of potassium hydroxide . Those in the cap form an intricate tangle with a tendency to run longitudinally . They are divided into cellular compartments ( septa ) and have clamp connections — short branches connecting one cell to the previous cell to allow passage of the products of nuclear division . The basidia , the spore @-@ bearing cells in the hymenium , are club @-@ shaped , four @-@ spored , and measure 35 – 40 by 4 @.@ 7 – 6 µm . 
+
+==============================================================================
+[198] doc index 15840
+==============================================================================
+ Straight jacket sitout rear mat slam 
+
+==============================================================================
+[199] doc index 15920
+==============================================================================
+ The overlap between NY 13 and NY 38 ends at the northern village line . At this point , NY 13 continues north while NY 38 forks to the west , running along the village limits on Freeville Road for about 1 mile ( 1 @.@ 6 km ) through an area with only a handful of homes . While doing so , the route passes to the south of the Dryden Middle and High School complex . NY 38 heads onward through an open , undeveloped area , curving to the northwest and eventually to the north as it approaches the village of Freeville , where it serves the William George Agency for Children 's Services at the southern village line . It remains on Freeville Road until Railroad Street , where it turns west and proceeds into the densely populated village center . Here , it intersects the eastern terminus of NY 366 at a junction situated adjacent to Fall Creek . 
+
+==============================================================================
+[200] doc index 16000
+==============================================================================
+ The puzzle was simplified in The Shadow of the Templars ' 2009 director 's cut by , according to Cecil , adding a more logical solution . This version of the game includes a diary , in which the character takes notes ; After completing the goat puzzle , George 's diary reads : " So the ' ghost of Lochmarne ' is no more than a fierce Billy goat . For a moment I thought it was going to be incredibly awkward to get past , but in the end it was surprisingly simple . Who would have known ? " , as a reference to the original puzzle 's reputation . An easter egg involving a talking goat was included in The Shadow of the Templars ' sequel , Broken Sword II : The Smoking Mirror ( 1997 ) . A goat puzzle was featured in Broken Sword 5 : The Serpent 's Curse , in the beginning and ending of 2014 second and final episode of the title , as part of the achieved $ 800 @,@ 000 Kickstarter " stretch goal " . 
+
+==============================================================================
+[201] doc index 16080
+==============================================================================
+ The Christening Bells Project at Canadian Forces Base Esquimalt Naval and Military Museum includes information about the baptism of babies in the ship 's bell . The bell is currently held by the Royal Canadian Legion , Lantzville , British Columbia . 
+
+==============================================================================
+[202] doc index 16160
+==============================================================================
+ Logic was introduced into AI research as early as 1958 , by John McCarthy in his Advice Taker proposal . In 1963 , J. Alan Robinson had discovered a simple method to implement deduction on computers , the resolution and unification algorithm . However , straightforward implementations , like those attempted by McCarthy and his students in the late 60s , were especially intractable : the programs required astronomical numbers of steps to prove simple theorems . A more fruitful approach to logic was developed in the 1970s by Robert Kowalski at the University of Edinburgh , and soon this led to the collaboration with French researchers Alain Colmerauer and Philippe Roussel who created the successful logic programming language Prolog . Prolog uses a subset of logic ( Horn clauses , closely related to " rules " and " production rules " ) that permit tractable computation . Rules would continue to be influential , providing a foundation for Edward Feigenbaum 's expert systems and the continuing work by Allen Newell and Herbert A. Simon that would lead to Soar and their unified theories of cognition . 
+
+==============================================================================
+[203] doc index 16240
+==============================================================================
+ The Languedoc @-@ Roussillon area is home to numerous grape varieties , including many international varieties like Merlot , Cabernet Sauvignon , Sauvignon blanc , and Chardonnay . The traditional Rhône grapes of Mourvedre , Grenache , Syrah , and Viognier are also prominent . 
+
+==============================================================================
+[204] doc index 16320
+==============================================================================
+ Raghuveer discovers that Harsha is the reincarnation of the warrior . He murders Indu 's father and frames Harsha , causing Indu to hate Harsha . As Raghuveer and Indu leave in a helicopter , Harsha tries to catch them but fails ; falling into a lake , he faces a near @-@ death experience and learns about his past life in 1609 . In that year , Emperor Sher Khan is preparing to invade the kingdom of Udayghar when he hears of the brave warrior Kala Bhairava ( Harsha ) , commander of the Udayghad army . King Vikram Singh 's daughter , Mithravindha Devi ( Indu ) , loves Bhairava , but he holds himself back . Her cousin , Ranadev Billa ( Raghuveer ) , lusts after Mithra and plans a competition between himself and Bhairava ; the winner will marry her and the loser will be banished from Udayghad . Bhairava 's victory leads to Ranadev 's banishment . Vikram Singh , however , secretly requests that Bhairava not marry his daughter , because Bhairava has a high chance of dying in battle , and he does not wish to see Mithra widowed . Though shocked , Bhirava concedes to the king 's request and publicly declines to marry Mithra , leaving her distraught . 
+
+==============================================================================
+[205] doc index 16400
+==============================================================================
+ = Hurricane Flossy ( 1956 ) = 
+
+==============================================================================
+[206] doc index 16480
+==============================================================================
+ The first indication that the situation had changed significantly was on 23 June , when a group of 200 Ustaše clashed with a group of rebels they estimated to number between 600 and 1 @,@ 000 . After an extended firefight near the village of Stepen , 5 km ( 3 @.@ 1 mi ) north of Korita , during which they suffered several casualties , the Ustaše also burned down four villages . They then entered two Muslim @-@ majority villages in the area and arrested 13 Serbs who had not been involved in the earlier fighting . The arrested Serbs were transported north to Avtovac and shot . That night , all adult Serbs above the age of 16 in Gacko , 4 @.@ 5 km ( 2 @.@ 8 mi ) northwest of Avtovac , were arrested , and 26 were immediately shot . The rest were transported 50 km ( 31 mi ) west to a camp in Nevesinje . Over the period 23 – 25 June , 150 Serbs from the village of Ravno , 30 km ( 19 mi ) southwest of Ljubinje , were arrested and killed at the gendarmerie post , and the remainder of the population fled to the hills . 
+
+==============================================================================
+[207] doc index 16560
+==============================================================================
+ " Odyssey # 5 " – 1 : 44 
+
+==============================================================================
+[208] doc index 16640
+==============================================================================
+ In the latter half of the eighteenth century , changing attitudes to such public displays prompted Sir Benjamin Hammett MP to denounce the practice in Parliament . His bill , by no means the first such attempt to end the public burning of women , led to the Treason Act 1790 , which abolished the sentence . 
+
+==============================================================================
+[209] doc index 16720
+==============================================================================
+ Reviewer Alan Sepinwall also had mixed comments , comparing the episode to House and stating , " And yet as much as Veronica was annoying me , as much as I wanted to yell at her for automatically jumping to conclusions with Weevil ( more on that in a minute ) , this was maybe my favorite episode of the season . [ … ] Hell , they even had a cliffhanger ending to the mystery arc for the first time in forever . I dug it . " Price Peterson of TV.com gave a mostly negative review , writing , " This episode was not the best ! Not terrible by any means , but it felt lacking in certain ways , particularly when it came to the total lack of Piz and Dick . Where were they ? Also this episode made it clear that Logan didn 't have all that much to do on the show anymore . " 
+
+==============================================================================
+[210] doc index 16800
+==============================================================================
+ = = = = 2014 = = = = 
+
+==============================================================================
+[211] doc index 16880
+==============================================================================
+ There is store of land fowle both small and great , plenty of Doves , great Parrats , and such like ; and a great fowle of the bignesse of a Turkie , very fat , and so short winged , that they cannot fly , being white , and in a manner tame : and so be all other fowles , as having not been troubled nor feared with shot . Our men did beat them down with sticks and stones . Ten men may take fowle enough to serve fortie men a day . 
+
+==============================================================================
+[212] doc index 16960
+==============================================================================
+ Tourism to the bay is encouraged by the area 's climate , fishing and birding opportunities as well as sites in Corpus Christi including Corpus Christi beach , Texas State Aquarium , USS Lexington Museum , the bayfront marina , and the Corpus Christi Museum of Science and History . The bay was also the site of the 2008 U.S. Wind and Water Open , as well as the Texas International Boat Show in 2008 , 2009 and 2010 . 
+
+==============================================================================
+[213] doc index 17040
+==============================================================================
+ An area of disturbed weather , possibly related to a tropical wave , organized into Tropical Depression Twenty Four @-@ E on October 21 . It strengthened into Tropical Storm Vance early on October 23 and then into a hurricane two days later . Vance moved parallel to the west coast of Mexico and approached the southern tip of the Baja California Peninsula . Before it could strike land , a high @-@ pressure area blocked Vance 's path and forced the storm to transcribe a small clockwise loop over a two @-@ day period . During the loop , Vance encountered wind shear and cool waters stirred up by Trudy as well as earlier in its duration . Vance weakened to a tropical storm on October 27 and a depression on October 30 . The cyclone dissipated late on October 31 . 
+
+==============================================================================
+[214] doc index 17120
+==============================================================================
+ Combined ( or multi @-@ discipline ) events are competitions in which athletes participate in a number of track and field events , earning points for their performance in each event , which adds to a total points score . Outdoors , the most common combined events are the men 's decathlon ( ten events ) and the women 's heptathlon ( seven events ) . Due to stadium limitations , indoor combined events competition have a reduced number of events , resulting in the men 's heptathlon and the women 's pentathlon . Athletes are allocated points based on an international @-@ standard points scoring system , such as the decathlon scoring table . 
+
+==============================================================================
+[215] doc index 17200
+==============================================================================
+ The complete version of Mrs Beeton 's Book of Household Management , consisting of the 24 collected monthly instalments , was published on 1 October 1861 ; it became one of the major publishing events of the nineteenth century . Isabella included an extensive 26 @-@ page " Analytical Index " in the book . Although not an innovation — it had been used in The Family Friend magazine since 1855 — Hughes considers the index in the Book of Household Management to be " fabulously detailed and exhaustively cross @-@ referenced " . Of the 1 @,@ 112 pages , over 900 contained recipes . The remainder provided advice on fashion , child care , animal husbandry , poisons , the management of servants , science , religion , first aid and the importance in the use of local and seasonal produce . In its first year of publication , the book sold 60 @,@ 000 copies . It reflected Victorian values , particularly hard work , thrift and cleanliness . Christopher Clausen , in his study of the British middle classes , sees that Isabella " reflected better than anyone else , and for a larger audience , the optimistic message that mid @-@ Victorian England was filled with opportunities for those who were willing to learn how to take advantage of them " . The food writer Annette Hope thinks that " one can understand its success . If ... young ladies knew nothing of domestic arrangements , no better book than this could have been devised for them . " 
+
+==============================================================================
+[216] doc index 17280
+==============================================================================
+ When the English took direct control of the Middle Colonies around 1664 , many Quakers from Rhode Island had already been pushed into the region by Puritans , while Episcopalian businessmen settled in Philadelphia and New York City . 
+
+==============================================================================
+[217] doc index 17360
+==============================================================================
+ Edward Grant Barrow ( May 10 , 1868 – December 15 , 1953 ) was an American manager and front office executive in Major League Baseball . He served as the field manager of the Detroit Tigers and Boston Red Sox . He served as business manager ( de facto general manager ) of the New York Yankees from 1921 to 1939 and as team president from 1939 to 1945 , and is credited with building the Yankee dynasty . Barrow was elected to the Baseball Hall of Fame in 1953 . 
+
+==============================================================================
+[218] doc index 17440
+==============================================================================
+ Bradford City Association Football Club — also known informally as Bradford City — are an English football club founded in Bradford in 1903 to introduce the sport to the West Riding of Yorkshire , which until then had been almost entirely inclined towards rugby league . Before they had even played their first game , City were elected to the Football League to replace Doncaster Rovers in Division Two , and took over the Valley Parade stadium , which has been their permanent home ground ever since . The club won the Division Two title in 1908 and the FA Cup in 1911 , both under the management of Peter O 'Rourke , before they were relegated from Division One in 1921 – 22 . 
+
+==============================================================================
+[219] doc index 17520
+==============================================================================
+ = Old Pine Church = 
+
+==============================================================================
+[220] doc index 17600
+==============================================================================
+ In 1817 Major Stephen H. Long of the U.S. Army Corps of Engineers led a waterborne expedition from Prairie du Chien to reach Saint Anthony Falls . He documented much of the terrain today occupied by Minneapolis and Saint Paul as well as the Native American villages that existed there at the time . 
+
+==============================================================================
+[221] doc index 17680
+==============================================================================
+ = = Biography = = 
+
+==============================================================================
+[222] doc index 17760
+==============================================================================
+ One belief is that when a kitsune changes shape , its hoshi no tama holds a portion of its magical power . Another tradition is that the pearl represents the kitsune 's soul ; the kitsune will die if separated from it for long . Those who obtain the ball may be able to extract a promise from the kitsune to help them in exchange for its return . For example , a 12th @-@ century tale describes a man using a fox 's hoshi no tama to secure a favor : 
+
+==============================================================================
+[223] doc index 17840
+==============================================================================
+ The female is easily distinguished from the male : she has a more narrow and less domed head , her beak is narrower and proportionally longer , her cere and nostrils smaller , her legs and feet more slender and pinkish grey , and her tail proportionally longer . While her plumage colour is not very different from that of the male , the toning is more subtle , with less yellow and mottling . She tends to resist more and be more aggressive than the male when handled . A nesting female also has a brood patch on the bare skin of the belly . 
+
+==============================================================================
+[224] doc index 17920
+==============================================================================
+ = = Programmes = = 
+
+==============================================================================
+[225] doc index 18000
+==============================================================================
+ It was also suggested that the Kir 'Shara itself was similar in context to the Nag Hammadi library , which was a collection of thirteen codices found in Nag Hammadi , Egypt , in 1945 that date back to between the 2nd to 5th centuries . Unlike those codices , the Vulcan High Council attempts to suppress the revelation of the Kir 'Shara in a similar manner to the Catholic Church 's suppression seen in other fictional works such as Dan Brown 's The Da Vinci Code or James Redfield 's The Celestine Prophecy . 
+
+==============================================================================
+[226] doc index 18080
+==============================================================================
+ Important polynomial time computational problems on DAGs include topological sorting ( finding a topological ordering ) , construction of the transitive closure and transitive reduction ( the largest and smallest DAGs with the same reachability relation , respectively ) , and the closure problem , in which the goal is to find a minimum @-@ weight subset of vertices with no edges connecting them to the rest of the graph . Transforming a directed graph with cycles into a DAG by deleting as few vertices or edges as possible ( the feedback vertex set and feedback edge set problem , respectively ) is NP @-@ hard , but any directed graph can be made into a DAG ( its condensation ) by contracting each strongly connected component into a single supervertex . The problems of finding shortest paths and longest paths can be solved on DAGs in linear time , in contrast to arbitrary graphs for which shortest path algorithms are slower and longest path problems are NP @-@ hard . 
+
+==============================================================================
+[227] doc index 18160
+==============================================================================
+ In 2004 , Oshii directed Ghost in the Shell 2 : Innocence , billed as a separate work and not a true sequel . In 2008 , Oshii released an updated version of the original film , Ghost in the Shell 2 @.@ 0 , that features new audio and updated 3D animation . A live @-@ action Hollywood Ghost in the Shell remake is scheduled for 2017 . 
+
+==============================================================================
+[228] doc index 18240
+==============================================================================
+ Fowler also scored braces against Aston Villa , Ipswich Town , Chelsea and Norwich City in the league that season . 
+
+==============================================================================
+[229] doc index 18320
+==============================================================================
+ On 2 September 2005 , Fowler released a book called Fowler : My Autobiography , about his time as a footballer and the issues surrounding him . Since his transfer to Liverpool he has updated it and included a section about his return to Anfield . Excerpts published in newspapers included criticism of the England management . 
+
+==============================================================================
+[230] doc index 18400
+==============================================================================
+ Vanish , ye phantoms , from my idle spright , 
+
+==============================================================================
+[231] doc index 18480
+==============================================================================
+ In his career , Goffman worked at the : 
+
+==============================================================================
+[232] doc index 18560
+==============================================================================
+ Benjamin E. Zeller , an academic who studies new religions , notes that Applewhite and Nettles ' teachings focused on salvation through individual growth and sees this as similar to currents in the era 's New Age movement . Likewise , the importance of personal choice was also emphasized . Applewhite and Nettles denied connection with the New Age movement , viewing it as a human creation . Janja Lalich , a sociologist , who studies cults , attributes their recruitment success to their eclectic mix of beliefs and the way that they deviate from typical New Age teachings : discussing literal spaceships while retaining familiar language . Most of their disciples were young and interested in occultism or otherwise lived outside of mainstream society . They came from a variety of religious backgrounds , including Eastern religions and Scientology . Most were well versed in New Age teachings , allowing Applewhite and Nettles to convert them easily . Applewhite thought that his followers would reach a higher level of being , changing like a caterpillar becoming a butterfly ; this example was used in almost all of their early literature . Applewhite contended that this would be a " biological change into a different species , casting his teachings as scientific truth in line with secular naturalism . " He emphasized to his early followers that he was not speaking metaphorically , often using the words " biology " and " chemistry " in his statements . By the mid @-@ 1970s , he attempted to avoid the use of the term " religion " , seeing it as inferior to science . Although he dismissed religion as unscientific , he sometimes emphasized the need for faith in the aliens ' abilities to transform them . 
+
+==============================================================================
+[233] doc index 18640
+==============================================================================
+ Unlike many games , where different songs have different themes for each character or area , Wintory chose to base all of the pieces on one theme which stood for the player and their journey , with cello solos especially representing the player . Wintory describes the music as " like a big cello concerto where you are the soloist and all the rest of the instruments represent the world around you " , though he describes it as not necessarily orchestral due to the inclusion of electronic aspects . The cello begins the game as " immersed in a sea of electronic sound " , before first emerging on its own and then merging into a full orchestra , mirroring the player 's journey to the mountain . While the game 's art style is based on several different cultures , Wintory tried to remove any overt cultural influences from the music to make it " as universal and culture @-@ less as possible " . Tina Guo features as the cellist for the soundtrack . She is a close friend of Wintory and has since performed " Woven Variations " with him , an eight @-@ minute orchestral variation on the Journey soundtrack . All of the non @-@ electronic instruments in the soundtrack were recorded with a live orchestra . 
+
+==============================================================================
+[234] doc index 18720
+==============================================================================
+ 73rd Field Company , RE 
+
+==============================================================================
+[235] doc index 18800
+==============================================================================
+ = = Lyrics = = 
+
+==============================================================================
+[236] doc index 18880
+==============================================================================
+ Hannah de Rothschild was born in 1851 into a world of great wealth and luxury . She was the granddaughter of Baron Nathan Mayer Rothschild , who had founded N M Rothschild & Sons , the English branch of the Rothschilds ' banking empire . Niall Ferguson states in his History of the House of Rothschild that by the mid @-@ 19th century the Rothschilds regarded themselves as the nearest thing the Jews of Europe had to a royal family , and the equals of royalty . Whether or not this was strictly true , the many Rothschild homes and their art collections , in England , Austria , France and Germany , certainly rivalled those of the crowned heads of Europe . 
+
+==============================================================================
+[237] doc index 18960
+==============================================================================
+ Per the regulations for the 2016 season , two 90 @-@ minute practice sessions were held on Friday and another 60 @-@ minute session was held before qualifying on Saturday . The Ferrari drivers , Sebastian Vettel and Kimi Räikkönen , set the pace in the first session , both on the soft tyre compound . The Mercedes drivers Rosberg and Hamilton followed , albeit on the medium compound , recording more timed laps than their rivals . Both Red Bull cars followed in fifth and sixth , with Daniel Ricciardo faster than new teammate Max Verstappen . Valtteri Bottas was seventh for Williams , two places ahead of teammate Felipe Massa , who at one point spun out at turn five . Upon his return to Toro Rosso , Daniil Kvyat was unable to match the pace of his teammate Carlos Sainz Jr . , ending up half a second behind him . Esteban Ocon made his first free practice appearance of the season for Renault , replacing Jolyon Palmer , but was unable to set a timed lap . He suffered a tyre failure , caused by debris on the track . Force India 's Sergio Pérez managed only nine laps as he spent much of the session in the pit lane after smoke emerged from the rear of his car . 
+
+==============================================================================
+[238] doc index 19040
+==============================================================================
+ = = = Pre @-@ Islamic Arabians = = = 
+
+==============================================================================
+[239] doc index 19120
+==============================================================================
+ A live performance of " Moment of Surrender " taken from an 18 September 2010 concert in Paris appeared on the group 's 2010 live EP Wide Awake in Europe . 
+
+==============================================================================
+[240] doc index 19200
+==============================================================================
+ = = Development and release = = 
+
+==============================================================================
+[241] doc index 19280
+==============================================================================
+ Mole crickets have three life stages , eggs , nymphs and adults . Most of their life in these stages is spent underground but adults have wings and disperse in the breeding season . They vary in their diet ; some species are vegetarian , mainly feeding on roots , others are omnivores , including worms and grubs in their diet , while a few are largely predacious . Male mole crickets have an exceptionally loud song ; they sing from a sub @-@ surface burrow that opens out into the air in the shape of an exponential horn . The song is an almost pure tone , modulated into chirps . It is used to attract females , either for mating , or for indicating favourable habitats for them to lay their eggs . 
+
+==============================================================================
+[242] doc index 19360
+==============================================================================
+ Citizens in the south were opposed to a centralised government , and to the decrees of its rule , which resulted in rebellion . Prior to the revolution France had been divided into provinces with local governments . In 1790 the government , the National Constituent Assembly , reorganised France into administrative departments in order to rebalance the uneven distribution of French wealth , which had been subject to feudalism under the monarchical Ancien Régime . 
+
+==============================================================================
+[243] doc index 19440
+==============================================================================
+ = = = = Mongol – Song alliance = = = = 
+
+==============================================================================
+[244] doc index 19520
+==============================================================================
+ " Imagine " is a song written and performed by the English musician John Lennon . The best @-@ selling single of his solo career , its lyrics encourage the listener to imagine a world at peace without the barriers of borders or the divisions of religion and nationality , and to consider the possibility that the focus of humanity should be living a life unattached to material possessions . 
+
+==============================================================================
+[245] doc index 19600
+==============================================================================
+ Targeting the symbionts of Triatominae through paratransgenesis can be done . 
+
+==============================================================================
+[246] doc index 19680
+==============================================================================
+ The settlement appeared to be progressing so well that in January 1623 , Calvert obtained a concession from King James for the whole of Newfoundland , though the grant was soon reduced to cover only the southeastern Avalon peninsula , owing to competing claims from other English colonists . The final Charter constituted the province as a " county palatinate " , officially titled the " Province of Avalon " , under Calvert 's personal rule . 
+
+==============================================================================
+[247] doc index 19760
+==============================================================================
+ The C & SF constructed over 1 @,@ 000 miles ( 1 @,@ 600 km ) of canals , and hundreds of pumping stations and levees within three decades . It produced a film , Waters of Destiny , characterized by author Michael Grunwald as propaganda , that likened nature to a villainous , shrieking force of rage and declared the C & SF 's mission was to tame nature and make the Everglades useful . Everglades National Park management and Marjory Stoneman Douglas initially supported the C & SF , as it promised to maintain the Everglades and manage the water responsibly . However , an early report by the project reflected local attitudes about the Everglades as a priority to people in nearby developed areas : " The aesthetic appeal of the Park can never be as strong as the demands of home and livelihood . The manatee and the orchid mean something to people in an abstract way , but the former cannot line their purse , nor the latter fill their empty bellies . " 
+
+==============================================================================
+[248] doc index 19840
+==============================================================================
+ Kinescopes of DuMont Network programs , from the Internet Archive : The Adventures of Ellery Queen , Captain Video and His Video Rangers , Cavalcade of Stars , Life Is Worth Living , Miss U.S. Television 1950 Contest , The Morey Amsterdam Show , The Old American Barn Dance , Okay Mother , On Your Way , Public Prosecutor , Rocky King — Detective , School House , They Stand Accused and A DuMont Network identification 
+
+==============================================================================
+[249] doc index 19920
+==============================================================================
+ Waterfall Gully is situated at an average elevation of 234 m ( 768 ft ) above sea level , in an area of 6 @.@ 08 km2 ( 2 @.@ 35 sq mi ) . Its most notable geographical features are its gully and waterfall . Langman Reserve , a large local park , is 300 m ( 980 ft ) from the start of Waterfall Gully Road while much of the north @-@ eastern side of the gully is part of Cleland Conservation Park . Adjoining Waterfall Gully , 2 km ( 1 @.@ 2 mi ) away , is Chambers Gully , which used to function as a land @-@ fill , but has in the past decade been reclaimed as a park through volunteer work . It contains a number of old ruins , walking trails , and springs and is home to a significant number of native species . 
+

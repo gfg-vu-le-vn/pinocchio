@@ -1,0 +1,5 @@
+epoch=0 step=2094/6282 l2=0.1856 l1=5.2402 valid_accuracy=0.8119
+epoch=1 step=4188/6282 l2=0.0423 l1=4.1874 valid_accuracy=0.8131
+epoch=2 step=6282/6282 l2=0.0066 l1=4.9524 valid_accuracy=0.8119
+  valid_accuracy_official=0.8119 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.8119266055045872, 'metric_name': 'accuracy', 'epochs_run': 3, 'valid_metric_official': 0.8119266055045872}

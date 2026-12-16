@@ -1,0 +1,41 @@
+{
+  "task": "CBT-NE-valid",
+  "checkpoint": "checkpoints/llama_2L_dn100_best.pt",
+  "checkpoint_sha256": "d03fa04ac896a37fd8cc400202ca71617cff8289a3d68e199865958c55e262c2",
+  "tokenizer_sha256": "855ec41a9d90094ebb1189ee8082e915505cf2dfe0691a4f39da9c020f9476b2",
+  "prompt_format": "20 context sentences + query prefix | scored: candidate + query suffix",
+  "decoding": {
+    "method": "candidate scoring, no sampling",
+    "normalization": "total",
+    "detokenized_variant": true
+  },
+  "n_evaluated": 500,
+  "n_excluded": 0,
+  "exclusion_reasons": {},
+  "metric_implementation": "accuracy = argmax_c logP(c + rest_of_sentence | context) == answer; Wilson 95% interval",
+  "metrics": {
+    "NE_valid_raw": {
+      "accuracy": 0.596,
+      "correct": 298,
+      "n": 500,
+      "ci95": [
+        0.5524,
+        0.6381
+      ],
+      "random_baseline": 0.1,
+      "beats_random": true
+    },
+    "NE_valid_detok": {
+      "accuracy": 0.66,
+      "correct": 330,
+      "n": 500,
+      "ci95": [
+        0.6174,
+        0.7002
+      ],
+      "random_baseline": 0.1,
+      "beats_random": true
+    }
+  },
+  "generated_utc": "2026-09-27T03:30:24+00:00"
+}

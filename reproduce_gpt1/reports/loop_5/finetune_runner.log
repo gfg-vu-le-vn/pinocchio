@@ -1,0 +1,67 @@
+START phase_08_8/cola microbatch=16
+DONE phase_08_8/cola
+START phase_08_8/sst2 microbatch=16
+DONE phase_08_8/sst2
+START phase_08_8/rte microbatch=16
+DONE phase_08_8/rte
+START phase_08_8/qnli microbatch=16
+DONE phase_08_8/qnli
+START phase_08_8/mnli microbatch=16
+DONE phase_08_8/mnli
+START phase_08_8/mrpc microbatch=16
+DONE phase_08_8/mrpc
+START phase_08_8/qqp microbatch=8
+DONE phase_08_8/qqp
+START phase_08_8/stsb microbatch=16
+DONE phase_08_8/stsb
+START phase_08_9/cola microbatch=16
+DONE phase_08_9/cola
+START phase_08_9/sst2 microbatch=16
+DONE phase_08_9/sst2
+START phase_08_9/rte microbatch=16
+DONE phase_08_9/rte
+START phase_08_9/qnli microbatch=16
+DONE phase_08_9/qnli
+START phase_08_9/mnli microbatch=16
+DONE phase_08_9/mnli
+START phase_08_9/mrpc microbatch=16
+DONE phase_08_9/mrpc
+START phase_08_9/qqp microbatch=8
+DONE phase_08_9/qqp
+START phase_08_9/stsb microbatch=16
+DONE phase_08_9/stsb
+ALL_DONE
+SKIP completed phase_08_8/cola
+SKIP completed phase_08_8/sst2
+SKIP completed phase_08_8/rte
+SKIP completed phase_08_8/qnli
+SKIP completed phase_08_8/mnli
+SKIP completed phase_08_8/mrpc
+SKIP completed phase_08_8/qqp
+SKIP completed phase_08_8/stsb
+SKIP completed phase_08_9/cola
+SKIP completed phase_08_9/sst2
+SKIP completed phase_08_9/rte
+SKIP completed phase_08_9/qnli
+SKIP completed phase_08_9/mnli
+SKIP completed phase_08_9/mrpc
+SKIP completed phase_08_9/qqp
+SKIP completed phase_08_9/stsb
+ALL_DONE
+SKIP completed phase_08_8/cola
+SKIP completed phase_08_8/sst2
+SKIP completed phase_08_8/rte
+SKIP completed phase_08_8/qnli
+SKIP completed phase_08_8/mnli
+SKIP completed phase_08_8/mrpc
+SKIP completed phase_08_8/qqp
+SKIP completed phase_08_8/stsb
+SKIP completed phase_08_9/cola
+SKIP completed phase_08_9/sst2
+SKIP completed phase_08_9/rte
+SKIP completed phase_08_9/qnli
+SKIP completed phase_08_9/mnli
+SKIP completed phase_08_9/mrpc
+SKIP completed phase_08_9/qqp
+SKIP completed phase_08_9/stsb
+ALL_DONE

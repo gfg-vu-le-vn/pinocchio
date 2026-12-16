@@ -1,0 +1,7 @@
+{
+  "train_tokens": 20000000,
+  "initial_loss": 10.914704322814941,
+  "expected_initial_loss": 10.824984707437652,
+  "final_overfit_loss": 0.0005325591773726046,
+  "passed": true
+}

@@ -1,0 +1,8 @@
+{
+  "model": "medium: 6 layers, 6 heads, width 384",
+  "train_tokens": 50000,
+  "initial_loss": 10.900049209594727,
+  "expected_initial_loss": 10.824984707437652,
+  "final_overfit_loss": 0.0005253973067738116,
+  "passed": true
+}

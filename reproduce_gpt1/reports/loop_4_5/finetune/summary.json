@@ -1,0 +1,198 @@
+{
+  "phase_08_8": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_cola.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.04390055564130751,
+        "metric_name": "mcc",
+        "epochs_run": 3,
+        "valid_metric_official": 0.04605704651166933
+      }
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_sst2.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.8004587155963303,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8004587155963303
+      }
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_rte.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.47398843930635837,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.47101449275362317
+      }
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_qnli.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.6361967694566814,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.6366300366300366
+      }
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_mnli.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.6279711375212224,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.6296484971981661
+      }
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_mrpc.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.6363636363636365,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.6589147286821706
+      }
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_qqp.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.6475840336134453,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8049003593596864
+      }
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_4/finetune/phase_08_8_stsb.log",
+      "seed": 0,
+      "reused_from": "loop_4/phase_08_8",
+      "reason": "identical large scratch model, GLUE data, trainer, and seed",
+      "result": {
+        "valid_metric": 0.06881238867490375,
+        "metric_name": "pearson",
+        "epochs_run": 3,
+        "valid_metric_official": 0.11927769097349043
+      }
+    }
+  },
+  "phase_08_9": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_cola.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.13595019817274795,
+        "metric_name": "mcc",
+        "epochs_run": 3,
+        "valid_metric_official": 0.13400628074342769
+      }
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_sst2.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.8922018348623854,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8922018348623854
+      }
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_rte.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.5664739884393064,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.5471014492753623
+      }
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_qnli.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.797173274596182,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.7970695970695971
+      }
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_mnli.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.7477716468590832,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.7491594498217015
+      }
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_mrpc.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.8145454545454546,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8171334431630971
+      }
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_qqp.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.7257469802924349,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8428194739211525
+      }
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_4_5/finetune/phase_08_9_stsb.log",
+      "seed": 0,
+      "result": {
+        "valid_metric": 0.65935124647852,
+        "metric_name": "pearson",
+        "epochs_run": 3,
+        "valid_metric_official": 0.6923931617904556
+      }
+    }
+  }
+}

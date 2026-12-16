@@ -76,6 +76,21 @@ class TrainingFormatTest(unittest.TestCase):
                 block_size=4,
             )
 
+    def test_writer_can_skip_examples_that_expand_past_the_block_size(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            input_path = Path(tmpdir) / "pairs.tsv"
+            output_path = Path(tmpdir) / "tokenized.jsonl"
+            input_path.write_text("one two three four\teins zwei drei vier\n", encoding="utf-8")
+            count = write_tokenized_examples(
+                iter_translation_text_examples(read_parallel_tsv(input_path)),
+                output_path,
+                WordTokenizer(),
+                block_size=4,
+                skip_overlength=True,
+            )
+            self.assertEqual(count, 0)
+            self.assertEqual(output_path.read_text(encoding="utf-8"), "")
+
     def test_rejects_non_prefix_tokenizer(self) -> None:
         example = build_translation_text("I love you.", "Ich liebe dich.")
 

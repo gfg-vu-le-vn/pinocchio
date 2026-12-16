@@ -1,0 +1,54 @@
+{
+  "generated_utc": "2026-09-22T09:14:35+00:00",
+  "data": "data/tokenized/owt_full",
+  "train_tokens": 8856415506,
+  "val_tokens": 90855810,
+  "vocab_size": 50257,
+  "baselines": [
+    {
+      "name": "uniform",
+      "cross_entropy": 10.82490511970208,
+      "perplexity": 50257.00000000002
+    },
+    {
+      "name": "unigram@10M",
+      "cross_entropy": 7.568811848111235,
+      "perplexity": 1936.8376565756369,
+      "add_alpha": 1.0,
+      "distinct_tokens_seen": 48954,
+      "vocab_coverage": 0.9740732634259904,
+      "fit_tokens": 9994240
+    },
+    {
+      "name": "bigram@10M",
+      "cross_entropy": 6.159172836839281,
+      "perplexity": 473.0366344869177,
+      "interpolation_lambda": 0.9,
+      "add_alpha": 1.0,
+      "distinct_bigrams_in_train": 2248759,
+      "val_bigrams_seen_in_train": 0.8115099497930837,
+      "note": "scored on len(val)-1 positions; the first validation token has no predecessor",
+      "fit_tokens": 9994240
+    },
+    {
+      "name": "unigram@100M",
+      "cross_entropy": 7.559694803888082,
+      "perplexity": 1919.2596733899848,
+      "add_alpha": 1.0,
+      "distinct_tokens_seen": 49946,
+      "vocab_coverage": 0.9938118073104244,
+      "fit_tokens": 99991552
+    },
+    {
+      "name": "bigram@100M",
+      "cross_entropy": 5.705158512962489,
+      "perplexity": 300.4130956444195,
+      "interpolation_lambda": 0.9,
+      "add_alpha": 1.0,
+      "distinct_bigrams_in_train": 10514268,
+      "val_bigrams_seen_in_train": 0.9214195869413259,
+      "note": "scored on len(val)-1 positions; the first validation token has no predecessor",
+      "fit_tokens": 99991552
+    }
+  ]
+}

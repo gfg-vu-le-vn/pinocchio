@@ -1,0 +1,127 @@
+##### loop4c evaluations (training already complete) #####
+Thứ năm, 24 Tháng 9 năm 2026 09:39:17 +07
+[CN valid raw  ] 350/500 = 70.00%  CI95 [65.84, 73.85]
+[CN valid detok] 377/500 = 75.40%  CI95 [71.44, 78.97]
+  -> reports/phase_10_cbt_loop4c_full_CN_valid.json
+[NE valid raw  ] 322/500 = 64.40%  CI95 [60.11, 68.47]
+[NE valid detok] 343/500 = 68.60%  CI95 [64.40, 72.51]
+  -> reports/phase_10_cbt_loop4c_full_NE_valid.json
+[V valid raw  ] 382/500 = 76.40%  CI95 [72.49, 79.91]
+[V valid detok] 431/500 = 86.20%  CI95 [82.90, 88.95]
+  -> reports/phase_10_cbt_loop4c_full_V_valid.json
+[P valid raw  ] 363/500 = 72.60%  CI95 [68.53, 76.33]
+[P valid detok] 425/500 = 85.00%  CI95 [81.60, 87.86]
+  -> reports/phase_10_cbt_loop4c_full_P_valid.json
+[ 273    full] 137/273 = 50.18%  CI95 [44.29, 56.07]  not distinguishable from chance
+[ 273 partial] 134/273 = 49.08%  CI95 [43.21, 54.99]  not distinguishable from chance
+[ 285    full] 143/285 = 50.18%  CI95 [44.41, 55.94]  not distinguishable from chance
+[ 285 partial] 141/285 = 49.47%  CI95 [43.71, 55.25]  not distinguishable from chance
+
+methods disagree on 99 of 273 schemas
+-> reports/phase_12_winograd_loop4c_full.json
+accuracy_unrestricted            0.1884
+accuracy_strict                  0.1723
+accuracy_stopword_filtered       0.2562
+target_perplexity                83.5095
+n                                5153
+target_tokens_total              6542
+multi_token_targets              1140
+errors_predicted_stopword        1969
+errors_predicted_punct           234
+errors_predicted_in_context      1674
+
+-> reports/phase_11_lambada_loop4c_full.json
+##### loop5_full (12L, D=500000000) #####
+Thứ năm, 24 Tháng 9 năm 2026 09:49:50 +07
+[train] 203,668,480 params | 15,258 steps x 32,768 tokens = 499,974,144 tokens
+[     0] tok       32,768 train 10.966 val 10.787 ppl  48381.02 lr 1.97e-06 gn 19.20  12,429 tok/s
+[   500] tok   16,416,768 train  5.613 val  5.584 ppl    266.21 lr 6.00e-04 gn  0.51  21,331 tok/s
+[  1000] tok   32,800,768 train  4.986 val  4.930 ppl    138.41 lr 5.97e-04 gn  0.49  21,548 tok/s
+[  1500] tok   49,184,768 train  4.529 val  4.548 ppl     94.46 lr 5.92e-04 gn  0.44  22,078 tok/s
+[  2000] tok   65,568,768 train  4.499 val  4.368 ppl     78.90 lr 5.83e-04 gn  0.47  22,388 tok/s
+[  2500] tok   81,952,768 train  4.391 val  4.239 ppl     69.37 lr 5.72e-04 gn  0.54  22,564 tok/s
+[  3000] tok   98,336,768 train  4.297 val  4.145 ppl     63.14 lr 5.58e-04 gn  0.51  22,636 tok/s
+[  3500] tok  114,720,768 train  4.131 val  4.099 ppl     60.28 lr 5.41e-04 gn  0.50  22,709 tok/s
+[  4000] tok  131,104,768 train  4.176 val  4.019 ppl     55.63 lr 5.23e-04 gn  0.47  22,774 tok/s
+[  4500] tok  147,488,768 train  4.202 val  3.977 ppl     53.36 lr 5.02e-04 gn  0.65  22,592 tok/s
+[  5000] tok  163,872,768 train  3.655 val  3.936 ppl     51.19 lr 4.79e-04 gn  0.52  22,148 tok/s
+[  5500] tok  180,256,768 train  3.885 val  3.903 ppl     49.53 lr 4.55e-04 gn  0.52  22,230 tok/s
+[  6000] tok  196,640,768 train  3.848 val  3.861 ppl     47.54 lr 4.29e-04 gn  0.52  22,114 tok/s
+[  6500] tok  213,024,768 train  3.928 val  3.833 ppl     46.22 lr 4.02e-04 gn  0.51  22,205 tok/s
+[  7000] tok  229,408,768 train  4.108 val  3.799 ppl     44.65 lr 3.74e-04 gn  0.66  22,324 tok/s
+[  7500] tok  245,792,768 train  3.897 val  3.766 ppl     43.20 lr 3.46e-04 gn  0.53  22,431 tok/s
+[  8000] tok  262,176,768 train  3.608 val  3.735 ppl     41.90 lr 3.18e-04 gn  0.50  22,525 tok/s
+[  8500] tok  278,560,768 train  3.675 val  3.716 ppl     41.11 lr 2.89e-04 gn  0.50  22,609 tok/s
+[  9000] tok  294,944,768 train  3.349 val  3.687 ppl     39.92 lr 2.62e-04 gn  0.55  22,684 tok/s
+[  9500] tok  311,328,768 train  3.618 val  3.666 ppl     39.10 lr 2.35e-04 gn  0.53  22,752 tok/s
+[ 10000] tok  327,712,768 train  3.369 val  3.649 ppl     38.43 lr 2.09e-04 gn  0.60  22,793 tok/s
+[ 10500] tok  344,096,768 train  3.969 val  3.628 ppl     37.65 lr 1.84e-04 gn  0.67  22,834 tok/s
+[ 11000] tok  360,480,768 train  3.662 val  3.608 ppl     36.91 lr 1.61e-04 gn  0.56  22,864 tok/s
+[ 11500] tok  376,864,768 train  3.526 val  3.596 ppl     36.44 lr 1.40e-04 gn  0.56  22,887 tok/s
+[ 12000] tok  393,248,768 train  3.557 val  3.578 ppl     35.81 lr 1.21e-04 gn  0.57  22,873 tok/s
+[ 12500] tok  409,632,768 train  3.541 val  3.566 ppl     35.38 lr 1.04e-04 gn  0.56  22,841 tok/s
+[ 13000] tok  426,016,768 train  3.704 val  3.554 ppl     34.95 lr 8.98e-05 gn  0.57  22,876 tok/s
+[ 13500] tok  442,400,768 train  3.593 val  3.544 ppl     34.60 lr 7.82e-05 gn  0.60  22,907 tok/s
+[ 14000] tok  458,784,768 train  3.507 val  3.534 ppl     34.26 lr 6.94e-05 gn  0.59  22,910 tok/s
+[ 14500] tok  475,168,768 train  3.544 val  3.522 ppl     33.86 lr 6.34e-05 gn  0.61  22,928 tok/s
+[ 15000] tok  491,552,768 train  3.417 val  3.518 ppl     33.70 lr 6.04e-05 gn  0.60  22,953 tok/s
+[ 15257] tok  499,974,144 train  3.536 val  3.517 ppl     33.68 lr 6.00e-05 gn  0.61  22,959 tok/s
+
+[train] best val loss 3.5168 (ppl 33.68) -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/loop5_full_best.pt
+[train] final -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/loop5_full_final.pt
+[CN valid raw  ] 336/500 = 67.20%  CI95 [62.97, 71.17]
+[CN valid detok] 379/500 = 75.80%  CI95 [71.86, 79.35]
+  -> reports/phase_10_cbt_loop5_full_CN_valid.json
+[NE valid raw  ] 314/500 = 62.80%  CI95 [58.48, 66.92]
+[NE valid detok] 341/500 = 68.20%  CI95 [63.99, 72.13]
+  -> reports/phase_10_cbt_loop5_full_NE_valid.json
+[V valid raw  ] 368/500 = 73.60%  CI95 [69.57, 77.27]
+[V valid detok] 434/500 = 86.80%  CI95 [83.55, 89.49]
+  -> reports/phase_10_cbt_loop5_full_V_valid.json
+[P valid raw  ] 368/500 = 73.60%  CI95 [69.57, 77.27]
+[P valid detok] 423/500 = 84.60%  CI95 [81.17, 87.50]
+  -> reports/phase_10_cbt_loop5_full_P_valid.json
+[ 273    full] 148/273 = 54.21%  CI95 [48.28, 60.02]  not distinguishable from chance
+[ 273 partial] 148/273 = 54.21%  CI95 [48.28, 60.02]  not distinguishable from chance
+[ 285    full] 155/285 = 54.39%  CI95 [48.58, 60.07]  not distinguishable from chance
+[ 285 partial] 155/285 = 54.39%  CI95 [48.58, 60.07]  not distinguishable from chance
+
+methods disagree on 106 of 273 schemas
+-> reports/phase_12_winograd_loop5_full.json
+accuracy_unrestricted            0.1752
+accuracy_strict                  0.1634
+accuracy_stopword_filtered       0.2327
+target_perplexity                101.2854
+n                                5153
+target_tokens_total              6542
+multi_token_targets              1140
+errors_predicted_stopword        1924
+errors_predicted_punct           238
+errors_predicted_in_context      1674
+
+-> reports/phase_11_lambada_loop5_full.json
+##### loop4b_full (6L, D=2000000000) #####
+Thứ năm, 24 Tháng 9 năm 2026 16:09:40 +07
+[train] 128,091,136 params | 61,035 steps x 32,768 tokens = 1,999,994,880 tokens
+[     0] tok       32,768 train 10.967 val 10.958 ppl  57389.67 lr 4.92e-07 gn 11.79  18,161 tok/s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/vule/projects/pinocchio/reproduce_gpt2/src/train.py", line 264, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/vule/projects/pinocchio/reproduce_gpt2/src/train.py", line 189, in main
+    scaler.scale(loss / a.grad_accum).backward()
+  File "/home/vule/miniconda3/lib/python3.12/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "/home/vule/miniconda3/lib/python3.12/site-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "/home/vule/miniconda3/lib/python3.12/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.54 GiB. GPU 0 has a total capacity of 10.56 GiB of which 1.18 GiB is free. Including non-PyTorch memory, this process has 7.25 GiB memory in use. Process 813612 has 1.58 GiB memory in use. Of the allocated memory 6.99 GiB is allocated by PyTorch, and 68.56 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+##### sweepB_full (12L, D=1260000000) #####
+Thứ năm, 24 Tháng 9 năm 2026 16:09:47 +07
+[train] 203,668,480 params | 38,452 steps x 32,768 tokens = 1,259,995,136 tokens
+[     0] tok       32,768 train 10.966 val 10.900 ppl  54184.24 lr 7.80e-07 gn 19.20  12,733 tok/s
+[  1500] tok   49,184,768 train  4.590 val  4.603 ppl     99.79 lr 5.99e-04 gn  0.51  23,838 tok/s

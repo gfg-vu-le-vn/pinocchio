@@ -1,0 +1,6 @@
+  rte/train: dropped 2/2485 examples over max_length=256
+epoch=0 step=78/234 l2=0.6437 l1=7.6475 valid_accuracy=0.5260
+epoch=1 step=156/234 l2=0.6451 l1=7.6055 valid_accuracy=0.5260
+epoch=2 step=234/234 l2=0.6917 l1=7.4917 valid_accuracy=0.4913
+  valid_accuracy_official=0.4565 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.4913294797687861, 'metric_name': 'accuracy', 'epochs_run': 3, 'valid_metric_official': 0.45652173913043476}

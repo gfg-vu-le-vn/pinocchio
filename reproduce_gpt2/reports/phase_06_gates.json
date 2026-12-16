@@ -1,0 +1,57 @@
+{
+  "generated_utc": "2026-09-22T05:03:31+00:00",
+  "data": "data/tokenized/owt_repaired",
+  "config": {
+    "vocab_size": 50257,
+    "block_size": 1024,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 1024,
+    "dropout": 0.0,
+    "bias": true,
+    "tie_embeddings": true
+  },
+  "parameters": 102898688,
+  "all_pass": true,
+  "gates": [
+    {
+      "gate": "1. initial loss near log(vocab_size)",
+      "expected": 10.8249,
+      "got": 11.0274,
+      "abs_error": 0.2025,
+      "pass": true
+    },
+    {
+      "gate": "2. attention above the causal diagonal is exactly zero",
+      "max_prob_above_diagonal": 0.0,
+      "max_row_sum_error": 2.4e-07,
+      "layers_checked": 4,
+      "pass": true
+    },
+    {
+      "gate": "3. a future token cannot change earlier-position logits",
+      "max_diff_before_change": 0.0,
+      "max_diff_at_changed_position": 2.515548,
+      "pass": true
+    },
+    {
+      "gate": "6. save/reload produces identical logits in eval mode",
+      "max_logit_diff": 0.0,
+      "pass": true
+    },
+    {
+      "gate": "7. fixed seed + fixed decoding reproduces generation exactly",
+      "sampled_identical": true,
+      "greedy_identical": true,
+      "pass": true
+    },
+    {
+      "gate": "4/5. one tiny batch overfits; greedy accuracy on it",
+      "loss_start": 11.0274,
+      "loss_end": 0.024654,
+      "greedy_accuracy": 0.9907,
+      "steps": 1600,
+      "pass": true
+    }
+  ]
+}

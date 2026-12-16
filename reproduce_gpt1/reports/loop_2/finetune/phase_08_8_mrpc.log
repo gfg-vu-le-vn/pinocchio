@@ -1,0 +1,5 @@
+epoch=0 step=7/21 l2=0.4202 l1=10.4721 valid_f1=0.8195
+epoch=1 step=14/21 l2=0.5464 l1=9.9983 valid_f1=0.8195
+epoch=2 step=21/21 l2=0.7198 l1=9.7495 valid_f1=0.8195
+  valid_f1_official=0.8152 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.8195121951219513, 'metric_name': 'f1', 'epochs_run': 3, 'valid_metric_official': 0.81524926686217}

@@ -1,0 +1,12 @@
+[Unit]
+Description=Pinocchio GPT-1 Loop 5 end-to-end pipeline
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/bin/bash /home/vule/projects/pinocchio/reproduce_gpt1/src/run_loop5_pipeline.sh
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=default.target

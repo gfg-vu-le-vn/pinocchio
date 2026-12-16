@@ -1,0 +1,70 @@
+{
+  "phase_08_8": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_cola.log"
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_sst2.log"
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_rte.log"
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_qnli.log"
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_mnli.log"
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_mrpc.log"
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_qqp.log"
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_8_stsb.log"
+    }
+  },
+  "phase_08_9": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_cola.log"
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_sst2.log"
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_rte.log"
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_qnli.log"
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_mnli.log"
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_mrpc.log"
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_qqp.log"
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_2/finetune/phase_08_9_stsb.log"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+[1] EN: I feel uneasy in my father's presence.
+    reference: Ich fühle mich in der Gegenwart meines Vaters unwohl. <eos>
+    generated: Ich fühle meinen Vater in meinem Vater. <eos>
+
+[2] EN: Can you deliver that?
+    reference: Kannst du das überbringen? <eos>
+    generated: Können Sie das ausgeben? <eos>
+
+[3] EN: Play Chopin for me.
+    reference: Spiel mir Chopin. <eos>
+    generated: Spielen Sie Herrn White. <eos>
+
+[4] EN: One of the great mysteries of life is how a cat decides what to do next.
+    reference: Eines der größten Mysterien des Lebens ist, wie eine Katze entscheidet, was als Nächstes zu tun ist. <eos>
+    generated: Eines großen Leben der Menge ist eine Katze, wie man die nächste Mann ausgeben hat. <eos>
+
+[5] EN: I had my hair cut at the barber's.
+    reference: Ich habe mir beim Barbier die Haare schneiden lassen. <eos>
+    generated: Ich hatte meine Haare in der Haare schneiden. <eos>
+
+[6] EN: Don't accuse him of that.
+    reference: Wirf ihm das nicht vor. <eos>
+    generated: Verwiss nicht ihn. <eos>
+
+[7] EN: He died of that disease.
+    reference: Er ist an dieser Krankheit gestorben. <eos>
+    generated: Er starb von dieser Krankheit. <eos>
+
+[8] EN: In those days, few people could travel abroad.
+    reference: Damals konnten nur wenige Leute ins Ausland reisen. <eos>
+    generated: In dieser Tage konnte es nach Japaner leisten. <eos>
+
+[9] EN: I canceled my hotel reservation.
+    reference: Ich stornierte meine Hotelreservation. <eos>
+    generated: Ich habe meine Reservierung verletzt. <eos>
+
+[10] EN: She is a true witch!
+    reference: Sie ist wirklich eine Hexe! <eos>
+    generated: Sie ist eine wahrung! <eos>
+
+[11] EN: I come from England.
+    reference: Ich bin aus England. <eos>
+    generated: Ich komme aus England. <eos>
+
+[12] EN: The extension of the summer vacation delighted the children.
+    reference: Da die Sommerferien verlängert wurden, freuten sich die Kinder. <eos>
+    generated: Der Ausfahmeprückte sich die Kinder über die Kinder. <eos>
+
+[13] EN: The Atlantic Ocean separates America from Europe.
+    reference: Der Atlantik trennt Amerika von Europa. <eos>
+    generated: Der Atlantik verdient nach Europa von Europa. <eos>
+
+[14] EN: It was in 1950 that he was born.
+    reference: Es war 1950, als er geboren wurde. <eos>
+    generated: Es war in der Krieg verließlich. <eos>
+
+[15] EN: He bought her some chocolates.
+    reference: Er hat ihr Pralinen gekauft. <eos>
+    generated: Er hat ihr einige Gefallen gekauft. <eos>
+
+[16] EN: Does this bus go to the museum?
+    reference: Fährt dieser Bus zum Museum? <eos>
+    generated: Hat diesen Bus zum Museum? <eos>
+
+[17] EN: This is not witchcraft.
+    reference: Das ist keine Hexerei. <eos>
+    generated: Das ist nicht auf die Hand. <eos>
+
+[18] EN: I will never change my mind.
+    reference: Ich werde meine Meinung nie ändern. <eos>
+    generated: Ich werde mir nie meine Meinung nie verändert. <eos>
+
+[19] EN: I didn't study either of the languages.
+    reference: Ich lernte keine von diesen Sprachen. <eos>
+    generated: Ich habe nicht lernen, die Sprachen zu studieren.
+
+[20] EN: It says girls born under Cancer are 'daring'.
+    reference: Man sagt, dass Mädchen, die unter dem Zeichen Krebs geboren wurden, kühn sind. <eos>
+    generated: Es sagt, dass unter der Kirschblüte sind, "Das ist "Das“. <eos>
+
+[21] EN: I would like to thank you in advance for any help that you are able to give her.
+    reference: Ich möchte dir im Voraus für jedwede Hilfe danken, die du ihr zu geben vermagst. <eos>
+    generated: Ich würde dir gerne für dich für deine Hilfe geben, dass du ihr können können. <eos>
+
+[22] EN: You can swim, can't you?
+    reference: Du kannst doch schwimmen, oder? <eos>
+    generated: Du kannst schwimmen, nicht wahr? <eos>
+
+[23] EN: I scribbled down his address in the back of my diary.
+    reference: Ich kritzelte seine Adresse auf die Rückseite meines Tagebuchs. <eos>
+    generated: Ich habe seine Bücke in der Bücke meiner Tagebuch verkauft. <eos>
+
+[24] EN: I bought a new bag.
+    reference: Ich kaufte eine neue Tasche. <eos>
+    generated: Ich habe eine neue Tasche gekauft. <eos>
+
+[25] EN: Unfortunately, the food supplies gave out before the end of winter.
+    reference: Leider gingen die Nahrungsmittelvorräte vor Ende des Winters zu Ende. <eos>
+    generated: Leider versorgt die Verrück, bevor der Winter vor dem Winter zu verlieren. <eos>
+
+[26] EN: Why did he quit his job?
+    reference: Warum hat er diese Stelle aufgegeben? <eos>
+    generated: Warum hat er seine Arbeit gekommen? <eos>
+
+[27] EN: It was yesterday that I met her.
+    reference: Ich habe sie gestern getroffen. <eos>
+    generated: Es war gestern, dass ich sie gekommen habe
+
+[28] EN: I wrote down his address on a piece of paper.
+    reference: Ich schrieb seine Adresse auf ein Stück Papier. <eos>
+    generated: Ich schrieb seine Adresse auf einem Stück Papier. <eos>
+
+[29] EN: With his crew stranded at sea, Christopher Columbus was able to save them from starvation by pulling 100 rabbits out of his hat.
+    reference: Als seine Crew strandete, konnte Christoph Columbus sie vor dem Hungertod retten, indem er 100 Kaninchen aus seinem Hut zauberte. <eos>
+    generated: Mit seiner Kolumbus verloren, wurde sie von ihnen aus dem Rücken aus dem Rücken verließen. <eos>
+
+[30] EN: He loves singing.
+    reference: Er liebt es zu singen. <eos>
+    generated: Er singt gerne. <eos>

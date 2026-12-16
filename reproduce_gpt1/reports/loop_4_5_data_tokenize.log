@@ -1,0 +1,75 @@
+tokenize lines=1,000,000 tokens=17,197,404
+Token indices sequence length is longer than the specified maximum sequence length for this model (1267 > 1024). Running this sequence through the model will result in indexing errors
+tokenize lines=2,000,000 tokens=33,222,391
+tokenize lines=3,000,000 tokens=49,055,677
+tokenize lines=4,000,000 tokens=64,770,907
+tokenize lines=5,000,000 tokens=81,090,150
+tokenize lines=6,000,000 tokens=96,889,912
+tokenize lines=7,000,000 tokens=113,624,572
+tokenize lines=8,000,000 tokens=129,561,189
+tokenize lines=9,000,000 tokens=144,820,388
+tokenize lines=10,000,000 tokens=160,601,604
+tokenize lines=11,000,000 tokens=176,071,316
+tokenize lines=12,000,000 tokens=191,847,430
+tokenize lines=13,000,000 tokens=209,025,087
+tokenize lines=14,000,000 tokens=225,901,612
+tokenize lines=15,000,000 tokens=242,028,502
+tokenize lines=16,000,000 tokens=258,028,329
+tokenize lines=17,000,000 tokens=274,666,793
+tokenize lines=18,000,000 tokens=291,187,100
+tokenize lines=19,000,000 tokens=307,415,116
+tokenize lines=20,000,000 tokens=322,409,594
+tokenize lines=21,000,000 tokens=338,070,972
+tokenize lines=22,000,000 tokens=353,118,532
+tokenize lines=23,000,000 tokens=368,788,946
+tokenize lines=24,000,000 tokens=384,244,081
+tokenize lines=25,000,000 tokens=399,768,392
+tokenize lines=26,000,000 tokens=414,304,004
+tokenize lines=27,000,000 tokens=430,049,909
+tokenize lines=28,000,000 tokens=444,939,974
+tokenize lines=29,000,000 tokens=459,496,593
+tokenize lines=30,000,000 tokens=474,107,353
+tokenize lines=31,000,000 tokens=489,618,623
+tokenize lines=32,000,000 tokens=504,837,264
+tokenize lines=33,000,000 tokens=521,210,565
+tokenize lines=34,000,000 tokens=536,466,838
+tokenize lines=35,000,000 tokens=552,695,473
+tokenize lines=36,000,000 tokens=562,099,228
+tokenize lines=37,000,000 tokens=574,653,525
+tokenize lines=38,000,000 tokens=587,231,092
+tokenize lines=39,000,000 tokens=602,718,007
+tokenize lines=40,000,000 tokens=617,950,680
+tokenize lines=41,000,000 tokens=629,506,053
+tokenize lines=42,000,000 tokens=643,577,294
+tokenize lines=43,000,000 tokens=658,157,859
+tokenize lines=44,000,000 tokens=672,758,991
+tokenize lines=45,000,000 tokens=688,077,167
+tokenize lines=46,000,000 tokens=701,868,356
+tokenize lines=47,000,000 tokens=712,277,561
+tokenize lines=48,000,000 tokens=723,401,632
+{
+  "source_sentences": 74004228,
+  "kept_sentences": 48219033,
+  "removed_sentences": 25785195,
+  "removed_reasons": {
+    "duplicate_line": 25778333,
+    "html_tag": 4826,
+    "control_character": 1986,
+    "too_long": 50
+  },
+  "validation_keys": 2180,
+  "source_sha256": {
+    "books_large_p1.txt": "ff8b0e8caf20ebce80f50e75d8db64ec9ae5359d5eaaf2adf1d3b5687125630a",
+    "books_large_p2.txt": "567f67a0f8076ced662f849e320dc9c1aee9300710e08e086bd60b906f0b4369"
+  },
+  "book_boundaries_available": false,
+  "dedupe_digest_bits": 128,
+  "dedupe_unique_fingerprints": 36037769,
+  "tokenizer": "gpt2 with project special tokens",
+  "vocab_size": 50261,
+  "bpe_tokens": 724611360,
+  "token_cache_dtype": "little-endian int32",
+  "token_cache_bytes": 2898445440,
+  "packed_block_size": 128,
+  "packed_chunks": 5617142
+}

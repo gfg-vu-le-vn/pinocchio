@@ -1,0 +1,81 @@
+{
+  "task": "Winograd Schema Challenge",
+  "checkpoint": "checkpoints/loop4_full_best.pt",
+  "checkpoint_sha256": "45d52f8f95c649e392c6c5ae26745a1109bbf228ca8e3db34196e56ecf9e35e5",
+  "tokenizer_sha256": "855ec41a9d90094ebb1189ee8082e915505cf2dfe0691a4f39da9c020f9476b2",
+  "prompt_format": "pronoun replaced by each candidate referent; leading determiner lower-cased mid-sentence",
+  "decoding": {
+    "method": "candidate scoring, no sampling",
+    "scoring": [
+      "full (whole sentence)",
+      "partial (text after the pronoun)"
+    ]
+  },
+  "n_evaluated": 273,
+  "n_excluded": 12,
+  "exclusion_reasons": {
+    "later_appends_indices_273_284": 12
+  },
+  "metric_implementation": "accuracy = argmax_candidate logP == correct referent; Wilson 95% interval; 273-schema subset is the first 273 in document order (OUR rule, see module docstring)",
+  "metrics": {
+    "wsc273": {
+      "n": 273,
+      "full": {
+        "correct": 144,
+        "n": 273,
+        "accuracy": 0.5275,
+        "ci95": [
+          0.4683,
+          0.5859
+        ],
+        "random_baseline": 0.5,
+        "above_chance": false
+      },
+      "partial": {
+        "correct": 137,
+        "n": 273,
+        "accuracy": 0.5018,
+        "ci95": [
+          0.4429,
+          0.5607
+        ],
+        "random_baseline": 0.5,
+        "above_chance": false
+      },
+      "methods_agree": 146,
+      "methods_disagree": 127
+    },
+    "all285": {
+      "n": 285,
+      "full": {
+        "correct": 149,
+        "n": 285,
+        "accuracy": 0.5228,
+        "ci95": [
+          0.4649,
+          0.5801
+        ],
+        "random_baseline": 0.5,
+        "above_chance": false
+      },
+      "partial": {
+        "correct": 144,
+        "n": 285,
+        "accuracy": 0.5053,
+        "ci95": [
+          0.4475,
+          0.5629
+        ],
+        "random_baseline": 0.5,
+        "above_chance": false
+      },
+      "methods_agree": 154,
+      "methods_disagree": 131
+    },
+    "paper_reference": {
+      "accuracy_1542M": 0.707,
+      "n": 273
+    }
+  },
+  "generated_utc": "2026-09-23T09:22:08+00:00"
+}

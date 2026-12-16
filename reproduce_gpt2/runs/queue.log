@@ -1,0 +1,254 @@
+##### loop4b_full (6L, D=2000000000) #####
+Thứ năm, 24 Tháng 9 năm 2026 16:45:18 +07
+[train] 128,091,136 params | 61,035 steps x 32,768 tokens = 1,999,994,880 tokens
+[     0] tok       32,768 train 10.967 val 10.958 ppl  57389.87 lr 4.92e-07 gn 11.79  18,770 tok/s
+[  2000] tok   65,568,768 train  4.702 val  4.483 ppl     88.51 lr 6.00e-04 gn  0.67  36,769 tok/s
+[  4000] tok  131,104,768 train  4.002 val  4.121 ppl     61.63 lr 5.97e-04 gn  0.55  37,019 tok/s
+[  6000] tok  196,640,768 train  4.035 val  3.972 ppl     53.11 lr 5.92e-04 gn  0.55  37,633 tok/s
+[  8000] tok  262,176,768 train  3.932 val  3.885 ppl     48.67 lr 5.83e-04 gn  0.60  37,948 tok/s
+[ 10000] tok  327,712,768 train  3.784 val  3.827 ppl     45.93 lr 5.72e-04 gn  0.58  38,151 tok/s
+[ 12000] tok  393,248,768 train  3.956 val  3.775 ppl     43.62 lr 5.58e-04 gn  0.65  38,291 tok/s
+[ 14000] tok  458,784,768 train  3.409 val  3.742 ppl     42.18 lr 5.41e-04 gn  0.81  38,390 tok/s
+[ 16000] tok  524,320,768 train  3.889 val  3.708 ppl     40.78 lr 5.23e-04 gn  0.61  38,461 tok/s
+[ 18000] tok  589,856,768 train  3.733 val  3.682 ppl     39.73 lr 5.02e-04 gn  0.66  38,516 tok/s
+[ 20000] tok  655,392,768 train  3.609 val  3.666 ppl     39.10 lr 4.79e-04 gn  0.62  38,560 tok/s
+[ 22000] tok  720,928,768 train  3.640 val  3.643 ppl     38.21 lr 4.55e-04 gn  0.65  38,595 tok/s
+[ 24000] tok  786,464,768 train  3.795 val  3.624 ppl     37.48 lr 4.29e-04 gn  0.71  38,623 tok/s
+[ 26000] tok  852,000,768 train  3.758 val  3.606 ppl     36.82 lr 4.02e-04 gn  0.67  38,647 tok/s
+[ 28000] tok  917,536,768 train  3.478 val  3.588 ppl     36.16 lr 3.74e-04 gn  0.67  38,667 tok/s
+[ 30000] tok  983,072,768 train  3.572 val  3.564 ppl     35.30 lr 3.46e-04 gn  0.75  38,684 tok/s
+[ 32000] tok 1,048,608,768 train  3.363 val  3.558 ppl     35.08 lr 3.18e-04 gn  0.75  38,701 tok/s
+[ 34000] tok 1,114,144,768 train  3.288 val  3.535 ppl     34.29 lr 2.89e-04 gn  0.81  38,715 tok/s
+[ 36000] tok 1,179,680,768 train  3.468 val  3.515 ppl     33.60 lr 2.62e-04 gn  0.79  38,728 tok/s
+[ 38000] tok 1,245,216,768 train  3.720 val  3.484 ppl     32.60 lr 2.35e-04 gn  0.83  38,738 tok/s
+[ 40000] tok 1,310,752,768 train  3.239 val  3.478 ppl     32.40 lr 2.09e-04 gn  0.89  38,748 tok/s
+[ 42000] tok 1,376,288,768 train  3.294 val  3.461 ppl     31.84 lr 1.84e-04 gn  0.89  38,759 tok/s
+[ 44000] tok 1,441,824,768 train  3.579 val  3.445 ppl     31.33 lr 1.61e-04 gn  0.93  38,767 tok/s
+[ 46000] tok 1,507,360,768 train  3.550 val  3.426 ppl     30.77 lr 1.40e-04 gn  0.96  38,774 tok/s
+[ 48000] tok 1,572,896,768 train  3.620 val  3.416 ppl     30.43 lr 1.21e-04 gn  0.94  38,780 tok/s
+[ 50000] tok 1,638,432,768 train  3.263 val  3.403 ppl     30.07 lr 1.04e-04 gn  0.95  38,786 tok/s
+[ 52000] tok 1,703,968,768 train  3.387 val  3.389 ppl     29.64 lr 8.98e-05 gn  1.01  38,792 tok/s
+[ 54000] tok 1,769,504,768 train  3.333 val  3.383 ppl     29.45 lr 7.82e-05 gn  1.03  38,797 tok/s
+[ 56000] tok 1,835,040,768 train  3.118 val  3.368 ppl     29.01 lr 6.94e-05 gn  1.01  38,801 tok/s
+[ 58000] tok 1,900,576,768 train  3.453 val  3.360 ppl     28.78 lr 6.34e-05 gn  1.06  38,804 tok/s
+[ 60000] tok 1,966,112,768 train  3.110 val  3.357 ppl     28.69 lr 6.04e-05 gn  1.02  38,808 tok/s
+[ 61034] tok 1,999,994,880 train  3.438 val  3.355 ppl     28.64 lr 6.00e-05 gn  1.05  38,808 tok/s
+
+[train] best val loss 3.3546 (ppl 28.64) -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/loop4b_full_best.pt
+[train] final -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/loop4b_full_final.pt
+[CN valid raw  ] 357/500 = 71.40%  CI95 [67.29, 75.19]
+[CN valid detok] 382/500 = 76.40%  CI95 [72.49, 79.91]
+  -> reports/phase_10_cbt_loop4b_full_CN_valid.json
+[NE valid raw  ] 337/500 = 67.40%  CI95 [63.17, 71.36]
+[NE valid detok] 365/500 = 73.00%  CI95 [68.94, 76.71]
+  -> reports/phase_10_cbt_loop4b_full_NE_valid.json
+[V valid raw  ] 371/500 = 74.20%  CI95 [70.19, 77.84]
+[V valid detok] 435/500 = 87.00%  CI95 [83.77, 89.67]
+  -> reports/phase_10_cbt_loop4b_full_V_valid.json
+[P valid raw  ] 381/500 = 76.20%  CI95 [72.28, 79.72]
+[P valid detok] 431/500 = 86.20%  CI95 [82.90, 88.95]
+  -> reports/phase_10_cbt_loop4b_full_P_valid.json
+[ 273    full] 139/273 = 50.92%  CI95 [45.01, 56.79]  not distinguishable from chance
+[ 273 partial] 149/273 = 54.58%  CI95 [48.65, 60.38]  not distinguishable from chance
+[ 285    full] 145/285 = 50.88%  CI95 [45.10, 56.63]  not distinguishable from chance
+[ 285 partial] 156/285 = 54.74%  CI95 [48.93, 60.41]  not distinguishable from chance
+
+methods disagree on 100 of 273 schemas
+-> reports/phase_12_winograd_loop4b_full.json
+accuracy_unrestricted            0.2216
+accuracy_strict                  0.2069
+accuracy_stopword_filtered       0.2835
+target_perplexity                56.5584
+n                                5153
+target_tokens_total              6542
+multi_token_targets              1140
+errors_predicted_stopword        1690
+errors_predicted_punct           246
+errors_predicted_in_context      1559
+
+-> reports/phase_11_lambada_loop4b_full.json
+##### sweepB_full (12L, D=1260000000) #####
+Thứ sáu, 25 Tháng 9 năm 2026 07:14:40 +07
+[train] 203,668,480 params | 38,452 steps x 32,768 tokens = 1,259,995,136 tokens
+[     0] tok       32,768 train 10.966 val 10.900 ppl  54184.49 lr 7.80e-07 gn 19.20  13,176 tok/s
+[  1500] tok   49,184,768 train  4.585 val  4.602 ppl     99.69 lr 5.99e-04 gn  0.56  24,138 tok/s
+[  3000] tok   98,336,768 train  4.303 val  4.163 ppl     64.26 lr 5.95e-04 gn  0.49  24,153 tok/s
+[  4500] tok  147,488,768 train  4.202 val  3.989 ppl     54.02 lr 5.87e-04 gn  0.72  24,170 tok/s
+[  6000] tok  196,640,768 train  3.877 val  3.884 ppl     48.61 lr 5.75e-04 gn  0.52  24,176 tok/s
+[  7500] tok  245,792,768 train  3.945 val  3.812 ppl     45.25 lr 5.59e-04 gn  0.57  24,180 tok/s
+[  9000] tok  294,944,768 train  3.400 val  3.757 ppl     42.84 lr 5.39e-04 gn  0.57  24,104 tok/s
+[ 10500] tok  344,096,768 train  4.049 val  3.710 ppl     40.84 lr 5.16e-04 gn  0.60  24,035 tok/s
+[ 12000] tok  393,248,768 train  3.738 val  3.681 ppl     39.68 lr 4.90e-04 gn  0.65  23,969 tok/s
+[ 13500] tok  442,400,768 train  3.672 val  3.645 ppl     38.29 lr 4.62e-04 gn  0.60  23,975 tok/s
+[ 15000] tok  491,552,768 train  3.502 val  3.610 ppl     36.98 lr 4.31e-04 gn  0.59  23,987 tok/s
+[ 16500] tok  540,704,768 train  3.611 val  3.589 ppl     36.19 lr 3.99e-04 gn  0.61  23,996 tok/s
+[ 18000] tok  589,856,768 train  3.765 val  3.561 ppl     35.19 lr 3.66e-04 gn  0.62  23,993 tok/s
+[ 19500] tok  639,008,768 train  3.617 val  3.532 ppl     34.21 lr 3.32e-04 gn  0.60  23,955 tok/s
+[ 21000] tok  688,160,768 train  3.487 val  3.511 ppl     33.49 lr 2.99e-04 gn  0.62  23,911 tok/s
+[ 22500] tok  737,312,768 train  3.535 val  3.498 ppl     33.07 lr 2.66e-04 gn  0.70  23,813 tok/s
+[ 24000] tok  786,464,768 train  3.387 val  3.470 ppl     32.13 lr 2.33e-04 gn  0.72  23,723 tok/s
+[ 25500] tok  835,616,768 train  3.685 val  3.446 ppl     31.39 lr 2.03e-04 gn  0.73  23,682 tok/s
+[ 27000] tok  884,768,768 train  3.365 val  3.430 ppl     30.89 lr 1.74e-04 gn  0.72  23,636 tok/s
+[ 28500] tok  933,920,768 train  3.616 val  3.410 ppl     30.27 lr 1.48e-04 gn  0.71  23,644 tok/s
+[ 30000] tok  983,072,768 train  3.333 val  3.387 ppl     29.59 lr 1.24e-04 gn  0.69  23,664 tok/s
+[ 31500] tok 1,032,224,768 train  3.322 val  3.372 ppl     29.14 lr 1.04e-04 gn  0.71  23,686 tok/s
+[ 33000] tok 1,081,376,768 train  3.324 val  3.358 ppl     28.72 lr 8.74e-05 gn  0.78  23,707 tok/s
+[ 34500] tok 1,130,528,768 train  3.360 val  3.344 ppl     28.32 lr 7.45e-05 gn  0.78  23,726 tok/s
+[ 36000] tok 1,179,680,768 train  3.390 val  3.337 ppl     28.13 lr 6.56e-05 gn  0.78  23,742 tok/s
+[ 37500] tok 1,228,832,768 train  3.309 val  3.326 ppl     27.84 lr 6.08e-05 gn  0.79  23,758 tok/s
+[ 38451] tok 1,259,995,136 train  3.167 val  3.325 ppl     27.81 lr 6.00e-05 gn  0.78  23,766 tok/s
+
+[train] best val loss 3.3254 (ppl 27.81) -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/sweepB_full_best.pt
+[train] final -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/sweepB_full_final.pt
+[CN valid raw  ] 366/500 = 73.20%  CI95 [69.15, 76.89]
+[CN valid detok] 397/500 = 79.40%  CI95 [75.64, 82.71]
+  -> reports/phase_10_cbt_sweepB_full_CN_valid.json
+[NE valid raw  ] 333/500 = 66.60%  CI95 [62.35, 70.59]
+[NE valid detok] 361/500 = 72.20%  CI95 [68.12, 75.95]
+  -> reports/phase_10_cbt_sweepB_full_NE_valid.json
+[V valid raw  ] 383/500 = 76.60%  CI95 [72.69, 80.10]
+[V valid detok] 445/500 = 89.00%  CI95 [85.95, 91.45]
+  -> reports/phase_10_cbt_sweepB_full_V_valid.json
+[P valid raw  ] 364/500 = 72.80%  CI95 [68.74, 76.52]
+[P valid detok] 431/500 = 86.20%  CI95 [82.90, 88.95]
+  -> reports/phase_10_cbt_sweepB_full_P_valid.json
+[ 273    full] 146/273 = 53.48%  CI95 [47.56, 59.31]  not distinguishable from chance
+[ 273 partial] 154/273 = 56.41%  CI95 [50.48, 62.16]  ABOVE chance
+[ 285    full] 153/285 = 53.68%  CI95 [47.88, 59.39]  not distinguishable from chance
+[ 285 partial] 159/285 = 55.79%  CI95 [49.98, 61.44]  not distinguishable from chance
+
+methods disagree on 112 of 273 schemas
+-> reports/phase_12_winograd_sweepB_full.json
+accuracy_unrestricted            0.2201
+accuracy_strict                  0.2067
+accuracy_stopword_filtered       0.3022
+target_perplexity                49.6647
+n                                5153
+target_tokens_total              6542
+multi_token_targets              1140
+errors_predicted_stopword        1834
+errors_predicted_punct           231
+errors_predicted_in_context      1606
+
+-> reports/phase_11_lambada_sweepB_full.json
+##### sweepC_full (24L, D=720000000) #####
+Thứ sáu, 25 Tháng 9 năm 2026 22:14:59 +07
+[train] 354,823,168 params | 21,972 steps x 32,768 tokens = 719,978,496 tokens
+[     0] tok       32,768 train 11.002 val 10.749 ppl  46569.56 lr 1.37e-06 gn 26.92   8,239 tok/s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/vule/projects/pinocchio/reproduce_gpt2/src/train.py", line 264, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/vule/projects/pinocchio/reproduce_gpt2/src/train.py", line 189, in main
+    scaler.scale(loss / a.grad_accum).backward()
+  File "/home/vule/miniconda3/lib/python3.12/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "/home/vule/miniconda3/lib/python3.12/site-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "/home/vule/miniconda3/lib/python3.12/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 786.00 MiB. GPU 0 has a total capacity of 10.56 GiB of which 228.75 MiB is free. Including non-PyTorch memory, this process has 9.92 GiB memory in use. Of the allocated memory 9.67 GiB is allocated by PyTorch, and 47.83 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+##### llama_2L_dn100 (2L, D=7770624000) #####
+Thứ sáu, 25 Tháng 9 năm 2026 22:15:12 +07
+[train] 77,706,240 params | 237,140 steps x 32,768 tokens = 7,770,603,520 tokens
+[train] epoch sampler: 8,648,843 unique windows (8.86B tokens per epoch)
+[     0] tok       32,768 train 10.975 val 10.985 ppl  58960.73 lr 1.27e-07 gn  5.98  26,291 tok/s
+[  4000] tok  131,104,768 train  4.561 val  4.466 ppl     87.04 lr 5.06e-04 gn  0.84  60,841 tok/s
+[  8000] tok  262,176,768 train  4.121 val  4.144 ppl     63.02 lr 6.00e-04 gn  0.74  60,920 tok/s
+[ 12000] tok  393,248,768 train  4.182 val  4.025 ppl     55.97 lr 5.99e-04 gn  0.82  60,980 tok/s
+[ 16000] tok  524,320,768 train  4.081 val  3.965 ppl     52.70 lr 5.97e-04 gn  0.69  61,024 tok/s
+[ 20000] tok  655,392,768 train  4.047 val  3.926 ppl     50.72 lr 5.94e-04 gn  0.65  61,050 tok/s
+[ 24000] tok  786,464,768 train  3.833 val  3.901 ppl     49.45 lr 5.91e-04 gn  0.63  61,073 tok/s
+[ 28000] tok  917,536,768 train  3.854 val  3.876 ppl     48.24 lr 5.87e-04 gn  0.60  61,094 tok/s
+[ 32000] tok 1,048,608,768 train  4.013 val  3.865 ppl     47.70 lr 5.82e-04 gn  0.68  61,114 tok/s
+[ 36000] tok 1,179,680,768 train  4.164 val  3.852 ppl     47.09 lr 5.76e-04 gn  0.72  61,128 tok/s
+[ 40000] tok 1,310,752,768 train  3.673 val  3.837 ppl     46.37 lr 5.70e-04 gn  0.66  61,147 tok/s
+[ 44000] tok 1,441,824,768 train  3.948 val  3.837 ppl     46.40 lr 5.63e-04 gn  0.73  61,165 tok/s
+[ 48000] tok 1,572,896,768 train  3.876 val  3.823 ppl     45.75 lr 5.55e-04 gn  0.74  61,177 tok/s
+[ 52000] tok 1,703,968,768 train  3.867 val  3.820 ppl     45.59 lr 5.47e-04 gn  0.70  61,188 tok/s
+[ 56000] tok 1,835,040,768 train  3.853 val  3.807 ppl     45.00 lr 5.38e-04 gn  0.72  61,194 tok/s
+[ 60000] tok 1,966,112,768 train  3.907 val  3.803 ppl     44.83 lr 5.28e-04 gn  0.78  61,202 tok/s
+[ 64000] tok 2,097,184,768 train  3.787 val  3.797 ppl     44.59 lr 5.18e-04 gn  0.72  61,210 tok/s
+[ 68000] tok 2,228,256,768 train  3.922 val  3.789 ppl     44.20 lr 5.07e-04 gn  0.75  61,216 tok/s
+[ 72000] tok 2,359,328,768 train  3.457 val  3.799 ppl     44.64 lr 4.96e-04 gn  0.74  61,218 tok/s
+[ 76000] tok 2,490,400,768 train  3.686 val  3.779 ppl     43.79 lr 4.84e-04 gn  0.77  61,221 tok/s
+[ 80000] tok 2,621,472,768 train  4.119 val  3.777 ppl     43.68 lr 4.72e-04 gn  0.79  61,224 tok/s
+[ 84000] tok 2,752,544,768 train  4.092 val  3.777 ppl     43.68 lr 4.59e-04 gn  0.86  61,226 tok/s
+[ 88000] tok 2,883,616,768 train  4.038 val  3.759 ppl     42.89 lr 4.46e-04 gn  0.82  61,228 tok/s
+[ 92000] tok 3,014,688,768 train  3.806 val  3.764 ppl     43.14 lr 4.33e-04 gn  0.83  61,226 tok/s
+[ 96000] tok 3,145,760,768 train  3.768 val  3.746 ppl     42.36 lr 4.19e-04 gn  0.86  61,226 tok/s
+[100000] tok 3,276,832,768 train  3.702 val  3.751 ppl     42.55 lr 4.05e-04 gn  0.84  61,227 tok/s
+[104000] tok 3,407,904,768 train  3.753 val  3.737 ppl     41.97 lr 3.91e-04 gn  0.83  61,227 tok/s
+[108000] tok 3,538,976,768 train  3.729 val  3.742 ppl     42.20 lr 3.77e-04 gn  0.88  61,228 tok/s
+[112000] tok 3,670,048,768 train  3.695 val  3.724 ppl     41.42 lr 3.63e-04 gn  0.86  61,228 tok/s
+[116000] tok 3,801,120,768 train  3.706 val  3.729 ppl     41.64 lr 3.48e-04 gn  0.99  61,228 tok/s
+[120000] tok 3,932,192,768 train  3.933 val  3.719 ppl     41.22 lr 3.33e-04 gn  0.96  61,228 tok/s
+[124000] tok 4,063,264,768 train  3.771 val  3.716 ppl     41.08 lr 3.19e-04 gn  0.99  61,228 tok/s
+[128000] tok 4,194,336,768 train  3.640 val  3.716 ppl     41.09 lr 3.04e-04 gn  0.99  61,230 tok/s
+[132000] tok 4,325,408,768 train  3.662 val  3.701 ppl     40.50 lr 2.90e-04 gn  1.12  61,232 tok/s
+[136000] tok 4,456,480,768 train  3.639 val  3.694 ppl     40.19 lr 2.75e-04 gn  1.10  61,234 tok/s
+[140000] tok 4,587,552,768 train  3.729 val  3.690 ppl     40.05 lr 2.61e-04 gn  1.09  61,235 tok/s
+[144000] tok 4,718,624,768 train  3.544 val  3.677 ppl     39.52 lr 2.47e-04 gn  1.15  61,237 tok/s
+[148000] tok 4,849,696,768 train  3.574 val  3.677 ppl     39.53 lr 2.33e-04 gn  1.15  61,239 tok/s
+[152000] tok 4,980,768,768 train  3.578 val  3.673 ppl     39.36 lr 2.20e-04 gn  1.15  61,239 tok/s
+[156000] tok 5,111,840,768 train  3.756 val  3.662 ppl     38.93 lr 2.07e-04 gn  1.18  61,240 tok/s
+[160000] tok 5,242,912,768 train  3.679 val  3.650 ppl     38.49 lr 1.94e-04 gn  1.26  61,241 tok/s
+[164000] tok 5,373,984,768 train  3.778 val  3.645 ppl     38.29 lr 1.82e-04 gn  1.31  61,243 tok/s
+[168000] tok 5,505,056,768 train  3.686 val  3.634 ppl     37.86 lr 1.70e-04 gn  1.30  61,243 tok/s
+[172000] tok 5,636,128,768 train  3.672 val  3.624 ppl     37.51 lr 1.58e-04 gn  1.27  61,239 tok/s
+[176000] tok 5,767,200,768 train  3.519 val  3.625 ppl     37.54 lr 1.47e-04 gn  1.41  61,227 tok/s
+[180000] tok 5,898,272,768 train  3.559 val  3.621 ppl     37.38 lr 1.37e-04 gn  1.39  61,198 tok/s
+[184000] tok 6,029,344,768 train  3.654 val  3.610 ppl     36.95 lr 1.27e-04 gn  2.42  61,164 tok/s
+[188000] tok 6,160,416,768 train  3.510 val  3.604 ppl     36.76 lr 1.17e-04 gn  1.41  61,128 tok/s
+[192000] tok 6,291,488,768 train  3.686 val  3.603 ppl     36.72 lr 1.09e-04 gn  1.52  61,091 tok/s
+[196000] tok 6,422,560,768 train  3.845 val  3.592 ppl     36.30 lr 1.01e-04 gn  1.56  61,049 tok/s
+[200000] tok 6,553,632,768 train  3.812 val  3.586 ppl     36.09 lr 9.33e-05 gn  1.56  61,007 tok/s
+[204000] tok 6,684,704,768 train  3.832 val  3.580 ppl     35.86 lr 8.66e-05 gn  1.65  60,960 tok/s
+[208000] tok 6,815,776,768 train  3.527 val  3.571 ppl     35.55 lr 8.07e-05 gn  1.59  60,903 tok/s
+[212000] tok 6,946,848,768 train  3.445 val  3.566 ppl     35.39 lr 7.54e-05 gn  1.73  60,822 tok/s
+[216000] tok 7,077,920,768 train  3.670 val  3.557 ppl     35.06 lr 7.10e-05 gn  1.92  60,717 tok/s
+[220000] tok 7,208,992,768 train  3.626 val  3.562 ppl     35.24 lr 6.72e-05 gn  1.68  60,577 tok/s
+[224000] tok 7,340,064,768 train  3.581 val  3.555 ppl     35.00 lr 6.42e-05 gn  1.80  60,415 tok/s
+[228000] tok 7,471,136,768 train  3.616 val  3.548 ppl     34.75 lr 6.21e-05 gn  1.70  60,226 tok/s
+[232000] tok 7,602,208,768 train  3.477 val  3.552 ppl     34.89 lr 6.07e-05 gn  1.75  59,987 tok/s
+[236000] tok 7,733,280,768 train  3.526 val  3.551 ppl     34.85 lr 6.00e-05 gn  1.77  59,709 tok/s
+[237139] tok 7,770,603,520 train  3.673 val  3.554 ppl     34.97 lr 6.00e-05 gn  1.87  59,622 tok/s
+
+[train] best val loss 3.5482 (ppl 34.75) -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/llama_2L_dn100_best.pt
+[train] final -> /home/vule/projects/pinocchio/reproduce_gpt2/checkpoints/llama_2L_dn100_final.pt
+[CN valid raw  ] 315/500 = 63.00%  CI95 [58.68, 67.12]
+[CN valid detok] 355/500 = 71.00%  CI95 [66.87, 74.81]
+  -> reports/phase_10_cbt_llama_2L_dn100_CN_valid.json
+[NE valid raw  ] 298/500 = 59.60%  CI95 [55.24, 63.81]
+[NE valid detok] 330/500 = 66.00%  CI95 [61.74, 70.02]
+  -> reports/phase_10_cbt_llama_2L_dn100_NE_valid.json
+[V valid raw  ] 380/500 = 76.00%  CI95 [72.07, 79.54]
+[V valid detok] 423/500 = 84.60%  CI95 [81.17, 87.50]
+  -> reports/phase_10_cbt_llama_2L_dn100_V_valid.json
+[P valid raw  ] 346/500 = 69.20%  CI95 [65.02, 73.09]
+[P valid detok] 426/500 = 85.20%  CI95 [81.82, 88.04]
+  -> reports/phase_10_cbt_llama_2L_dn100_P_valid.json
+[ 273    full] 148/273 = 54.21%  CI95 [48.28, 60.02]  not distinguishable from chance
+[ 273 partial] 154/273 = 56.41%  CI95 [50.48, 62.16]  ABOVE chance
+[ 285    full] 154/285 = 54.04%  CI95 [48.23, 59.73]  not distinguishable from chance
+[ 285 partial] 162/285 = 56.84%  CI95 [51.04, 62.46]  ABOVE chance
+
+methods disagree on 92 of 273 schemas
+-> reports/phase_12_winograd_llama_2L_dn100.json
+accuracy_unrestricted            0.1661
+accuracy_strict                  0.1512
+accuracy_stopword_filtered       0.2199
+target_perplexity                110.2294
+n                                5153
+target_tokens_total              6542
+multi_token_targets              1140
+errors_predicted_stopword        1923
+errors_predicted_punct           241
+errors_predicted_in_context      1691
+
+-> reports/phase_11_lambada_llama_2L_dn100.json
+##### QUEUE COMPLETE #####
+Chủ nhật, 27 Tháng 9 năm 2026 10:33:44 +07

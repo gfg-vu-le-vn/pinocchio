@@ -1,0 +1,406 @@
+{
+  "phase_08_8": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_cola.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "cola",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.0,
+        "metric_name": "mcc",
+        "epochs_run": 3,
+        "valid_metric_official": 0.0
+      }
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_sst2.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "sst2",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.7889908256880734,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.7889908256880734
+      }
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_rte.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "rte",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.4913294797687861,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.45652173913043476
+      }
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_qnli.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "qnli",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.6336270190895742,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.6335164835164835
+      }
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_mnli.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "mnli",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.5635611205432938,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.5658685685175752
+      }
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_mrpc.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "mrpc",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.6444444444444444,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.6666666666666667
+      }
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_qqp.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 8,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "qqp",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "8",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.6057809743520152,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.7732473061061593
+      }
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_8_stsb.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "stsb",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--model-tier",
+        "real"
+      ],
+      "result": {
+        "valid_metric": 0.06733375329899786,
+        "metric_name": "pearson",
+        "epochs_run": 3,
+        "valid_metric_official": 0.1274079181165069
+      }
+    }
+  },
+  "phase_08_9": {
+    "cola": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_cola.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "cola",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.29498350383191096,
+        "metric_name": "mcc",
+        "epochs_run": 3,
+        "valid_metric_official": 0.2959132889991627
+      }
+    },
+    "sst2": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_sst2.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "sst2",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.8807339449541285,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8807339449541285
+      }
+    },
+    "rte": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_rte.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "rte",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.5664739884393064,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.5471014492753623
+      }
+    },
+    "qnli": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_qnli.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "qnli",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.8151615271659325,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8152014652014652
+      }
+    },
+    "mnli": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_mnli.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "mnli",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.7613539898132428,
+        "metric_name": "accuracy",
+        "epochs_run": 3,
+        "valid_metric_official": 0.7629139072847683
+      }
+    },
+    "mrpc": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_mrpc.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "mrpc",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.8135593220338982,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.8170940170940172
+      }
+    },
+    "qqp": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_qqp.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 8,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "qqp",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "8",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.7415730337078652,
+        "metric_name": "f1",
+        "epochs_run": 3,
+        "valid_metric_official": 0.859504132231405
+      }
+    },
+    "stsb": {
+      "exit_code": 0,
+      "log": "reports/loop_5/finetune/phase_08_9_stsb.log",
+      "seed": 0,
+      "effective_batch_size": 32,
+      "micro_batch_size": 16,
+      "command": [
+        "/home/vule/miniconda3/bin/python",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/src/train_finetune.py",
+        "--task",
+        "stsb",
+        "--seed",
+        "0",
+        "--micro-batch-size",
+        "16",
+        "--checkpoint",
+        "/home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop5_real_bookcorpus_best.pt"
+      ],
+      "result": {
+        "valid_metric": 0.7541372491748419,
+        "metric_name": "pearson",
+        "epochs_run": 3,
+        "valid_metric_official": 0.7752428193770853
+      }
+    }
+  }
+}

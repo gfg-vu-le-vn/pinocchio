@@ -1,0 +1,5 @@
+epoch=0 step=178/534 l2=1.5756 l1=7.5812 valid_pearson=0.0618
+epoch=1 step=356/534 l2=0.8985 l1=7.4712 valid_pearson=0.0905
+epoch=2 step=534/534 l2=0.2876 l1=7.1103 valid_pearson=0.0625
+  valid_pearson_official=0.1302 (diagnostic only; may contain train/validation text overlap)
+{'valid_metric': 0.06247008895283919, 'metric_name': 'pearson', 'epochs_run': 3, 'valid_metric_official': 0.1302481408137272}

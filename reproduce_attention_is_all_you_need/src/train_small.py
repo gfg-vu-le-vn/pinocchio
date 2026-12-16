@@ -1,11 +1,11 @@
-"""Phase 10: train TinyGPT on a fixed 9k/500/500 data split."""
+"""Train TinyGPT at small, medium, or large scale on a fixed split."""
 
 from __future__ import annotations
 
 import argparse
 import json
 import math
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 from typing import Sequence, TypeVar
 
@@ -29,6 +29,46 @@ from reproduce_attention_is_all_you_need.src.training_format import (
 
 
 T = TypeVar("T")
+
+
+MODEL_PRESETS = {
+    "small": {"n_layer": 4, "n_head": 4, "n_embd": 256},
+    # Keep every attention head 64-dimensional as the model grows.
+    "medium": {"n_layer": 6, "n_head": 6, "n_embd": 384},
+    "large": {"n_layer": 8, "n_head": 8, "n_embd": 512},
+    "elarge": {"n_layer": 8, "n_head": 16, "n_embd": 1024},
+    "xlarge": {"n_layer": 12, "n_head": 16, "n_embd": 1024},
+}
+
+PRESET_DATASETS = {
+    # Every Phase 14 model sees the same corpus, so differences in held-out
+    # metrics can be attributed to model scale rather than data scale.
+    "small": (
+        Path("reproduce_attention_is_all_you_need/data/processed/"
+             "tatoeba_train_100k.gpt2_option_b.jsonl"),
+        99_905,
+    ),
+    "medium": (
+        Path("reproduce_attention_is_all_you_need/data/processed/"
+             "tatoeba_train_100k.gpt2_option_b.jsonl"),
+        99_905,
+    ),
+    "large": (
+        Path("reproduce_attention_is_all_you_need/data/processed/"
+             "tatoeba_train_100k.gpt2_option_b.jsonl"),
+        99_905,
+    ),
+    "elarge": (
+        Path("reproduce_attention_is_all_you_need/data/processed/"
+             "tatoeba_train_100k.gpt2_option_b.jsonl"),
+        99_905,
+    ),
+    "xlarge": (
+        Path("reproduce_attention_is_all_you_need/data/processed/"
+             "tatoeba_train_100k.gpt2_option_b.jsonl"),
+        99_905,
+    ),
+}
 
 
 @dataclass(frozen=True)
@@ -81,6 +121,15 @@ class SmallRunResult:
     test_token_accuracy: float
     snapshots: tuple[SmallRunSnapshot, ...]
     generations: tuple[GenerationResult, ...]
+
+
+def with_model_preset(config: SmallRunConfig, preset: str) -> SmallRunConfig:
+    """Return a training config with one of the documented model scales."""
+    try:
+        return replace(config, **MODEL_PRESETS[preset])
+    except KeyError as error:
+        choices = ", ".join(sorted(MODEL_PRESETS))
+        raise ValueError(f"unknown model preset {preset!r}; choose one of: {choices}") from error
 
 
 def deterministic_split(
@@ -186,7 +235,10 @@ def train_small_run(
     config: SmallRunConfig,
     device: torch.device,
     checkpoint_path: Path,
+    start_step: int = 0,
 ) -> tuple[float, int, float, float, tuple[SmallRunSnapshot, ...]]:
+    if not 0 <= start_step < config.max_steps:
+        raise ValueError("start_step must be nonnegative and below max_steps")
     use_amp = device.type == "cuda"
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=config.learning_rate, weight_decay=config.weight_decay
@@ -201,15 +253,28 @@ def train_small_run(
     interval_steps = 0
     snapshots: list[SmallRunSnapshot] = []
 
-    initial_valid_loss, _ = evaluate_split(
+    initial_valid_loss, initial_valid_accuracy = evaluate_split(
         model, tensors, split.valid, config.eval_batch_size, device, use_amp
     )
-    best_valid_loss = math.inf
-    best_valid_accuracy = 0.0
-    best_step = 0
+    best_valid_loss = initial_valid_loss
+    best_valid_accuracy = initial_valid_accuracy
+    best_step = start_step
     evaluations_without_improvement = 0
 
-    for step in range(1, config.max_steps + 1):
+    # Historical checkpoints saved model weights but not optimizer moments.
+    # Preserve their validation score as the continuation baseline, then use a
+    # fresh optimizer with a deliberately conservative continuation schedule.
+    if start_step:
+        baseline = SmallRunSnapshot(
+            start_step,
+            math.nan,
+            initial_valid_loss,
+            initial_valid_accuracy,
+            cosine_learning_rate(start_step - 1, config),
+        )
+        save_checkpoint(checkpoint_path, model, config, baseline)
+
+    for step in range(start_step + 1, config.max_steps + 1):
         learning_rate = cosine_learning_rate(step - 1, config)
         for group in optimizer.param_groups:
             group["lr"] = learning_rate
@@ -302,9 +367,11 @@ def write_report(
     split: DataSplit,
     result: SmallRunResult,
     device: torch.device,
+    title: str,
 ) -> None:
+    stopped_early = result.snapshots[-1].step < config.max_steps
     lines = [
-        "# Phase 10: Small real run",
+        f"# {title}",
         "",
         "Leading word: generalization.",
         "",
@@ -313,6 +380,12 @@ def write_report(
         f"- Split: `{len(split.train)}/{len(split.valid)}/{len(split.test)}`",
         f"- Initial validation loss: `{result.initial_valid_loss:.6f}`",
         f"- Best validation loss: `{result.best_valid_loss:.6f}` at step `{result.best_step}`",
+        (
+            f"- Early stopping at step `{result.snapshots[-1].step}` after "
+            f"`{config.early_stopping_patience}` non-improving evaluations"
+            if stopped_early
+            else f"- Training reached the configured maximum of `{config.max_steps}` steps"
+        ),
         f"- Best validation perplexity: `{math.exp(result.best_valid_loss):.3f}`",
         f"- Best validation token accuracy: `{result.best_valid_token_accuracy:.2%}`",
         f"- Held-out test loss: `{result.test_loss:.6f}`",
@@ -346,51 +419,80 @@ def write_report(
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--data",
-        type=Path,
-        default=Path(
-            "reproduce_attention_is_all_you_need/data/processed/"
-            "multi30k_train_10k.gpt2_option_b.jsonl"
-        ),
-    )
+    parser.add_argument("--data", type=Path, default=None)
+    parser.add_argument("--num-examples", type=int, default=None)
     parser.add_argument("--max-steps", type=int, default=10_000)
     parser.add_argument("--eval-interval", type=int, default=500)
+    parser.add_argument("--model-size", choices=tuple(MODEL_PRESETS), default="small")
+    parser.add_argument("--learning-rate", type=float, default=3e-4)
     parser.add_argument("--warmup-steps", type=int, default=500)
     parser.add_argument("--min-learning-rate-ratio", type=float, default=0.10)
     parser.add_argument("--early-stopping-patience", type=int, default=4)
+    parser.add_argument("--resume-checkpoint", type=Path)
+    parser.add_argument(
+        "--resume-step",
+        type=int,
+        default=0,
+        help="Global step represented by --resume-checkpoint; zero starts from random initialization.",
+    )
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     parser.add_argument(
         "--checkpoint",
         type=Path,
-        default=Path("reproduce_attention_is_all_you_need/checkpoints/checkpoint_phase_13.pt"),
+        default=None,
     )
     parser.add_argument(
         "--report",
         type=Path,
-        default=Path("reproduce_attention_is_all_you_need/reports/phase_13_early_stop_decay.md"),
+        default=None,
     )
     parser.add_argument(
         "--samples",
         type=Path,
-        default=Path("reproduce_attention_is_all_you_need/reports/samples_phase_13.txt"),
+        default=None,
     )
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
+    if args.resume_step and not args.resume_checkpoint:
+        raise ValueError("--resume-step requires --resume-checkpoint")
     device = torch.device(
         "cuda" if args.device == "auto" and torch.cuda.is_available() else
         "cpu" if args.device == "auto" else args.device
     )
+    preset_data, preset_num_examples = PRESET_DATASETS[args.model_size]
+    if args.data is None:
+        args.data = preset_data
     config = SmallRunConfig(
+        num_examples=args.num_examples or preset_num_examples,
         max_steps=args.max_steps,
         eval_interval=args.eval_interval,
+        learning_rate=args.learning_rate,
         warmup_steps=args.warmup_steps,
         min_learning_rate_ratio=args.min_learning_rate_ratio,
         early_stopping_patience=args.early_stopping_patience,
     )
+    config = with_model_preset(config, args.model_size)
+    run_name = f"phase_14_{args.model_size}"
+    if args.resume_checkpoint:
+        run_name += f"_{args.max_steps // 1000}k"
+    if args.checkpoint is None:
+        args.checkpoint = Path(
+            "reproduce_attention_is_all_you_need/checkpoints/"
+            f"checkpoint_{run_name}.pt"
+        )
+    if args.report is None:
+        args.report = Path(
+            "reproduce_attention_is_all_you_need/reports/"
+            f"{run_name}.md"
+        )
+    if args.samples is None:
+        args.samples = Path(
+            "reproduce_attention_is_all_you_need/reports/"
+            f"samples_{run_name}.txt"
+        )
     set_seed(config.seed)
     tokenizer = load_gpt2_translation_tokenizer("gpt2", local_files_only=True)
     pairs, items = load_small_run_data(args.data, config.num_examples)
@@ -398,16 +500,22 @@ def main() -> None:
     split = deterministic_split(
         config.num_examples, config.train_fraction, config.valid_fraction, config.seed
     )
-    model = TinyGPT(
-        TinyGPTConfig(
-            vocab_size=len(tokenizer),
-            block_size=config.block_size,
-            n_layer=config.n_layer,
-            n_head=config.n_head,
-            n_embd=config.n_embd,
-            dropout=config.dropout,
-        )
-    ).to(device)
+    expected_model_config = TinyGPTConfig(
+        vocab_size=len(tokenizer),
+        block_size=config.block_size,
+        n_layer=config.n_layer,
+        n_head=config.n_head,
+        n_embd=config.n_embd,
+        dropout=config.dropout,
+    )
+    if args.resume_checkpoint:
+        model = load_checkpoint(args.resume_checkpoint, device)
+        if model.config != expected_model_config:
+            raise ValueError(
+                "resume checkpoint architecture does not match the selected model-size configuration"
+            )
+    else:
+        model = TinyGPT(expected_model_config).to(device)
     print(
         f"device={device} parameters={model.num_parameters:,} "
         f"split={len(split.train)}/{len(split.valid)}/{len(split.test)} "
@@ -415,7 +523,7 @@ def main() -> None:
     )
 
     initial_loss, best_step, best_loss, best_accuracy, snapshots = train_small_run(
-        model, tensors, split, config, device, args.checkpoint
+        model, tensors, split, config, device, args.checkpoint, start_step=args.resume_step
     )
     best_model = load_checkpoint(args.checkpoint, device)
     test_loss, test_accuracy = evaluate_split(
@@ -440,7 +548,19 @@ def main() -> None:
         snapshots,
         generations,
     )
-    write_report(args.report, config, split, result, device)
+    write_report(
+        args.report,
+        config,
+        split,
+        result,
+        device,
+        title=(
+            f"Phase 14: {args.model_size.capitalize()} model "
+            f"({args.max_steps // 1000}k continuation)"
+            if args.resume_checkpoint
+            else f"Phase 14: {args.model_size.capitalize()} model"
+        ),
+    )
     write_samples(args.samples, generations)
     print(f"checkpoint={args.checkpoint}")
     print(f"report={args.report}")

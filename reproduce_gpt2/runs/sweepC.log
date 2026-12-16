@@ -1,0 +1,2 @@
+[train] 354,823,168 params | 21,972 steps x 32,768 tokens = 719,978,496 tokens
+[     0] tok       32,768 train 11.002 val 10.749 ppl  46569.37 lr 1.37e-06 gn 26.92   7,372 tok/s

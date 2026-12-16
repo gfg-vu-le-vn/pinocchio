@@ -1,0 +1,39 @@
+{
+  "selection_metric": "bookcorpus_validation_perplexity",
+  "validation_tokens": {
+    "bookcorpus_validation": 244971,
+    "external_wikitext_validation": 245030
+  },
+  "checkpoints": {
+    "best": {
+      "path": "checkpoints/loop4_5_large_bookcorpus_best.pt",
+      "step": 82500,
+      "model_config": {
+        "vocab_size": 50261,
+        "block_size": 128,
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "dropout": 0.1,
+        "bias": false
+      },
+      "bookcorpus_validation_perplexity": 10.39651604698981,
+      "external_wikitext_validation_perplexity": 4424.727537528897
+    },
+    "final": {
+      "path": "checkpoints/loop4_5_large_bookcorpus_final.pt",
+      "step": 87739,
+      "model_config": {
+        "vocab_size": 50261,
+        "block_size": 128,
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "dropout": 0.1,
+        "bias": false
+      },
+      "bookcorpus_validation_perplexity": 10.400845621515039,
+      "external_wikitext_validation_perplexity": 4418.038583373002
+    }
+  }
+}

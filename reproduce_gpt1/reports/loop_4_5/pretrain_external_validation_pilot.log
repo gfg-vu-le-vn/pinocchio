@@ -1,0 +1,89 @@
+loop4_5_train_tokens=724,611,360
+loop4_5_valid_tokens=245,030
+device: cuda
+model params: 50,973,696
+train chunks: 5,617,142, valid chunks: 1,899
+steps/epoch: 87,768, total steps: 8,776,800
+
+initial (untrained) valid perplexity: 54,813.17
+
+epoch=0 step=0/8776800 lr=1.250e-07 train_loss=10.8973
+epoch=0 step=100/8776800 lr=1.263e-05 train_loss=9.3723
+epoch=0 step=200/8776800 lr=2.513e-05 train_loss=7.9232
+epoch=0 step=300/8776800 lr=3.762e-05 train_loss=6.6794
+epoch=0 step=400/8776800 lr=5.013e-05 train_loss=6.0158
+epoch=0 step=500/8776800 lr=6.263e-05 train_loss=5.9413
+  -- eval @ step=500: train_ppl~=380.44 valid_ppl=4,855.80
+    new best valid_ppl=4,855.80 -> saved /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_best.pt
+epoch=0 step=600/8776800 lr=7.512e-05 train_loss=5.5433
+epoch=0 step=700/8776800 lr=8.763e-05 train_loss=5.3886
+epoch=0 step=800/8776800 lr=1.001e-04 train_loss=5.3018
+epoch=0 step=900/8776800 lr=1.126e-04 train_loss=5.1506
+epoch=0 step=1000/8776800 lr=1.251e-04 train_loss=4.9608
+  -- eval @ step=1000: train_ppl~=142.70 valid_ppl=4,093.31
+    new best valid_ppl=4,093.31 -> saved /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_best.pt
+epoch=0 step=1100/8776800 lr=1.376e-04 train_loss=4.9760
+epoch=0 step=1200/8776800 lr=1.501e-04 train_loss=4.9248
+epoch=0 step=1300/8776800 lr=1.626e-04 train_loss=4.7232
+epoch=0 step=1400/8776800 lr=1.751e-04 train_loss=4.6676
+epoch=0 step=1500/8776800 lr=1.876e-04 train_loss=4.9414
+  -- eval @ step=1500: train_ppl~=139.97 valid_ppl=3,729.27
+    new best valid_ppl=3,729.27 -> saved /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_best.pt
+epoch=0 step=1600/8776800 lr=2.001e-04 train_loss=4.7218
+epoch=0 step=1700/8776800 lr=2.126e-04 train_loss=4.5188
+epoch=0 step=1800/8776800 lr=2.251e-04 train_loss=4.5956
+epoch=0 step=1900/8776800 lr=2.376e-04 train_loss=4.4189
+epoch=0 step=2000/8776800 lr=2.500e-04 train_loss=4.5468
+  -- eval @ step=2000: train_ppl~=94.33 valid_ppl=3,451.51
+    new best valid_ppl=3,451.51 -> saved /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_best.pt
+epoch=0 step=2100/8776800 lr=2.500e-04 train_loss=4.5775
+epoch=0 step=2200/8776800 lr=2.500e-04 train_loss=4.4375
+epoch=0 step=2300/8776800 lr=2.500e-04 train_loss=4.3607
+epoch=0 step=2400/8776800 lr=2.500e-04 train_loss=4.2937
+epoch=0 step=2500/8776800 lr=2.500e-04 train_loss=4.1699
+  -- eval @ step=2500: train_ppl~=64.71 valid_ppl=3,554.98
+epoch=0 step=2600/8776800 lr=2.500e-04 train_loss=4.2821
+epoch=0 step=2700/8776800 lr=2.500e-04 train_loss=4.2122
+epoch=0 step=2800/8776800 lr=2.500e-04 train_loss=4.3092
+epoch=0 step=2900/8776800 lr=2.500e-04 train_loss=4.1831
+epoch=0 step=3000/8776800 lr=2.500e-04 train_loss=4.2251
+  -- eval @ step=3000: train_ppl~=68.38 valid_ppl=3,346.93
+    new best valid_ppl=3,346.93 -> saved /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_best.pt
+epoch=0 step=3100/8776800 lr=2.500e-04 train_loss=4.1932
+epoch=0 step=3200/8776800 lr=2.500e-04 train_loss=4.2590
+epoch=0 step=3300/8776800 lr=2.500e-04 train_loss=4.1930
+epoch=0 step=3400/8776800 lr=2.500e-04 train_loss=4.1957
+epoch=0 step=3500/8776800 lr=2.500e-04 train_loss=4.1352
+  -- eval @ step=3500: train_ppl~=62.50 valid_ppl=3,305.21
+    new best valid_ppl=3,305.21 -> saved /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_best.pt
+epoch=0 step=3600/8776800 lr=2.500e-04 train_loss=3.9975
+epoch=0 step=3700/8776800 lr=2.500e-04 train_loss=4.2117
+epoch=0 step=3800/8776800 lr=2.500e-04 train_loss=4.1065
+epoch=0 step=3900/8776800 lr=2.500e-04 train_loss=4.0884
+epoch=0 step=4000/8776800 lr=2.500e-04 train_loss=4.0188
+  -- eval @ step=4000: train_ppl~=55.63 valid_ppl=3,277.17
+    new best valid_ppl=3,277.17 -> saved /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_best.pt
+epoch=0 step=4100/8776800 lr=2.500e-04 train_loss=4.1006
+epoch=0 step=4200/8776800 lr=2.500e-04 train_loss=4.1279
+epoch=0 step=4300/8776800 lr=2.500e-04 train_loss=4.1536
+epoch=0 step=4400/8776800 lr=2.500e-04 train_loss=4.0704
+epoch=0 step=4500/8776800 lr=2.500e-04 train_loss=4.0119
+  -- eval @ step=4500: train_ppl~=55.25 valid_ppl=3,381.99
+epoch=0 step=4600/8776800 lr=2.500e-04 train_loss=4.1305
+epoch=0 step=4700/8776800 lr=2.500e-04 train_loss=4.0716
+epoch=0 step=4800/8776800 lr=2.500e-04 train_loss=3.9685
+epoch=0 step=4900/8776800 lr=2.500e-04 train_loss=4.0087
+epoch=0 step=5000/8776800 lr=2.500e-04 train_loss=3.9919
+  -- eval @ step=5000: train_ppl~=54.16 valid_ppl=3,312.38
+epoch=0 step=5100/8776800 lr=2.500e-04 train_loss=3.9122
+epoch=0 step=5200/8776800 lr=2.500e-04 train_loss=3.9708
+epoch=0 step=5300/8776800 lr=2.500e-04 train_loss=3.9746
+epoch=0 step=5400/8776800 lr=2.500e-04 train_loss=4.0642
+epoch=0 step=5500/8776800 lr=2.500e-04 train_loss=3.9454
+  -- eval @ step=5500: train_ppl~=51.70 valid_ppl=3,319.86
+    early stopping: no improvement for 3 evals (best valid_ppl=3,277.17 @ step=4000)
+
+final valid perplexity: 3,319.86 (initial was 54,813.17)
+best valid perplexity: 3,277.17 @ step=4000 (best checkpoint saved)
+stopped early: True
+final checkpoint saved: /home/vule/projects/pinocchio/reproduce_gpt1/checkpoints/loop4_5_large_bookcorpus_final.pt
