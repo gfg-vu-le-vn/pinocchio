@@ -4,6 +4,69 @@ This repository is a personal learning workspace for understanding large languag
 
 The goal is not to collect finished production code. The goal is to build small, inspectable projects that explain how LLM systems work by implementing, testing, and iterating on the core ideas.
 
+## Results so far
+
+Every model below is written from scratch in PyTorch and trained on one 11 GB GPU.
+Numbers come from the reports in each `reproduce_*/reports/` folder.
+
+### 1. Transformer (Attention Is All You Need)
+
+English → German translation, 99,905 Tatoeba pairs, same split for every size.
+Source: [`phase_14_scale_comparison.md`](reproduce_attention_is_all_you_need/reports/phase_14_scale_comparison.md)
+
+| Model | Parameters | Test loss (10k steps) | Test loss (50k steps) | Test accuracy (50k steps) |
+| --- | ---: | ---: | ---: | ---: |
+| Small | 16.0M | 1.522 | 1.377 | 72.28% |
+| Medium | 30.0M | 1.279 | 1.168 | 76.58% |
+| Large | 51.0M | 1.189 | 1.127 | 77.46% |
+
+Larger models and longer training both help; Large is best at both budgets.
+
+### 2. GPT-1: does pretraining transfer?
+
+124M-parameter model (12 layers, 12 heads, width 768, context 512), one pass over a
+BookCorpus-like corpus (724M tokens), then fine-tuned on GLUE. "Scratch" is the same
+model with random weights. Same seed, same trainer, leakage-free validation splits.
+Source: [`loop_5/README.md`](reproduce_gpt1/reports/loop_5/README.md)
+
+| Task | Metric | Scratch | Pretrained | Gain |
+| --- | --- | ---: | ---: | ---: |
+| CoLA | MCC | 0.000 | 0.295 | +0.295 |
+| SST-2 | accuracy | 0.789 | 0.881 | +0.092 |
+| RTE | accuracy | 0.491 | 0.567 | +0.075 |
+| QNLI | accuracy | 0.634 | 0.815 | +0.182 |
+| MNLI | accuracy | 0.564 | 0.761 | +0.198 |
+| MRPC | F1 | 0.644 | 0.814 | +0.169 |
+| QQP | F1 | 0.606 | 0.742 | +0.136 |
+| STS-B | Pearson | 0.067 | 0.754 | +0.687 |
+
+```mermaid
+xychart-beta
+    title "GPT-1: GLUE score, scratch vs pretrained"
+    x-axis [CoLA, SST-2, RTE, QNLI, MNLI, MRPC, QQP, STS-B]
+    y-axis "Score" 0 --> 1
+    bar [0.000, 0.789, 0.491, 0.634, 0.564, 0.644, 0.606, 0.067]
+    bar [0.295, 0.881, 0.567, 0.815, 0.761, 0.814, 0.742, 0.754]
+```
+
+Pretraining improves all 8 tasks. One seed, so the gains are observations, not error bars.
+
+### 3. GPT-2: data or capacity?
+
+Validation perplexity on held-out text. D/N is tokens per parameter
+(Chinchilla compute-optimal is about 20).
+Source: [`phase_18_scaling.md`](reproduce_gpt2/reports/phase_18_scaling.md)
+
+| Run | Layers | Params | Tokens | D/N | Val perplexity |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| loop1 | 4 | 103M | 10M | 0.10 | 389.5 |
+| loop2 | 4 | 103M | 100M | 0.97 | 70.4 |
+| loop3 | 6 | 128M | 100M | 0.78 | 63.6 |
+| loop4 | 6 | 128M | 500M | 3.90 | 39.4 |
+
+At this scale data is the binding resource: 5× more tokens cut perplexity by 38%,
+while a deeper model (4 → 6 layers) at fixed data cuts it by 10%.
+
 ## Learning Roadmap
 
 ### Foundation sequence
