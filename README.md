@@ -41,6 +41,12 @@ Source: [`loop_5/README.md`](reproduce_gpt1/reports/loop_5/README.md)
 | STS-B | Pearson | 0.067 | 0.754 | +0.687 |
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#2f6feb"
+---
 xychart-beta
     title "GPT-1: score gain from pretraining (pretrained minus scratch)"
     x-axis [CoLA, SST-2, RTE, QNLI, MNLI, MRPC, QQP, STS-B]
