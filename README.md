@@ -42,11 +42,10 @@ Source: [`loop_5/README.md`](reproduce_gpt1/reports/loop_5/README.md)
 
 ```mermaid
 xychart-beta
-    title "GPT-1: GLUE score, scratch vs pretrained"
+    title "GPT-1: score gain from pretraining (pretrained minus scratch)"
     x-axis [CoLA, SST-2, RTE, QNLI, MNLI, MRPC, QQP, STS-B]
-    y-axis "Score" 0 --> 1
-    bar [0.000, 0.789, 0.491, 0.634, 0.564, 0.644, 0.606, 0.067]
-    bar [0.295, 0.881, 0.567, 0.815, 0.761, 0.814, 0.742, 0.754]
+    y-axis "Gain" 0 --> 0.7
+    bar [0.295, 0.092, 0.075, 0.182, 0.198, 0.169, 0.136, 0.687]
 ```
 
 Pretraining improves all 8 tasks. One seed, so the gains are observations, not error bars.
